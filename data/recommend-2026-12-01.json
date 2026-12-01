@@ -1,0 +1,569 @@
+{
+  "date": "2026-12-01",
+  "count": 20,
+  "items": [
+    {
+      "repo": "ollama/ollama",
+      "url": "https://github.com/ollama/ollama",
+      "description_en": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+      "stars": 188658,
+      "language": "Go",
+      "topics": [
+        "deepseek",
+        "gemma",
+        "glm",
+        "go",
+        "golang",
+        "gpt-oss",
+        "llama",
+        "llm",
+        "llms",
+        "minimax",
+        "mistral",
+        "muse",
+        "ollama",
+        "qwen"
+      ],
+      "sources": [
+        "HelloGitHub",
+        "pawelborkar/awesome-repos",
+        "taishi-i/awesome-ChatGPT-repositories"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "开始使用Inkling、Kimi、GLM、MiniMax、DeepSeek、gpt-oss、Qwen、Gemma等模型。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "langchain-ai/langchain",
+      "url": "https://github.com/langchain-ai/langchain",
+      "description_en": "The agent engineering platform.",
+      "stars": 150209,
+      "language": "Python",
+      "topics": [
+        "agents",
+        "ai",
+        "ai-agents",
+        "anthropic",
+        "chatgpt",
+        "deepagents",
+        "enterprise",
+        "framework",
+        "gemini",
+        "generative-ai",
+        "langchain",
+        "langgraph",
+        "llm",
+        "multiagent",
+        "open-source",
+        "openai",
+        "pydantic",
+        "python",
+        "rag",
+        "typescript"
+      ],
+      "sources": [
+        "HelloGitHub",
+        "pawelborkar/awesome-repos",
+        "taishi-i/awesome-ChatGPT-repositories"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "代理工程平台",
+      "intro_fallback": false
+    },
+    {
+      "repo": "microsoft/generative-ai-for-beginners",
+      "url": "https://github.com/microsoft/generative-ai-for-beginners",
+      "description_en": "21 Lessons, Get Started Building with Generative AI",
+      "stars": 124630,
+      "language": "Jupyter Notebook",
+      "topics": [
+        "ai",
+        "azure",
+        "chatgpt",
+        "dall-e",
+        "generative-ai",
+        "generativeai",
+        "gpt",
+        "language-model",
+        "llms",
+        "microsoft-for-beginners",
+        "openai",
+        "prompt-engineering",
+        "semantic-search",
+        "transformers"
+      ],
+      "sources": [
+        "HelloGitHub",
+        "pawelborkar/awesome-repos",
+        "taishi-i/awesome-ChatGPT-repositories"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "21课，开始使用生成式人工智能进行构建",
+      "intro_fallback": false
+    },
+    {
+      "repo": "jingyaogong/minimind",
+      "url": "https://github.com/jingyaogong/minimind",
+      "description_en": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "stars": 73759,
+      "language": "Python",
+      "topics": [
+        "artificial-intelligence",
+        "large-language-model"
+      ],
+      "sources": [
+        "bonfy/github-trending",
+        "taishi-i/awesome-ChatGPT-repositories",
+        "GitHubTrendingRSS"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "🧠 两小时从 0 训出你的 64M 大模型，仅需 2 小时即可从头开始训练出你自己的 64M 大型语言模型。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "ScrapeGraphAI/Scrapegraph-ai",
+      "url": "https://github.com/ScrapeGraphAI/Scrapegraph-ai",
+      "description_en": "Python scraper based on AI",
+      "stars": 33014,
+      "language": "Python",
+      "topics": [
+        "ai-crawler",
+        "ai-scraping",
+        "ai-search",
+        "crawler",
+        "data-extraction",
+        "firecrawl-alternative",
+        "large-language-model",
+        "llm",
+        "markdown",
+        "rag",
+        "scraping",
+        "scraping-python",
+        "web-crawler",
+        "web-crawlers",
+        "web-data",
+        "web-data-extraction",
+        "web-scraper",
+        "web-scraping",
+        "web-search",
+        "webscraping"
+      ],
+      "sources": [
+        "HelloGitHub",
+        "GitHub Explore"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "基于AI的Python爬虫",
+      "intro_fallback": false
+    },
+    {
+      "repo": "HandBrake/HandBrake",
+      "url": "https://github.com/HandBrake/HandBrake",
+      "description_en": "HandBrake's development repository",
+      "stars": 25190,
+      "language": "C",
+      "topics": [
+        "gplv2",
+        "multi-platform",
+        "video-transcoding"
+      ],
+      "sources": [
+        "HelloGitHub",
+        "GitHub Explore"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "HandBrake的开发仓库",
+      "intro_fallback": false
+    },
+    {
+      "repo": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "description_en": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "stars": 213836,
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "ai-crawler",
+        "ai-scraping",
+        "ai-search",
+        "crawler",
+        "data-extraction",
+        "html-to-markdown",
+        "llm",
+        "markdown",
+        "scraper",
+        "scraping",
+        "web-crawler",
+        "web-data",
+        "web-data-extraction",
+        "web-scraper",
+        "web-scraping",
+        "web-search",
+        "webscraping"
+      ],
+      "sources": [
+        "GitHub Explore",
+        "GitHubTrendingRSS"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "Firecrawl 是一种知识基础设施，旨在让您的代理更智能。它连接您的代理到网络，并连接到 Alexandria，我们的所有其他事物的图书馆。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "excalidraw/excalidraw",
+      "url": "https://github.com/excalidraw/excalidraw",
+      "description_en": "Virtual whiteboard for sketching hand-drawn like diagrams",
+      "stars": 136634,
+      "language": "TypeScript",
+      "topics": [
+        "canvas",
+        "collaboration",
+        "diagrams",
+        "drawing",
+        "hacktoberfest",
+        "productivity",
+        "whiteboard"
+      ],
+      "sources": [
+        "HelloGitHub",
+        "pawelborkar/awesome-repos"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "用于绘制手绘样图表的虚拟白板",
+      "intro_fallback": false
+    },
+    {
+      "repo": "BerriAI/litellm",
+      "url": "https://github.com/BerriAI/litellm",
+      "description_en": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+      "stars": 64206,
+      "language": "Python",
+      "topics": [
+        "ai-gateway",
+        "anthropic",
+        "azure-openai",
+        "bedrock",
+        "gateway",
+        "langchain",
+        "litellm",
+        "llm",
+        "llm-gateway",
+        "llmops",
+        "mcp-gateway",
+        "openai",
+        "openai-proxy",
+        "rust",
+        "rust-ai",
+        "vertex-ai"
+      ],
+      "sources": [
+        "HelloGitHub",
+        "pawelborkar/awesome-repos"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "最快、最轻的AI网关。Rust核心配备Python SDK。支持以OpenAI（或原生）格式调用100+个LLM API，并提供成本跟踪、防护栏、负载均衡和日志记录功能 [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+      "intro_fallback": false
+    },
+    {
+      "repo": "makeplane/plane",
+      "url": "https://github.com/makeplane/plane",
+      "description_en": "🔥🔥🔥 Open-source Jira, Linear, Monday, and ClickUp alternative. Plane is a modern project management platform to manage tasks, sprints, docs, and triage.",
+      "stars": 63521,
+      "language": "TypeScript",
+      "topics": [
+        "boards",
+        "bug-tracker",
+        "django",
+        "docker",
+        "gantt",
+        "issue-tracker",
+        "jira",
+        "jira-alternative",
+        "kanban",
+        "linear",
+        "postgresql",
+        "product-management",
+        "project-management",
+        "project-planning",
+        "python",
+        "react",
+        "redis",
+        "typescipt",
+        "vite",
+        "work-management"
+      ],
+      "sources": [
+        "HelloGitHub",
+        "pawelborkar/awesome-repos"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "🔥🔥🔥 开源的Jira、Linear、Monday和ClickUp替代品。Plane是一个现代的项目管理平台，用于管理任务、冲刺、文档和故障诊断。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "janhq/jan",
+      "url": "https://github.com/janhq/jan",
+      "description_en": "Jan is an open source alternative to ChatGPT that runs 100% offline on your computer.",
+      "stars": 46309,
+      "language": "Rust",
+      "topics": [
+        "chatgpt",
+        "gpt",
+        "llamacpp",
+        "llm",
+        "localai",
+        "open-source",
+        "self-hosted",
+        "tauri"
+      ],
+      "sources": [
+        "HelloGitHub",
+        "taishi-i/awesome-ChatGPT-repositories"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "Jan 是一个开源的替代品，相当于 ChatGPT，它可以在您的电脑上完全离线运行。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "karpathy/nn-zero-to-hero",
+      "url": "https://github.com/karpathy/nn-zero-to-hero",
+      "description_en": "Neural Networks: Zero to Hero",
+      "stars": 26113,
+      "language": "Jupyter Notebook",
+      "topics": [],
+      "sources": [
+        "HelloGitHub",
+        "pawelborkar/awesome-repos"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "神经网络：从零到英雄",
+      "intro_fallback": false
+    },
+    {
+      "repo": "sinaptik-ai/pandas-ai",
+      "url": "https://github.com/sinaptik-ai/pandas-ai",
+      "description_en": "Chat with your database or your datalake (SQL, CSV, parquet). PandasAI makes data analysis conversational using LLMs and RAG.",
+      "stars": 23972,
+      "language": "Python",
+      "topics": [
+        "ai",
+        "csv",
+        "data",
+        "data-analysis",
+        "data-science",
+        "data-visualization",
+        "database",
+        "datalake",
+        "gpt-4",
+        "llm",
+        "pandas",
+        "sql",
+        "text-to-sql"
+      ],
+      "sources": [
+        "HelloGitHub",
+        "taishi-i/awesome-ChatGPT-repositories"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "与您的数据库或数据湖（SQL，CSV，parquet）进行交互。PandasAI 利用 LLMs 和 RAG，使数据分析变得更加对话式。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "xifangczy/cat-catch",
+      "url": "https://github.com/xifangczy/cat-catch",
+      "description_en": "猫抓 浏览器资源嗅探扩展 / cat-catch Browser Resource Sniffing Extension",
+      "stars": 23310,
+      "language": "JavaScript",
+      "topics": [
+        "chrome",
+        "chrome-extension",
+        "firefox",
+        "firefox-extension",
+        "javascript",
+        "jquery",
+        "m3u8-downloader",
+        "video-downloader"
+      ],
+      "sources": [
+        "HelloGitHub",
+        "GitHubTrendingRSS"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "猫抓 浏览器资源嗅探扩展 / cat-catch 浏览器资源嗅探扩展程序",
+      "intro_fallback": false
+    },
+    {
+      "repo": "apify/crawlee-python",
+      "url": "https://github.com/apify/crawlee-python",
+      "description_en": "Crawlee—A web scraping and browser automation library for Python to build reliable crawlers. Extract structured data with LLMs via Pydantic AI, or control the browser in natural language with Stagehand. Works with BeautifulSoup, Parsel, Playwright, and raw HTTP. Download HTML, PDF, images, and other files. Proxy rotation included.",
+      "stars": 9697,
+      "language": "Python",
+      "topics": [
+        "apify",
+        "automation",
+        "beautifulsoup",
+        "crawler",
+        "crawling",
+        "headless",
+        "headless-chrome",
+        "parsel",
+        "pip",
+        "playwright",
+        "python",
+        "scraper",
+        "scraping",
+        "selenium",
+        "web-crawler",
+        "web-crawling",
+        "web-scraping"
+      ],
+      "sources": [
+        "GitHub Explore",
+        "taishi-i/awesome-ChatGPT-repositories"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "Crawlee是一种用于Python的网页抓取和浏览器自动化库，用于构建可靠的爬虫。通过Pydantic AI中的LLMs提取结构化数据，或使用Stagehand以自然语言控制浏览器。支持BeautifulSoup、Parsel、Playwright和原始HTTP。可下载HTML、PDF、图像和其他文件，内置代理轮换功能。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "bbycroft/llm-viz",
+      "url": "https://github.com/bbycroft/llm-viz",
+      "description_en": "3D Visualization of an GPT-style LLM",
+      "stars": 5605,
+      "language": "TypeScript",
+      "topics": [],
+      "sources": [
+        "HelloGitHub",
+        "taishi-i/awesome-ChatGPT-repositories"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "GPT风格的大型语言模型的3D可视化",
+      "intro_fallback": false
+    },
+    {
+      "repo": "HKUDS/CLI-Anything",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "description_en": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+      "stars": 68887,
+      "language": "Python",
+      "topics": [],
+      "sources": [
+        "bonfy/github-trending",
+        "GitHubTrendingRSS"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "CLI-Anything：使所有软件成为Agent-Native -- CLI-Hub：https://clianything.cc/",
+      "intro_fallback": false
+    },
+    {
+      "repo": "lukasmasuch/best-of-ml-python",
+      "url": "https://github.com/lukasmasuch/best-of-ml-python",
+      "description_en": "🏆 A ranked list of awesome machine learning Python libraries. Updated weekly.",
+      "stars": 23885,
+      "language": "",
+      "topics": [
+        "automl",
+        "chatgpt",
+        "data-analysis",
+        "data-science",
+        "data-visualization",
+        "data-visualizations",
+        "deep-learning",
+        "gpt",
+        "gpt-3",
+        "jax",
+        "keras",
+        "machine-learning",
+        "ml",
+        "nlp",
+        "python",
+        "pytorch",
+        "scikit-learn",
+        "tensorflow",
+        "transformer"
+      ],
+      "sources": [
+        "best-of-lists",
+        "taishi-i/awesome-ChatGPT-repositories"
+      ],
+      "source": "best-of-lists",
+      "intro_zh": "🏆 一个很棒的机器学习Python库排名列表，每周更新",
+      "intro_fallback": false
+    },
+    {
+      "repo": "Tracer-Cloud/opensre",
+      "url": "https://github.com/Tracer-Cloud/opensre",
+      "description_en": "The open-source agent for CI/CD reliability.",
+      "stars": 17048,
+      "language": "Python",
+      "topics": [
+        "alerting",
+        "ci-cd",
+        "cli",
+        "datadog",
+        "devops",
+        "gitlab-ci",
+        "grafana",
+        "incident-management",
+        "llm",
+        "observability",
+        "ollama",
+        "remediation",
+        "root-cause-analysis",
+        "site-reliability-engineering",
+        "slack"
+      ],
+      "sources": [
+        "bonfy/github-trending",
+        "GitHubTrendingRSS"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "用于CI/CD可靠性的开源代理。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "taranjeet/awesome-gpts",
+      "url": "https://github.com/taranjeet/awesome-gpts",
+      "description_en": "Collection of all the GPTs created by the community",
+      "stars": 1379,
+      "language": "",
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "chatgpt",
+        "gpts",
+        "gptstore",
+        "lists",
+        "resources"
+      ],
+      "sources": [
+        "best-of-lists",
+        "taishi-i/awesome-ChatGPT-repositories"
+      ],
+      "source": "best-of-lists",
+      "intro_zh": "由社区创建的所有GPT集合",
+      "intro_fallback": false
+    }
+  ],
+  "log": [
+    "source HelloGitHub: 247 candidate repos",
+    "source GitHub Explore: 103 candidate repos",
+    "source best-of-lists: 24 candidate repos",
+    "  bonfy: no file for 2026-12-01, using 2026-11-30",
+    "source bonfy/github-trending: 58 candidate repos",
+    "source chinese-independent-developer: 291 candidate repos",
+    "source pawelborkar/awesome-repos: 255 candidate repos",
+    "source taishi-i/awesome-ChatGPT-repositories: 2767 candidate repos",
+    "source GitHubTrendingRSS: 96 candidate repos",
+    "source vitalets/github-trending-repos: 2 candidate repos",
+    "source daily-stars-explorer: 1 candidate repos",
+    "total candidates after merge: 3784",
+    "after 30d dedupe: 3784",
+    "metadata checked: 20, picked: 20",
+    "translated chunk 1: 5 items",
+    "translated chunk 2: 5 items",
+    "translated chunk 3: 5 items",
+    "translated chunk 4: 5 items"
+  ]
+}

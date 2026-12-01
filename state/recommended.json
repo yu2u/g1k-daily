@@ -1,0 +1,22 @@
+{
+  "ollama/ollama": "2026-12-01",
+  "langchain-ai/langchain": "2026-12-01",
+  "microsoft/generative-ai-for-beginners": "2026-12-01",
+  "jingyaogong/minimind": "2026-12-01",
+  "ScrapeGraphAI/Scrapegraph-ai": "2026-12-01",
+  "HandBrake/HandBrake": "2026-12-01",
+  "firecrawl/firecrawl": "2026-12-01",
+  "excalidraw/excalidraw": "2026-12-01",
+  "BerriAI/litellm": "2026-12-01",
+  "makeplane/plane": "2026-12-01",
+  "janhq/jan": "2026-12-01",
+  "karpathy/nn-zero-to-hero": "2026-12-01",
+  "sinaptik-ai/pandas-ai": "2026-12-01",
+  "xifangczy/cat-catch": "2026-12-01",
+  "apify/crawlee-python": "2026-12-01",
+  "bbycroft/llm-viz": "2026-12-01",
+  "HKUDS/CLI-Anything": "2026-12-01",
+  "lukasmasuch/best-of-ml-python": "2026-12-01",
+  "Tracer-Cloud/opensre": "2026-12-01",
+  "taranjeet/awesome-gpts": "2026-12-01"
+}
