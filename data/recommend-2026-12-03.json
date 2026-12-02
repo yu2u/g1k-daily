@@ -1,0 +1,512 @@
+{
+  "date": "2026-12-03",
+  "count": 20,
+  "items": [
+    {
+      "repo": "lukasmasuch/best-of-ml-python",
+      "url": "https://github.com/lukasmasuch/best-of-ml-python",
+      "description_en": "🏆 A ranked list of awesome machine learning Python libraries. Updated weekly.",
+      "stars": 23888,
+      "language": "",
+      "topics": [
+        "automl",
+        "chatgpt",
+        "data-analysis",
+        "data-science",
+        "data-visualization",
+        "data-visualizations",
+        "deep-learning",
+        "gpt",
+        "gpt-3",
+        "jax",
+        "keras",
+        "machine-learning",
+        "ml",
+        "nlp",
+        "python",
+        "pytorch",
+        "scikit-learn",
+        "tensorflow",
+        "transformer"
+      ],
+      "sources": [
+        "best-of-lists",
+        "taishi-i/awesome-ChatGPT-repositories"
+      ],
+      "source": "best-of-lists",
+      "intro_zh": "🏆 一个很棒的机器学习Python库排名列表，每周更新",
+      "intro_fallback": false
+    },
+    {
+      "repo": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "description_en": "Reverse engineer anything with agents, from app behavior down to native binaries.",
+      "stars": 487275,
+      "language": "TypeScript",
+      "topics": [
+        "agent-skills",
+        "ai",
+        "android",
+        "claude-code",
+        "cli",
+        "cpp",
+        "dsh-plugin",
+        "html",
+        "java",
+        "javascript",
+        "linux",
+        "mcp",
+        "nodejs",
+        "python",
+        "rea",
+        "react",
+        "rust",
+        "security",
+        "touhou",
+        "typescript"
+      ],
+      "sources": [
+        "pawelborkar/awesome-repos",
+        "taishi-i/awesome-ChatGPT-repositories"
+      ],
+      "source": "pawelborkar/awesome-repos",
+      "intro_zh": "反向工程任何带有代理的东西，从应用程序行为到本地二进制文件。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "open-webui/open-webui",
+      "url": "https://github.com/open-webui/open-webui",
+      "description_en": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
+      "stars": 160082,
+      "language": "Svelte",
+      "topics": [
+        "ai",
+        "llm",
+        "llm-ui",
+        "llm-webui",
+        "llms",
+        "mcp",
+        "ollama",
+        "ollama-webui",
+        "open-webui",
+        "openai",
+        "openapi",
+        "rag",
+        "self-hosted",
+        "ui",
+        "webui"
+      ],
+      "sources": [
+        "pawelborkar/awesome-repos",
+        "taishi-i/awesome-ChatGPT-repositories"
+      ],
+      "source": "pawelborkar/awesome-repos",
+      "intro_zh": "用户友好的人工智能接口（支持Ollama，OpenAI API，...）",
+      "intro_fallback": false
+    },
+    {
+      "repo": "ggml-org/llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "description_en": "LLM inference in C/C++",
+      "stars": 137049,
+      "language": "C++",
+      "topics": [
+        "ggml"
+      ],
+      "sources": [
+        "taishi-i/awesome-ChatGPT-repositories",
+        "GitHubTrendingRSS"
+      ],
+      "source": "taishi-i/awesome-ChatGPT-repositories",
+      "intro_zh": "LLM 推理在 C/C++ 中",
+      "intro_fallback": false
+    },
+    {
+      "repo": "openai/whisper",
+      "url": "https://github.com/openai/whisper",
+      "description_en": "Robust Speech Recognition via Large-Scale Weak Supervision",
+      "stars": 114033,
+      "language": "Python",
+      "topics": [],
+      "sources": [
+        "pawelborkar/awesome-repos",
+        "taishi-i/awesome-ChatGPT-repositories"
+      ],
+      "source": "pawelborkar/awesome-repos",
+      "intro_zh": "通过大规模弱监督实现强健语音识别",
+      "intro_fallback": false
+    },
+    {
+      "repo": "vllm-project/vllm",
+      "url": "https://github.com/vllm-project/vllm",
+      "description_en": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+      "stars": 98056,
+      "language": "Python",
+      "topics": [
+        "amd",
+        "blackwell",
+        "cuda",
+        "deepseek",
+        "deepseek-v3",
+        "gpt",
+        "gpt-oss",
+        "inference",
+        "kimi",
+        "llama",
+        "llm",
+        "llm-serving",
+        "model-serving",
+        "moe",
+        "openai",
+        "pytorch",
+        "qwen",
+        "qwen3",
+        "tpu",
+        "transformer"
+      ],
+      "sources": [
+        "pawelborkar/awesome-repos",
+        "GitHubTrendingRSS"
+      ],
+      "source": "pawelborkar/awesome-repos",
+      "intro_zh": "针对LLMs的高吞吐量和内存高效的推理和服务引擎",
+      "intro_fallback": false
+    },
+    {
+      "repo": "openai/openai-cookbook",
+      "url": "https://github.com/openai/openai-cookbook",
+      "description_en": "Examples and guides for using the OpenAI API",
+      "stars": 77614,
+      "language": "Jupyter Notebook",
+      "topics": [
+        "chatgpt",
+        "gpt-4",
+        "openai",
+        "openai-api"
+      ],
+      "sources": [
+        "pawelborkar/awesome-repos",
+        "taishi-i/awesome-ChatGPT-repositories"
+      ],
+      "source": "pawelborkar/awesome-repos",
+      "intro_zh": "使用OpenAI API的示例和指南",
+      "intro_fallback": false
+    },
+    {
+      "repo": "nomic-ai/gpt4all",
+      "url": "https://github.com/nomic-ai/gpt4all",
+      "description_en": "GPT4All: Run Local LLMs on Any Device. Open-source and available for commercial use.",
+      "stars": 77335,
+      "language": "C++",
+      "topics": [
+        "ai-chat",
+        "llm-inference"
+      ],
+      "sources": [
+        "pawelborkar/awesome-repos",
+        "taishi-i/awesome-ChatGPT-repositories"
+      ],
+      "source": "pawelborkar/awesome-repos",
+      "intro_zh": "GPT4All：在任何设备上运行本地LLM。开源且可用于商业用途。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "mem0ai/mem0",
+      "url": "https://github.com/mem0ai/mem0",
+      "description_en": "The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.",
+      "stars": 69957,
+      "language": "Python",
+      "topics": [
+        "agentic-memory",
+        "agentic-memory-system",
+        "agents",
+        "ai",
+        "ai-agents",
+        "chatgpt",
+        "genai",
+        "llm",
+        "long-term-memory",
+        "memory",
+        "memory-management",
+        "python",
+        "rag",
+        "state-management"
+      ],
+      "sources": [
+        "pawelborkar/awesome-repos",
+        "taishi-i/awesome-ChatGPT-repositories"
+      ],
+      "source": "pawelborkar/awesome-repos",
+      "intro_zh": "AI代理的记忆层 - 面向AI代理和应用的即插即用记忆基础设施。持久的上下文。为生产环境而构建。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "run-llama/llama_index",
+      "url": "https://github.com/run-llama/llama_index",
+      "description_en": "LlamaIndex is the document processing platform for AI",
+      "stars": 53110,
+      "language": "Python",
+      "topics": [
+        "agents",
+        "application",
+        "data",
+        "fine-tuning",
+        "framework",
+        "llamaindex",
+        "llm",
+        "multi-agents",
+        "rag",
+        "vector-database"
+      ],
+      "sources": [
+        "pawelborkar/awesome-repos",
+        "taishi-i/awesome-ChatGPT-repositories"
+      ],
+      "source": "pawelborkar/awesome-repos",
+      "intro_zh": "LlamaIndex 是人工智能的文档处理平台",
+      "intro_fallback": false
+    },
+    {
+      "repo": "siyuan-note/siyuan",
+      "url": "https://github.com/siyuan-note/siyuan",
+      "description_en": "An open-source, privacy-first, self-hosted knowledge workspace where humans and AI agents work together 开源、隐私优先、自托管的知识工作空间，让人与智能体在此协作",
+      "stars": 47508,
+      "language": "TypeScript",
+      "topics": [
+        "agentic-ai",
+        "ai-agent",
+        "knowledge-base",
+        "local-first",
+        "markdown",
+        "mcp",
+        "mindmap",
+        "note-taking",
+        "self-hosted",
+        "siyuan",
+        "workspace"
+      ],
+      "sources": [
+        "pawelborkar/awesome-repos",
+        "taishi-i/awesome-ChatGPT-repositories"
+      ],
+      "source": "pawelborkar/awesome-repos",
+      "intro_zh": "开源、隐私优先、自托管的知识工作空间，让人类和AI代理在此协作",
+      "intro_fallback": false
+    },
+    {
+      "repo": "vercel-labs/skills",
+      "url": "https://github.com/vercel-labs/skills",
+      "description_en": "The open agent skills tool - npx skills",
+      "stars": 42002,
+      "language": "TypeScript",
+      "topics": [],
+      "sources": [
+        "taishi-i/awesome-ChatGPT-repositories",
+        "GitHubTrendingRSS"
+      ],
+      "source": "taishi-i/awesome-ChatGPT-repositories",
+      "intro_zh": "开放代理技能工具 - npx skills",
+      "intro_fallback": false
+    },
+    {
+      "repo": "sgl-project/sglang",
+      "url": "https://github.com/sgl-project/sglang",
+      "description_en": "SGLang is a high-performance serving framework for large language models and multimodal models.",
+      "stars": 39306,
+      "language": "Python",
+      "topics": [
+        "attention",
+        "blackwell",
+        "cuda",
+        "deepseek",
+        "diffusion",
+        "glm",
+        "gpt-oss",
+        "inference",
+        "llama",
+        "llm",
+        "minimax",
+        "moe",
+        "qwen",
+        "qwen-image",
+        "reinforcement-learning",
+        "transformer",
+        "vlm",
+        "wan"
+      ],
+      "sources": [
+        "taishi-i/awesome-ChatGPT-repositories",
+        "GitHubTrendingRSS"
+      ],
+      "source": "taishi-i/awesome-ChatGPT-repositories",
+      "intro_zh": "SGLang 是一个用于大型语言模型和多模态模型的高性能服务框架。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "openai/openai-agents-python",
+      "url": "https://github.com/openai/openai-agents-python",
+      "description_en": "A lightweight, powerful framework for multi-agent workflows",
+      "stars": 30989,
+      "language": "Python",
+      "topics": [
+        "agents",
+        "ai",
+        "framework",
+        "harness",
+        "llm",
+        "openai",
+        "python"
+      ],
+      "sources": [
+        "pawelborkar/awesome-repos",
+        "taishi-i/awesome-ChatGPT-repositories"
+      ],
+      "source": "pawelborkar/awesome-repos",
+      "intro_zh": "一种轻量级、强大的多智能体工作流框架",
+      "intro_fallback": false
+    },
+    {
+      "repo": "microsoft/semantic-kernel",
+      "url": "https://github.com/microsoft/semantic-kernel",
+      "description_en": "Integrate cutting-edge LLM technology quickly and easily into your apps",
+      "stars": 28827,
+      "language": "C#",
+      "topics": [
+        "ai",
+        "artificial-intelligence",
+        "llm",
+        "openai",
+        "sdk"
+      ],
+      "sources": [
+        "pawelborkar/awesome-repos",
+        "taishi-i/awesome-ChatGPT-repositories"
+      ],
+      "source": "pawelborkar/awesome-repos",
+      "intro_zh": "快速轻松地将最先进的LLM技术集成到您的应用程序中",
+      "intro_fallback": false
+    },
+    {
+      "repo": "jingyaogong/minimind-v",
+      "url": "https://github.com/jingyaogong/minimind-v",
+      "description_en": "👀 Train a 65M-parameter VLM from scratch in just 2h!",
+      "stars": 8935,
+      "language": "Python",
+      "topics": [
+        "artificial-intelligence",
+        "chatgpt",
+        "vision-language-model"
+      ],
+      "sources": [
+        "taishi-i/awesome-ChatGPT-repositories",
+        "GitHubTrendingRSS"
+      ],
+      "source": "taishi-i/awesome-ChatGPT-repositories",
+      "intro_zh": "👀 只需2小时即可从头开始训练一个拥有6500万参数的VLM！",
+      "intro_fallback": false
+    },
+    {
+      "repo": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "description_en": "OpenAI Plugins",
+      "stars": 8527,
+      "language": "JavaScript",
+      "topics": [],
+      "sources": [
+        "taishi-i/awesome-ChatGPT-repositories",
+        "GitHubTrendingRSS"
+      ],
+      "source": "taishi-i/awesome-ChatGPT-repositories",
+      "intro_zh": "OpenAI 插件",
+      "intro_fallback": false
+    },
+    {
+      "repo": "xusenlinzy/api-for-open-llm",
+      "url": "https://github.com/xusenlinzy/api-for-open-llm",
+      "description_en": "Openai style api for open large language models, using LLMs just as chatgpt! Support for LLaMA, LLaMA-2, BLOOM, Falcon, Baichuan, Qwen, Xverse, SqlCoder, CodeLLaMA, ChatGLM, ChatGLM2, ChatGLM3 etc. 开源大模型的统一后端接口",
+      "stars": 2452,
+      "language": "Python",
+      "topics": [
+        "baichuan",
+        "chatglm",
+        "code-llama",
+        "docker",
+        "internlm",
+        "langchain",
+        "llama",
+        "llama2",
+        "llms",
+        "nlp",
+        "openai",
+        "qwen",
+        "sqlcoder",
+        "xverse"
+      ],
+      "sources": [
+        "taishi-i/awesome-ChatGPT-repositories",
+        "GitHubTrendingRSS"
+      ],
+      "source": "taishi-i/awesome-ChatGPT-repositories",
+      "intro_zh": "开放式API，用于开放的大型语言模型，像ChatGPT一样使用LLM。支持LLaMA、LLaMA-2、BLOOM、Falcon、百川、Qwen、Xverse、SqlCoder、CodeLLaMA、ChatGLM、ChatGLM2、ChatGLM3等。开源大模型的统一后端接口",
+      "intro_fallback": false
+    },
+    {
+      "repo": "Anxcye/anx-reader",
+      "url": "https://github.com/Anxcye/anx-reader",
+      "description_en": "Featuring powerful AI capabilities and supporting various e-book formats, it makes reading smarter and more focused.",
+      "stars": 9334,
+      "language": "Dart",
+      "topics": [
+        "dart",
+        "ebook-reader",
+        "flutter"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "具有强大的AI能力，支持多种电子书格式，使阅读更加智能和专注。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "Acode-Foundation/Acode",
+      "url": "https://github.com/Acode-Foundation/Acode",
+      "description_en": "Acode - powerful text/code editor for android/ios",
+      "stars": 8012,
+      "language": "JavaScript",
+      "topics": [
+        "acode",
+        "ai-editor",
+        "android-application",
+        "code-editor",
+        "coding"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "Acode - 为android/ios提供的强大文本/代码编辑器",
+      "intro_fallback": false
+    }
+  ],
+  "log": [
+    "source HelloGitHub: 247 candidate repos",
+    "source GitHub Explore: 103 candidate repos",
+    "source best-of-lists: 24 candidate repos",
+    "  bonfy: no file for 2026-12-03, using 2026-12-01",
+    "source bonfy/github-trending: 58 candidate repos",
+    "source chinese-independent-developer: 296 candidate repos",
+    "source pawelborkar/awesome-repos: 255 candidate repos",
+    "source taishi-i/awesome-ChatGPT-repositories: 2767 candidate repos",
+    "source GitHubTrendingRSS: 94 candidate repos",
+    "source vitalets/github-trending-repos: 2 candidate repos",
+    "source daily-stars-explorer: 1 candidate repos",
+    "total candidates after merge: 3787",
+    "after 30d dedupe: 3747",
+    "metadata checked: 20, picked: 20",
+    "translated chunk 1: 5 items",
+    "translated chunk 2: 5 items",
+    "translated chunk 3: 5 items",
+    "translated chunk 4: 5 items"
+  ]
+}
