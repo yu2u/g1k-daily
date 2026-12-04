@@ -1,0 +1,528 @@
+{
+  "date": "2026-12-04",
+  "count": 20,
+  "items": [
+    {
+      "repo": "lukasmasuch/best-of-ml-python",
+      "url": "https://github.com/lukasmasuch/best-of-ml-python",
+      "description_en": "🏆 A ranked list of awesome machine learning Python libraries. Updated weekly.",
+      "stars": 23890,
+      "language": "",
+      "topics": [
+        "automl",
+        "chatgpt",
+        "data-analysis",
+        "data-science",
+        "data-visualization",
+        "data-visualizations",
+        "deep-learning",
+        "gpt",
+        "gpt-3",
+        "jax",
+        "keras",
+        "machine-learning",
+        "ml",
+        "nlp",
+        "python",
+        "pytorch",
+        "scikit-learn",
+        "tensorflow",
+        "transformer"
+      ],
+      "sources": [
+        "best-of-lists",
+        "taishi-i/awesome-ChatGPT-repositories"
+      ],
+      "source": "best-of-lists",
+      "intro_zh": "🏆 一个很棒的机器学习Python库排名列表，每周更新",
+      "intro_fallback": false
+    },
+    {
+      "repo": "michael-denyer/pstack-claude",
+      "url": "https://github.com/michael-denyer/pstack-claude",
+      "description_en": "Antigravity, Claude Code, Codex, Copilot, DeepSeek Harness, Gemini, Grok Build, Kimi Code, MiniMax Code, Muse, OMP, OpenCode, Pi, Prime Agent, etc versions of Poteto's pstack. Rigorous agent workflows with Cursor primitives translated for other harnesses.",
+      "stars": 5201,
+      "language": "JavaScript",
+      "topics": [
+        "agent-plugin",
+        "agent-skills",
+        "agentic-ai",
+        "anthropic",
+        "antigravity-skills",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "claude-code-skills",
+        "claude-plugin",
+        "claude-skills",
+        "code-review",
+        "codex",
+        "codex-cli",
+        "codex-plugin",
+        "codex-skills",
+        "gemini-cli",
+        "muse-plugin",
+        "opencode",
+        "pstack"
+      ],
+      "sources": [
+        "bonfy/github-trending",
+        "taishi-i/awesome-ChatGPT-repositories"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "反重力，Claude Code，Codex，Copilot，DeepSeek Harness，Gemini，Grok Build，Kimi Code，MiniMax Code，Muse，OMP，OpenCode，Pi，Prime Agent等版本的Poteto的pstack。 严格的代理工作流程，使用Cursor原语转换为其他Harness。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "ggml-org/llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "description_en": "LLM inference in C/C++",
+      "stars": 137175,
+      "language": "C++",
+      "topics": [
+        "ggml"
+      ],
+      "sources": [
+        "taishi-i/awesome-ChatGPT-repositories",
+        "GitHubTrendingRSS"
+      ],
+      "source": "taishi-i/awesome-ChatGPT-repositories",
+      "intro_zh": "LLM 推理在 C/C++ 中",
+      "intro_fallback": false
+    },
+    {
+      "repo": "ByteByteGoHq/system-design-101",
+      "url": "https://github.com/ByteByteGoHq/system-design-101",
+      "description_en": "Explain complex systems using visuals and simple terms. Help you prepare for system design interviews.",
+      "stars": 91520,
+      "language": "",
+      "topics": [
+        "aws",
+        "cloud-computing",
+        "coding-interviews",
+        "computer-science",
+        "interview-questions",
+        "software-architecture",
+        "software-development",
+        "software-engineering",
+        "system-design",
+        "system-design-interview"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "使用视觉和简单的术语来解释复杂的系统，帮助你准备系统设计面试。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "GopeedLab/gopeed",
+      "url": "https://github.com/GopeedLab/gopeed",
+      "description_en": "A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.",
+      "stars": 28668,
+      "language": "Go",
+      "topics": [
+        "android",
+        "bittorrent",
+        "cross-platform",
+        "download-manger",
+        "downloader",
+        "downloadmanager",
+        "ed2k",
+        "flutter",
+        "ftp",
+        "golang",
+        "hls-downloader",
+        "http",
+        "https",
+        "ios",
+        "m3u8-downloader",
+        "macos",
+        "magnet",
+        "torrent",
+        "ubuntu",
+        "windows"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "一个快速的现代下载管理器，支持HTTP、BitTorrent、Magnet、HlS(m3u8)、FTP和ed2k。跨平台，使用Golang和Flutter构建。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "Devolutions/UniGetUI",
+      "url": "https://github.com/Devolutions/UniGetUI",
+      "description_en": "UniGetUI: The Graphical Interface for your package managers. Could be terribly described as a package manager manager to manage your package managers",
+      "stars": 27445,
+      "language": "C#",
+      "topics": [
+        "chocolatey",
+        "cli",
+        "npm",
+        "package",
+        "package-manager",
+        "pip",
+        "scoop",
+        "unigetui",
+        "windows",
+        "windows-10",
+        "windows-11",
+        "winget"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "UniGetUI：您的包管理器的图形界面。可以糟糕地描述为包管理器管理器，用于管理您的包管理器",
+      "intro_fallback": false
+    },
+    {
+      "repo": "Avaiga/taipy",
+      "url": "https://github.com/Avaiga/taipy",
+      "description_en": "Turns Data and AI algorithms into production-ready web applications in no time.",
+      "stars": 19465,
+      "language": "Python",
+      "topics": [
+        "automation",
+        "data-engineering",
+        "data-integration",
+        "data-ops",
+        "data-visualization",
+        "datascience",
+        "developer-tools",
+        "hacktoberfest",
+        "hacktoberfest2023",
+        "job-scheduler",
+        "mlops",
+        "orchestration",
+        "pipeline",
+        "pipelines",
+        "python",
+        "scenario",
+        "scenario-analysis",
+        "taipy-core",
+        "taipy-gui",
+        "workflow"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "将数据和AI算法转化为可用于生产的Web应用程序，且只需短短时间。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "Jackett/Jackett",
+      "url": "https://github.com/Jackett/Jackett",
+      "description_en": "API Support for your favorite torrent trackers",
+      "stars": 16483,
+      "language": "C#",
+      "topics": [
+        "api",
+        "couchpotato",
+        "duckietv",
+        "hacktoberfest",
+        "indexer",
+        "jackett",
+        "lidarr",
+        "medusa",
+        "mylar3",
+        "nefarious",
+        "newznab",
+        "proxy",
+        "radarr",
+        "rss",
+        "rss-proxy",
+        "sickrage",
+        "sonarr",
+        "torrent",
+        "torznab",
+        "trackers"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "API支持您最喜欢的torrent跟踪器",
+      "intro_fallback": false
+    },
+    {
+      "repo": "Cyan4973/xxHash",
+      "url": "https://github.com/Cyan4973/xxHash",
+      "description_en": "Extremely fast non-cryptographic hash algorithm",
+      "stars": 11466,
+      "language": "C",
+      "topics": [
+        "c",
+        "dispersion",
+        "hash",
+        "hash-checksum",
+        "hash-functions",
+        "smhasher",
+        "xxhash"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "极快的非加密哈希算法",
+      "intro_fallback": false
+    },
+    {
+      "repo": "AutoMQ/automq",
+      "url": "https://github.com/AutoMQ/automq",
+      "description_en": "Diskless Kafka® on S3. 10x Cost-Effective. No Cross-AZ Traffic Cost. Autoscale in seconds. Single-digit ms latency. Multi-AZ Availability.",
+      "stars": 10939,
+      "language": "Java",
+      "topics": [
+        "automq",
+        "diskless",
+        "kafka",
+        "serverless"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "无盘Kafka®存储于S3，成本效益10倍，免交区间流量费用，秒级自动扩缩，延迟低至个位数ms，多可用区高可用性。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "Flagsmith/flagsmith",
+      "url": "https://github.com/Flagsmith/flagsmith",
+      "description_en": "Flagsmith is an open-source feature flag platform with remote config and experimentation. Choose from self-hosted or cloud deployment options.",
+      "stars": 10613,
+      "language": "Python",
+      "topics": [
+        "cd",
+        "ci",
+        "continuous-integration",
+        "docker",
+        "feature-flag",
+        "feature-flaggers",
+        "feature-flagging",
+        "feature-flags",
+        "feature-management",
+        "feature-toggles",
+        "flagsmith",
+        "hacktoberfest",
+        "multivariate-testing",
+        "python",
+        "react",
+        "remote-config",
+        "remote-control",
+        "self-hosted"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "Flagsmith是一个开源的功能标志平台，具有远程配置和实验功能。可以选择自托管或云部署选项。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "JSQLParser/JSqlParser",
+      "url": "https://github.com/JSQLParser/JSqlParser",
+      "description_en": "JSqlParser parses an SQL statement and translate it into a hierarchy of Java classes. The generated hierarchy can be navigated using the Visitor Pattern",
+      "stars": 5983,
+      "language": "Java",
+      "topics": [
+        "ast",
+        "hierarchy",
+        "java",
+        "jsqlparser",
+        "mysql",
+        "oracle",
+        "parser",
+        "paypal",
+        "postgresql",
+        "sql",
+        "sql-statement",
+        "sqlserver",
+        "statement"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "JSqlParser 解析 SQL 语句并将其转换为 Java 类的层次结构。 生成的层次结构可以使用访问者模式进行导航",
+      "intro_fallback": false
+    },
+    {
+      "repo": "Jeric-X/SyncClipboard",
+      "url": "https://github.com/Jeric-X/SyncClipboard",
+      "description_en": "跨平台剪贴板同步、历史记录管理工具 / Cross-platform cipboard syncing, history management tool",
+      "stars": 5313,
+      "language": "C#",
+      "topics": [
+        "clipboard"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "跨平台剪贴板同步、历史记录管理工具",
+      "intro_fallback": false
+    },
+    {
+      "repo": "BingyanStudio/LapisCV",
+      "url": "https://github.com/BingyanStudio/LapisCV",
+      "description_en": "📄 Easily create your resume with Markdown on VSCode / Typora / Obsidian",
+      "stars": 5155,
+      "language": "CSS",
+      "topics": [
+        "obsidian",
+        "resume-builder",
+        "resume-template",
+        "typora",
+        "vscode-extension"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "📄 使用 Markdown 在 VSCode / Typora / Obsidian 上轻松创建你的简历",
+      "intro_fallback": false
+    },
+    {
+      "repo": "InkboxSoftware/excelCPU",
+      "url": "https://github.com/InkboxSoftware/excelCPU",
+      "description_en": "16-bit CPU for Excel, and related files",
+      "stars": 4774,
+      "language": "Python",
+      "topics": [],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "16位CPU用于Excel，以及相关文件",
+      "intro_fallback": false
+    },
+    {
+      "repo": "CorsixTH/CorsixTH",
+      "url": "https://github.com/CorsixTH/CorsixTH",
+      "description_en": "Open source clone of Theme Hospital",
+      "stars": 4764,
+      "language": "Lua",
+      "topics": [
+        "game",
+        "opensource",
+        "remake",
+        "strategy-game",
+        "theme-hospital"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "开源版的主题医院克隆版",
+      "intro_fallback": false
+    },
+    {
+      "repo": "BasedHardware/OpenGlass",
+      "url": "https://github.com/BasedHardware/OpenGlass",
+      "description_en": "Turn any glasses into AI-powered smart glasses",
+      "stars": 4250,
+      "language": "C",
+      "topics": [],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "将任意眼镜变成AI智能眼镜",
+      "intro_fallback": false
+    },
+    {
+      "repo": "DamascenoRafael/reminders-menubar",
+      "url": "https://github.com/DamascenoRafael/reminders-menubar",
+      "description_en": "Simple macOS menu bar application to view and interact with reminders. Developed with SwiftUI and using Apple Reminders as a source.",
+      "stars": 4030,
+      "language": "Swift",
+      "topics": [
+        "apple-reminders",
+        "macos",
+        "macos-menubar",
+        "macos-swift",
+        "menubar",
+        "reminders",
+        "swift",
+        "swiftui",
+        "utility"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "一个简单的macOS菜单栏应用，用于查看和与提醒进行交互。使用SwiftUI开发，并以Apple Reminders作为数据源。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "Canop/bacon",
+      "url": "https://github.com/Canop/bacon",
+      "description_en": "background code checker",
+      "stars": 3486,
+      "language": "Rust",
+      "topics": [
+        "cargo",
+        "check",
+        "compilation",
+        "rust",
+        "terminal"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "后台代码检查器",
+      "intro_fallback": false
+    },
+    {
+      "repo": "Celtoys/Remotery",
+      "url": "https://github.com/Celtoys/Remotery",
+      "description_en": "Single C file, Realtime CPU/GPU Profiler with Remote Web Viewer",
+      "stars": 3323,
+      "language": "C",
+      "topics": [
+        "c",
+        "cpu",
+        "cuda",
+        "d3d11",
+        "d3d12",
+        "gpu",
+        "metal",
+        "opengl",
+        "profiler",
+        "vulkan"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "单个C文件，实时CPU/GPU性能分析器，带有远程Web查看器",
+      "intro_fallback": false
+    }
+  ],
+  "log": [
+    "source HelloGitHub: 247 candidate repos",
+    "source GitHub Explore: 103 candidate repos",
+    "source best-of-lists: 24 candidate repos",
+    "  bonfy: no file for 2026-12-04, using 2026-12-02",
+    "source bonfy/github-trending: 58 candidate repos",
+    "source chinese-independent-developer: 298 candidate repos",
+    "source pawelborkar/awesome-repos: 255 candidate repos",
+    "source taishi-i/awesome-ChatGPT-repositories: 2775 candidate repos",
+    "source GitHubTrendingRSS: 94 candidate repos",
+    "source vitalets/github-trending-repos: 2 candidate repos",
+    "source daily-stars-explorer: 1 candidate repos",
+    "total candidates after merge: 3796",
+    "after 30d dedupe: 3737",
+    "meta fail BlackINT3/OpenArk: HTTP Error 404: Not Found",
+    "meta fail DGP-Studio/Snap.Hutao: HTTP Error 404: Not Found",
+    "metadata checked: 23, picked: 20",
+    "translated chunk 1: 5 items",
+    "translated chunk 2: 5 items",
+    "translated chunk 3: 5 items",
+    "translated chunk 4: 5 items"
+  ]
+}
