@@ -1,0 +1,441 @@
+{
+  "date": "2026-12-05",
+  "count": 20,
+  "items": [
+    {
+      "repo": "lukasmasuch/best-of-ml-python",
+      "url": "https://github.com/lukasmasuch/best-of-ml-python",
+      "description_en": "🏆 A ranked list of awesome machine learning Python libraries. Updated weekly.",
+      "stars": 23892,
+      "language": "",
+      "topics": [
+        "automl",
+        "chatgpt",
+        "data-analysis",
+        "data-science",
+        "data-visualization",
+        "data-visualizations",
+        "deep-learning",
+        "gpt",
+        "gpt-3",
+        "jax",
+        "keras",
+        "machine-learning",
+        "ml",
+        "nlp",
+        "python",
+        "pytorch",
+        "scikit-learn",
+        "tensorflow",
+        "transformer"
+      ],
+      "sources": [
+        "best-of-lists",
+        "taishi-i/awesome-ChatGPT-repositories"
+      ],
+      "source": "best-of-lists",
+      "intro_zh": "🏆 一个很棒的机器学习Python库排名列表，每周更新。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "ggml-org/llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "description_en": "LLM inference in C/C++",
+      "stars": 137359,
+      "language": "C++",
+      "topics": [
+        "ggml"
+      ],
+      "sources": [
+        "taishi-i/awesome-ChatGPT-repositories",
+        "GitHubTrendingRSS"
+      ],
+      "source": "taishi-i/awesome-ChatGPT-repositories",
+      "intro_zh": "LLM 推理在 C/C++ 中",
+      "intro_fallback": false
+    },
+    {
+      "repo": "LadybirdBrowser/ladybird",
+      "url": "https://github.com/LadybirdBrowser/ladybird",
+      "description_en": "Truly independent web browser",
+      "stars": 70495,
+      "language": "Rust",
+      "topics": [
+        "browser",
+        "browser-engine"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "真正的独立网页浏览器",
+      "intro_fallback": false
+    },
+    {
+      "repo": "PostHog/posthog",
+      "url": "https://github.com/PostHog/posthog",
+      "description_en": ":hedgehog: PostHog is the leading platform for building self-driving products. Our developer tools – AI observability, analytics, session replay, flags, experiments, error tracking, logs, and more – capture all the context agents need to diagnose problems, uncover opportunities, and ship fixes. Steer it all from Slack, web, desktop, or the MCP.",
+      "stars": 41376,
+      "language": "Python",
+      "topics": [
+        "ab-testing",
+        "ai-analytics",
+        "analytics",
+        "cdp",
+        "data-warehouse",
+        "experiments",
+        "feature-flags",
+        "javascript",
+        "product-analytics",
+        "python",
+        "react",
+        "session-replay",
+        "surveys",
+        "typescript",
+        "web-analytics"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "：小刺猬 PostHog 是构建自主驾驶产品的领先平台。我们的开发者工具——AI 可观察性、分析、会话回放、标志、实验、错误跟踪、日志等——捕获所有上下文代理所需的信息，以诊断问题、发现机会并发布修复。您可以从 Slack、网页、桌面或 MCP 控制所有内容。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "JushBJJ/Mr.-Ranedeer-AI-Tutor",
+      "url": "https://github.com/JushBJJ/Mr.-Ranedeer-AI-Tutor",
+      "description_en": "A GPT-4 AI Tutor Prompt for customizable personalized learning experiences.",
+      "stars": 29522,
+      "language": "",
+      "topics": [
+        "ai",
+        "education",
+        "gpt-4",
+        "llm"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "GPT-4 AI 辅导提示，用于可定制的个性化学习体验。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "openimsdk/open-im-server",
+      "url": "https://github.com/openimsdk/open-im-server",
+      "description_en": "IM Chat OpenClaw",
+      "stars": 16792,
+      "language": "Go",
+      "topics": [
+        "chat",
+        "im",
+        "messaging",
+        "messenger",
+        "openclaw"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "IM聊天 OpenClaw",
+      "intro_fallback": false
+    },
+    {
+      "repo": "Portkey-AI/gateway",
+      "url": "https://github.com/Portkey-AI/gateway",
+      "description_en": "A blazing fast AI Gateway with integrated guardrails. Route to 1,600+ LLMs, 50+ AI Guardrails with 1 fast & friendly API.",
+      "stars": 13480,
+      "language": "TypeScript",
+      "topics": [
+        "ai-gateway",
+        "gateway",
+        "generative-ai",
+        "hacktoberfest",
+        "langchain",
+        "llm",
+        "llm-gateway",
+        "llmops",
+        "llms",
+        "mcp",
+        "mcp-client",
+        "mcp-gateway",
+        "mcp-servers",
+        "model-router",
+        "openai"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "一个速度极快的AI网关，集成了防护栏。通过1个快速且友好的API，可以路由到1,600+个LLMs，50+个AI防护栏。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "RT-Thread/rt-thread",
+      "url": "https://github.com/RT-Thread/rt-thread",
+      "description_en": "RT-Thread is an open source IoT Real-Time Operating System (RTOS).                                                                                                https://rt-thread.github.io/rt-thread/",
+      "stars": 12383,
+      "language": "C",
+      "topics": [
+        "aiot",
+        "arm",
+        "cortex-a",
+        "cortex-m",
+        "embedded-systems",
+        "iot",
+        "kernel",
+        "microcontroller",
+        "microkernel",
+        "mips",
+        "real-time",
+        "risc-v",
+        "rtos"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "RT-Thread 是一个开源的 IoT 实时操作系统（RTOS）。 https://rt-thread.github.io/rt-thread/",
+      "intro_fallback": false
+    },
+    {
+      "repo": "RayTracing/raytracing.github.io",
+      "url": "https://github.com/RayTracing/raytracing.github.io",
+      "description_en": "Main Web Site (Online Books)",
+      "stars": 10778,
+      "language": "HTML",
+      "topics": [
+        "book",
+        "graphics-rendering",
+        "markdeep",
+        "ray-tracing",
+        "raytracing"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "主网站（在线图书）",
+      "intro_fallback": false
+    },
+    {
+      "repo": "NVIDIA/warp",
+      "url": "https://github.com/NVIDIA/warp",
+      "description_en": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+      "stars": 7407,
+      "language": "Python",
+      "topics": [
+        "cuda",
+        "differentiable-programming",
+        "gpu",
+        "gpu-acceleration",
+        "nvidia",
+        "nvidia-warp",
+        "python"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "用于GPU加速的模拟、机器人和机器学习的Python框架。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "SAWARATSUKI/KawaiiLogos",
+      "url": "https://github.com/SAWARATSUKI/KawaiiLogos",
+      "description_en": "",
+      "stars": 6863,
+      "language": "",
+      "topics": [],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "SAWARATSUKI/KawaiiLogos：一个开源项目。",
+      "intro_fallback": true
+    },
+    {
+      "repo": "LukeMathWalker/zero-to-production",
+      "url": "https://github.com/LukeMathWalker/zero-to-production",
+      "description_en": "Code for \"Zero To Production In Rust\", a book on API development using Rust.",
+      "stars": 6583,
+      "language": "Rust",
+      "topics": [
+        "book",
+        "rust"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "Zero To Production In Rust 书中关于使用 Rust 开发 API 的代码",
+      "intro_fallback": false
+    },
+    {
+      "repo": "Lymphatus/caesium-image-compressor",
+      "url": "https://github.com/Lymphatus/caesium-image-compressor",
+      "description_en": "Caesium is an image compression software that helps you store, send and share digital pictures, supporting JPG, PNG, WebP and TIFF formats.   You can quickly reduce the file size (and resolution, if you want) by preserving the overall quality of the image.",
+      "stars": 6528,
+      "language": "C++",
+      "topics": [
+        "caesium",
+        "compression",
+        "cross-platform",
+        "image-compression",
+        "libcaesium",
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "铯是一款图像压缩软件，帮助您存储、发送和分享数字图片，支持JPG、PNG、WebP和TIFF格式。您可以通过保持图像整体质量快速减小文件大小（如果需要，还可以减小分辨率）。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "LLMBook-zh/LLMBook-zh.github.io",
+      "url": "https://github.com/LLMBook-zh/LLMBook-zh.github.io",
+      "description_en": "《大语言模型》作者：赵鑫，李军毅，周昆，唐天一，文继荣",
+      "stars": 4641,
+      "language": "Python",
+      "topics": [
+        "artificial-intelligence",
+        "deep-learning",
+        "deep-neural-networks",
+        "deep-reinforcement-learning",
+        "fine-tuning",
+        "language-model",
+        "large-language-models",
+        "natural-language-processing",
+        "nlp",
+        "pretrained-models"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "作者：赵鑫，李军毅，周昆，唐天一，文继荣",
+      "intro_fallback": false
+    },
+    {
+      "repo": "NetHack/NetHack",
+      "url": "https://github.com/NetHack/NetHack",
+      "description_en": "Official NetHack Git Repository",
+      "stars": 4018,
+      "language": "C",
+      "topics": [
+        "c",
+        "game",
+        "roguelike"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "NetHack 官方 Git 仓库",
+      "intro_fallback": false
+    },
+    {
+      "repo": "Morakito/Real-Time-Rendering-4th-CN",
+      "url": "https://github.com/Morakito/Real-Time-Rendering-4th-CN",
+      "description_en": "《Real-Time Rendering 4th》 (RTR4) 中文翻译",
+      "stars": 3320,
+      "language": "",
+      "topics": [],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "《实时渲染第四版》",
+      "intro_fallback": false
+    },
+    {
+      "repo": "No-Chicken/OV-Watch",
+      "url": "https://github.com/No-Chicken/OV-Watch",
+      "description_en": "A powerful Smart Watch based on STM32, FreeRTOS, LVGL.",
+      "stars": 2636,
+      "language": "C",
+      "topics": [
+        "freertos",
+        "lvgl",
+        "smartwatch",
+        "stm32"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "基于STM32、FreeRTOS、LVGL的强大智能手表。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "LeeeSe/MessAuto",
+      "url": "https://github.com/LeeeSe/MessAuto",
+      "description_en": "自动提取Mac平台的短信和邮箱验证码；Automatic extraction of 2FA codes from iMassage and Mail App for Mac platform",
+      "stars": 1594,
+      "language": "Rust",
+      "topics": [],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "自动提取Mac平台的短信和邮箱验证码；在Mac平台上自动提取iMessage和Mail App中的2FA验证码。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "Mayuresh1611/Paper-Piano",
+      "url": "https://github.com/Mayuresh1611/Paper-Piano",
+      "description_en": "Piano like no other, Piano on Paper",
+      "stars": 799,
+      "language": "Python",
+      "topics": [],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "与众不同的钢琴，纸上钢琴",
+      "intro_fallback": false
+    },
+    {
+      "repo": "RylanBot/awesome-hands-control",
+      "url": "https://github.com/RylanBot/awesome-hands-control",
+      "description_en": "👋 Gesture recognition for software control「手势识别操控程序」",
+      "stars": 352,
+      "language": "TypeScript",
+      "topics": [
+        "human-computer-interaction",
+        "mediapipe"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "手势识别技术可以应用于软件控制，实现用户通过手势操作来控制计算机或其他设备的功能。例如，通过手势可以控制鼠标的移动、点击和滚动，甚至可以触发特定的软件功能或命令。这种技术可以广泛应用于游戏、多媒体控制、虚拟现实等领域，提高用户体验和操作便捷性。",
+      "intro_fallback": false
+    }
+  ],
+  "log": [
+    "source HelloGitHub: 247 candidate repos",
+    "source GitHub Explore: 103 candidate repos",
+    "source best-of-lists: 24 candidate repos",
+    "  bonfy: no file for 2026-12-05, using 2026-12-04",
+    "source bonfy/github-trending: 58 candidate repos",
+    "source chinese-independent-developer: 298 candidate repos",
+    "source pawelborkar/awesome-repos: 255 candidate repos",
+    "source taishi-i/awesome-ChatGPT-repositories: 2775 candidate repos",
+    "source GitHubTrendingRSS: 94 candidate repos",
+    "source vitalets/github-trending-repos: 2 candidate repos",
+    "source daily-stars-explorer: 1 candidate repos",
+    "total candidates after merge: 3796",
+    "after 30d dedupe: 3719",
+    "meta fail BlackINT3/OpenArk: HTTP Error 404: Not Found",
+    "meta fail DGP-Studio/Snap.Hutao: HTTP Error 404: Not Found",
+    "metadata checked: 23, picked: 20",
+    "translated chunk 1: 5 items",
+    "translated chunk 2: 5 items",
+    "translated chunk 3: 5 items",
+    "translated chunk 4: 5 items"
+  ]
+}
