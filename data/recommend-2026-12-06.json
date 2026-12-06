@@ -1,0 +1,520 @@
+{
+  "date": "2026-12-06",
+  "count": 20,
+  "items": [
+    {
+      "repo": "goreleaser/goreleaser",
+      "url": "https://github.com/goreleaser/goreleaser",
+      "description_en": "Release engineering, simplified",
+      "stars": 16193,
+      "language": "Go",
+      "topics": [
+        "announcements",
+        "github-actions",
+        "hacktoberfest",
+        "package",
+        "release-automation",
+        "release-engineering"
+      ],
+      "sources": [
+        "HelloGitHub",
+        "bonfy/github-trending"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "发布工程简化",
+      "intro_fallback": false
+    },
+    {
+      "repo": "Shubhamsaboo/awesome-llm-apps",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+      "description_en": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
+      "stars": 147035,
+      "language": "Python",
+      "topics": [
+        "agents",
+        "llms",
+        "python",
+        "rag"
+      ],
+      "sources": [
+        "bonfy/github-trending",
+        "pawelborkar/awesome-repos"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "100+ AI代理，代理技能和RAG应用 - 免费和开源。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "tt-a1i/archify",
+      "url": "https://github.com/tt-a1i/archify",
+      "description_en": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+      "stars": 104041,
+      "language": "JavaScript",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "architecture-diagram",
+        "claude-code",
+        "claude-skills",
+        "code-analysis",
+        "codex",
+        "coding-agents",
+        "deepseek-harness",
+        "developer-tools",
+        "diagrams",
+        "diagrams-as-code",
+        "dsh-plugin",
+        "flowchart",
+        "llm",
+        "mermaid",
+        "opencode",
+        "software-architecture",
+        "system-design",
+        "visualization"
+      ],
+      "sources": [
+        "bonfy/github-trending",
+        "taishi-i/awesome-ChatGPT-repositories"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "将任何想法、计划或代码库转化为交互式图表或一页式答案：10种图表类型，架构诊断，故事视频和PR演示。Claude Code、Codex、Cursor等的Agent Skill。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "jesseduffield/lazygit",
+      "url": "https://github.com/jesseduffield/lazygit",
+      "description_en": "simple terminal UI for git commands",
+      "stars": 84354,
+      "language": "Go",
+      "topics": [
+        "cli",
+        "git",
+        "terminal"
+      ],
+      "sources": [
+        "bonfy/github-trending",
+        "pawelborkar/awesome-repos"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "简单的终端UI用于git命令",
+      "intro_fallback": false
+    },
+    {
+      "repo": "poteto/hiring-without-whiteboards",
+      "url": "https://github.com/poteto/hiring-without-whiteboards",
+      "description_en": "⭐️  Companies that don't have a broken hiring process",
+      "stars": 53915,
+      "language": "JavaScript",
+      "topics": [
+        "airtable",
+        "hiring",
+        "hiring-without-whiteboards",
+        "interview",
+        "jobs",
+        "tech",
+        "whiteboard"
+      ],
+      "sources": [
+        "bonfy/github-trending",
+        "pawelborkar/awesome-repos"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "⭐️ 没有破碎招聘流程的公司",
+      "intro_fallback": false
+    },
+    {
+      "repo": "remoteintech/remote-jobs",
+      "url": "https://github.com/remoteintech/remote-jobs",
+      "description_en": "Source for remoteintech.company — a community-maintained directory of remote-friendly tech companies",
+      "stars": 41374,
+      "language": "JavaScript",
+      "topics": [
+        "distributed-companies",
+        "hacktoberfest",
+        "jobs-search",
+        "jobsearch",
+        "jobseeker",
+        "remote",
+        "remote-companies",
+        "remote-job",
+        "remote-work"
+      ],
+      "sources": [
+        "bonfy/github-trending",
+        "chinese-independent-developer"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "remoteintech.company 是一个社区维护的远程友好型科技公司目录",
+      "intro_fallback": false
+    },
+    {
+      "repo": "lukasmasuch/best-of-ml-python",
+      "url": "https://github.com/lukasmasuch/best-of-ml-python",
+      "description_en": "🏆 A ranked list of awesome machine learning Python libraries. Updated weekly.",
+      "stars": 23891,
+      "language": "",
+      "topics": [
+        "automl",
+        "chatgpt",
+        "data-analysis",
+        "data-science",
+        "data-visualization",
+        "data-visualizations",
+        "deep-learning",
+        "gpt",
+        "gpt-3",
+        "jax",
+        "keras",
+        "machine-learning",
+        "ml",
+        "nlp",
+        "python",
+        "pytorch",
+        "scikit-learn",
+        "tensorflow",
+        "transformer"
+      ],
+      "sources": [
+        "best-of-lists",
+        "taishi-i/awesome-ChatGPT-repositories"
+      ],
+      "source": "best-of-lists",
+      "intro_zh": "🏆 一个很棒的机器学习Python库排名列表，每周更新",
+      "intro_fallback": false
+    },
+    {
+      "repo": "ggml-org/llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "description_en": "LLM inference in C/C++",
+      "stars": 137773,
+      "language": "C++",
+      "topics": [
+        "ggml"
+      ],
+      "sources": [
+        "taishi-i/awesome-ChatGPT-repositories",
+        "GitHubTrendingRSS"
+      ],
+      "source": "taishi-i/awesome-ChatGPT-repositories",
+      "intro_zh": "LLM 推理在 C/C++ 中",
+      "intro_fallback": false
+    },
+    {
+      "repo": "TranslucentTB/TranslucentTB",
+      "url": "https://github.com/TranslucentTB/TranslucentTB",
+      "description_en": "A lightweight utility that makes the Windows taskbar translucent/transparent.",
+      "stars": 21093,
+      "language": "C++",
+      "topics": [
+        "acrylic",
+        "aero",
+        "blur",
+        "customization",
+        "discord",
+        "fluent-design",
+        "gitter",
+        "taskbar",
+        "undocumented",
+        "windows",
+        "windows-10"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "一种轻量级工具，使Windows任务栏变为半透明或透明。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "Stellarium/stellarium",
+      "url": "https://github.com/Stellarium/stellarium",
+      "description_en": "Stellarium is a free GPL software which renders realistic skies in real time with OpenGL. It is available for Linux/Unix, Windows, macOS and Haiku. With Stellarium, you really see what you can see with your eyes, binoculars or a small telescope.",
+      "stars": 10229,
+      "language": "C++",
+      "topics": [
+        "astronomy",
+        "c",
+        "c-plus-plus",
+        "planetarium",
+        "qt5",
+        "qt6",
+        "science",
+        "sky",
+        "stars",
+        "stellarium",
+        "universe"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "Stellarium 是一款免费的GPL软件，利用OpenGL实时渲染真实的天空。它支持Linux/Unix、Windows、macOS和Haiku操作系统。使用Stellarium，你可以看到用肉眼、双筒望远镜或小型望远镜所能看到的景象。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "TencentARC/PhotoMaker",
+      "url": "https://github.com/TencentARC/PhotoMaker",
+      "description_en": "PhotoMaker [CVPR 2024]",
+      "stars": 10080,
+      "language": "Jupyter Notebook",
+      "topics": [],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "PhotoMaker [CVPR 2024]",
+      "intro_fallback": false
+    },
+    {
+      "repo": "ThreeDotsLabs/watermill",
+      "url": "https://github.com/ThreeDotsLabs/watermill",
+      "description_en": "Building event-driven applications the easy way in Go.",
+      "stars": 9983,
+      "language": "Go",
+      "topics": [
+        "cqrs",
+        "event-driven",
+        "event-sourcing",
+        "events",
+        "go",
+        "golang",
+        "kafka",
+        "nats",
+        "rabbitmq",
+        "reactive",
+        "sagas",
+        "stream-processing",
+        "watermill"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "使用Go轻松构建事件驱动应用程序。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "TingsongYu/PyTorch-Tutorial-2nd",
+      "url": "https://github.com/TingsongYu/PyTorch-Tutorial-2nd",
+      "description_en": "《Pytorch实用教程》（第二版）无论是零基础入门，还是CV、NLP、LLM项目应用，或是进阶工程化部署落地，在这里都有。相信在本书的帮助下，读者将能够轻松掌握 PyTorch 的使用，成为一名优秀的深度学习工程师。",
+      "stars": 4645,
+      "language": "Jupyter Notebook",
+      "topics": [
+        "computer-vision",
+        "deepsort",
+        "diffusion-models",
+        "llm",
+        "onnx",
+        "pytorch",
+        "pytorch-tutorial",
+        "qwen",
+        "tensorrt",
+        "yolov5"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "《PyTorch实用教程》（第二版）涵盖了从零基础入门到CV、NLP、LLM项目应用，以及进阶工程化部署落地等各个方面，相信在本书的帮助下，读者将能够轻松掌握PyTorch的使用，成为一名优秀的深度学习工程师。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "Swordfish90/Lemuroid",
+      "url": "https://github.com/Swordfish90/Lemuroid",
+      "description_en": "All in one emulator on Android!",
+      "stars": 4590,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "emulator",
+        "game-boy",
+        "genesis",
+        "hacktoberfest",
+        "kotlin",
+        "kotlin-android",
+        "libretro",
+        "libretro-frontend",
+        "n64",
+        "nes",
+        "nintendo",
+        "nintendo-ds",
+        "playstation",
+        "psp",
+        "sega",
+        "sega-master-system",
+        "snes"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "安卓上的全能模拟器！",
+      "intro_fallback": false
+    },
+    {
+      "repo": "Textualize/toolong",
+      "url": "https://github.com/Textualize/toolong",
+      "description_en": "A terminal application to view, tail, merge, and search log files (plus JSONL).",
+      "stars": 3971,
+      "language": "Python",
+      "topics": [
+        "jsonl",
+        "rich",
+        "terminal",
+        "terminal-based",
+        "textual",
+        "tui"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "一个终端应用程序，用于查看、跟踪、合并和搜索日志文件（以及JSONL）。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "SinaKarvandi/Hypervisor-From-Scratch",
+      "url": "https://github.com/SinaKarvandi/Hypervisor-From-Scratch",
+      "description_en": "Source code of a multiple series of tutorials about the hypervisor. Available at: https://rayanfam.com/tutorials",
+      "stars": 2695,
+      "language": "C",
+      "topics": [
+        "ept",
+        "hidden-hook",
+        "hypervisor",
+        "tutorial",
+        "vmx",
+        "vt-x"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "有关虚拟机监控程序的多个教程系列的源代码。可在以下网址找到：https://rayanfam.com/tutorials",
+      "intro_fallback": false
+    },
+    {
+      "repo": "WTFAcademy/WTF-zk",
+      "url": "https://github.com/WTFAcademy/WTF-zk",
+      "description_en": "零知识证明入门教程。Comprehensive Zero-Knowledge Proofs Tutorial. #zk #WIP",
+      "stars": 2137,
+      "language": "Jupyter Notebook",
+      "topics": [
+        "abstract-algebra",
+        "bitcoin",
+        "blockchain",
+        "cryptography",
+        "elliptic-curve-cryptography",
+        "elliptic-curves",
+        "ethereum",
+        "group-theory",
+        "number-theory",
+        "snark",
+        "stark",
+        "zero-knowledge",
+        "zero-knowledge-proofs",
+        "zk",
+        "zkp",
+        "zkproof",
+        "zksnarks"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "零知识证明综合教程。零知识证明是一种密码学技术，允许一方向另一方证明某个语句的真实性，而不需要透露任何关于该语句的信息。这种技术在区块链、加密货币和其他需要确保数据隐私和安全的领域具有重要的应用。 \n本教程将全面介绍零知识证明的基础知识、工作原理、应用场景以及相关的技术和工具，包括 zk-SNARKs 和 Bulletproofs 等。同时，我们也将探讨零知识证明在现实世界中的应用案例和未来发展方向。 \n欢迎关注这个教程的更新，获取零知识证明的最新进展和应用实践。 #zk #WIP",
+      "intro_fallback": false
+    },
+    {
+      "repo": "Skythinker616/foc-wheel-legged-robot",
+      "url": "https://github.com/Skythinker616/foc-wheel-legged-robot",
+      "description_en": "Open source materials for a novel structured legged robot, including mechanical design, electronic design, algorithm simulation, and software development.   |   一个新型结构的轮腿机器人开源资料，包含机械设计、电子设计、算法仿真、软件开发等材料",
+      "stars": 1881,
+      "language": "C",
+      "topics": [
+        "android",
+        "esp32",
+        "foc",
+        "fpv",
+        "robot",
+        "simscape-multibody",
+        "solidworks",
+        "stm32"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "一个新型结构的轮腿机器人开源资料，包含机械设计、电子设计、算法仿真、软件开发等材料，包括用于开发新型结构腿ged 机器人的开源材料，如机械设计、电子设计、算法模拟和软件开发。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "TuGraph-family/tugraph-db",
+      "url": "https://github.com/TuGraph-family/tugraph-db",
+      "description_en": "TuGraph: A High Performance Graph Database.",
+      "stars": 1766,
+      "language": "C++",
+      "topics": [
+        "cpp",
+        "cypher",
+        "database",
+        "fastest",
+        "finbench",
+        "graph",
+        "hacktoberfest",
+        "rust",
+        "snb"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "TuGraph：一个高性能图数据库。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "Stigmatoz/web-activity-time-tracker",
+      "url": "https://github.com/Stigmatoz/web-activity-time-tracker",
+      "description_en": "Chrome Extension that tracks and limits time you spent on sites",
+      "stars": 861,
+      "language": "Vue",
+      "topics": [
+        "browser-extension",
+        "chrome-extension",
+        "js",
+        "productivity",
+        "site-blocker",
+        "time-tracker"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "Chrome 扩展程序，用于跟踪和限制您在网站上花费的时间",
+      "intro_fallback": false
+    }
+  ],
+  "log": [
+    "source HelloGitHub: 247 candidate repos",
+    "source GitHub Explore: 103 candidate repos",
+    "source best-of-lists: 24 candidate repos",
+    "  bonfy: no file for 2026-12-06, using 2026-12-05",
+    "source bonfy/github-trending: 53 candidate repos",
+    "source chinese-independent-developer: 300 candidate repos",
+    "source pawelborkar/awesome-repos: 255 candidate repos",
+    "source taishi-i/awesome-ChatGPT-repositories: 2775 candidate repos",
+    "source GitHubTrendingRSS: 94 candidate repos",
+    "source vitalets/github-trending-repos: 2 candidate repos",
+    "source daily-stars-explorer: 1 candidate repos",
+    "total candidates after merge: 3797",
+    "after 30d dedupe: 3699",
+    "meta fail BlackINT3/OpenArk: HTTP Error 404: Not Found",
+    "meta fail DGP-Studio/Snap.Hutao: HTTP Error 404: Not Found",
+    "metadata checked: 23, picked: 20",
+    "translated chunk 1: 5 items",
+    "translated chunk 2: 5 items",
+    "translated chunk 3: 5 items",
+    "translated chunk 4: 5 items"
+  ]
+}
