@@ -1,0 +1,540 @@
+{
+  "date": "2026-12-07",
+  "count": 20,
+  "items": [
+    {
+      "repo": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "description_en": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "stars": 81866,
+      "language": "Python",
+      "topics": [
+        "agent",
+        "ai",
+        "chatgpt",
+        "deepseek",
+        "fine-tuning",
+        "gemma",
+        "image-generation",
+        "llama",
+        "llm",
+        "llms",
+        "openai",
+        "python",
+        "qwen",
+        "reinforcement-learning",
+        "self-hosted",
+        "stable-diffusion",
+        "text-to-speech",
+        "tts",
+        "ui",
+        "unsloth"
+      ],
+      "sources": [
+        "bonfy/github-trending",
+        "pawelborkar/awesome-repos",
+        "GitHubTrendingRSS"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "本地UI用于运行和训练LLMs和扩散模型，支持GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX等。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "microsoft/playwright",
+      "url": "https://github.com/microsoft/playwright",
+      "description_en": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API.",
+      "stars": 101993,
+      "language": "TypeScript",
+      "topics": [
+        "automation",
+        "chrome",
+        "chromium",
+        "e2e-testing",
+        "electron",
+        "end-to-end-testing",
+        "firefox",
+        "javascript",
+        "playwright",
+        "test",
+        "test-automation",
+        "testing",
+        "testing-tools",
+        "web",
+        "webkit"
+      ],
+      "sources": [
+        "GitHub Explore",
+        "GitHubTrendingRSS"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "Playwright 是一个用于 Web 测试和自动化的框架。它允许使用单一的 API 测试 Chromium、Firefox 和 WebKit。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "puppeteer/puppeteer",
+      "url": "https://github.com/puppeteer/puppeteer",
+      "description_en": "JavaScript API for Chrome and Firefox",
+      "stars": 95944,
+      "language": "TypeScript",
+      "topics": [
+        "automation",
+        "chrome",
+        "chromium",
+        "developer-tools",
+        "firefox",
+        "headless-chrome",
+        "node-module",
+        "testing",
+        "web"
+      ],
+      "sources": [
+        "GitHub Explore",
+        "GitHubTrendingRSS"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "Chrome 和 Firefox 的 JavaScript API",
+      "intro_fallback": false
+    },
+    {
+      "repo": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "description_en": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "stars": 58555,
+      "language": "Go",
+      "topics": [
+        "agent",
+        "agent-skills",
+        "code-review",
+        "code-review-assistant",
+        "harness",
+        "repository-level-context"
+      ],
+      "sources": [
+        "bonfy/github-trending",
+        "taishi-i/awesome-ChatGPT-repositories"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "安全、快速、效率高，在阿里巴巴的规模下经过实战考验。混合架构代码审查工具：确定性管道 + LLM Agent，精确的行级评论，内置多语言规则集（NPE、线程安全、XSS、SQL注入），支持OpenAI和Anthropic。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "gofiber/fiber",
+      "url": "https://github.com/gofiber/fiber",
+      "description_en": "⚡️ Express inspired web framework written in Go",
+      "stars": 40444,
+      "language": "Go",
+      "topics": [
+        "express",
+        "expressjs",
+        "fast",
+        "fiber",
+        "flexible",
+        "framework",
+        "friendly",
+        "go",
+        "golang",
+        "hacktoberfest",
+        "hacktoberfest2020",
+        "nodejs",
+        "performance",
+        "rest-api",
+        "web"
+      ],
+      "sources": [
+        "bonfy/github-trending",
+        "pawelborkar/awesome-repos"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "⚡️ Express 风格的 Web 框架，使用 Go 语言编写",
+      "intro_fallback": false
+    },
+    {
+      "repo": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description_en": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "stars": 34972,
+      "language": "JavaScript",
+      "topics": [
+        "antigravity",
+        "claude",
+        "claude-code",
+        "claude-code-hooks",
+        "claude-code-plugins",
+        "claude-code-skill",
+        "codex",
+        "codex-cli",
+        "context-mode",
+        "copilot",
+        "cursor-plugin",
+        "kiro",
+        "mcp",
+        "mcp-server",
+        "mcp-tools",
+        "openclaw",
+        "opencode",
+        "pi-agent",
+        "skills",
+        "zed-extension"
+      ],
+      "sources": [
+        "bonfy/github-trending",
+        "taishi-i/awesome-ChatGPT-repositories"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "免费的本地插件，保持工具输出不在您的编码代理的上下文窗口中。支持沙盒和SQLite FTS5搜索，在上下文中减少99%的字节。支持Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI以及其他4个代理。零遥测。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "jundot/omlx",
+      "url": "https://github.com/jundot/omlx",
+      "description_en": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "stars": 24878,
+      "language": "Python",
+      "topics": [
+        "apple-silicon",
+        "inference-server",
+        "llm",
+        "macos",
+        "mlx",
+        "openai-api"
+      ],
+      "sources": [
+        "bonfy/github-trending",
+        "GitHubTrendingRSS"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "为 Apple Silicon 提供的 LLM 推理服务器，具有连续批处理和 SSD 缓存功能 —— 可从 macOS 菜单栏管理",
+      "intro_fallback": false
+    },
+    {
+      "repo": "lukasmasuch/best-of-ml-python",
+      "url": "https://github.com/lukasmasuch/best-of-ml-python",
+      "description_en": "🏆 A ranked list of awesome machine learning Python libraries. Updated weekly.",
+      "stars": 23891,
+      "language": "",
+      "topics": [
+        "automl",
+        "chatgpt",
+        "data-analysis",
+        "data-science",
+        "data-visualization",
+        "data-visualizations",
+        "deep-learning",
+        "gpt",
+        "gpt-3",
+        "jax",
+        "keras",
+        "machine-learning",
+        "ml",
+        "nlp",
+        "python",
+        "pytorch",
+        "scikit-learn",
+        "tensorflow",
+        "transformer"
+      ],
+      "sources": [
+        "best-of-lists",
+        "taishi-i/awesome-ChatGPT-repositories"
+      ],
+      "source": "best-of-lists",
+      "intro_zh": "🏆 一个很棒的机器学习Python库排名列表，每周更新。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "andrewyng/openworker",
+      "url": "https://github.com/andrewyng/openworker",
+      "description_en": "",
+      "stars": 21722,
+      "language": "Python",
+      "topics": [],
+      "sources": [
+        "bonfy/github-trending",
+        "GitHubTrendingRSS"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "andrewyng/openworker：一个开源的Python项目。",
+      "intro_fallback": true
+    },
+    {
+      "repo": "Hack-with-Github/Awesome-Hacking",
+      "url": "https://github.com/Hack-with-Github/Awesome-Hacking",
+      "description_en": "A collection of various awesome lists for hackers, pentesters and security researchers",
+      "stars": 127548,
+      "language": "",
+      "topics": [
+        "android",
+        "awesome",
+        "bug-bounty",
+        "fuzzing",
+        "hacking",
+        "penetration-testing",
+        "pentesting-windows",
+        "reverse-engineering",
+        "security"
+      ],
+      "sources": [
+        "pawelborkar/awesome-repos",
+        "GitHubTrendingRSS"
+      ],
+      "source": "pawelborkar/awesome-repos",
+      "intro_zh": "针对黑客、渗透测试人员和安全研究人员的各种精彩列表集合",
+      "intro_fallback": false
+    },
+    {
+      "repo": "charmbracelet/bubbletea",
+      "url": "https://github.com/charmbracelet/bubbletea",
+      "description_en": "A powerful little TUI framework 🏗",
+      "stars": 46079,
+      "language": "Go",
+      "topics": [
+        "cli",
+        "elm-architecture",
+        "framework",
+        "functional",
+        "go",
+        "golang",
+        "hacktoberfest",
+        "tui"
+      ],
+      "sources": [
+        "pawelborkar/awesome-repos",
+        "GitHubTrendingRSS"
+      ],
+      "source": "pawelborkar/awesome-repos",
+      "intro_zh": "一个强大的小型TUI框架 🏗",
+      "intro_fallback": false
+    },
+    {
+      "repo": "langchain-ai/langgraph",
+      "url": "https://github.com/langchain-ai/langgraph",
+      "description_en": "Build resilient agents.",
+      "stars": 45946,
+      "language": "Python",
+      "topics": [
+        "agents",
+        "ai",
+        "ai-agents",
+        "chatgpt",
+        "deepagents",
+        "enterprise",
+        "framework",
+        "gemini",
+        "generative-ai",
+        "langchain",
+        "langgraph",
+        "llm",
+        "multiagent",
+        "open-source",
+        "openai",
+        "pydantic",
+        "python",
+        "rag"
+      ],
+      "sources": [
+        "pawelborkar/awesome-repos",
+        "GitHubTrendingRSS"
+      ],
+      "source": "pawelborkar/awesome-repos",
+      "intro_zh": "建立坚韧的代理。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "waybarrios/vllm-mlx",
+      "url": "https://github.com/waybarrios/vllm-mlx",
+      "description_en": "High-performance OpenAI and Anthropic compatible LLM inference server for Apple Silicon. Native MLX, continuous batching, multimodal models, MCP tool calling, and Claude Code support.",
+      "stars": 1666,
+      "language": "Python",
+      "topics": [
+        "anthropic",
+        "anthropic-api",
+        "apple-silicon",
+        "claude-code",
+        "continuous-batching",
+        "inference-server",
+        "llm",
+        "local-llm",
+        "macos",
+        "mcp",
+        "mlx",
+        "multimodal-ai",
+        "openai",
+        "openai-api",
+        "openai-compatible",
+        "speech-to-text",
+        "text-to-speech",
+        "tool-calling",
+        "vision-language-model",
+        "vllm"
+      ],
+      "sources": [
+        "taishi-i/awesome-ChatGPT-repositories",
+        "GitHubTrendingRSS"
+      ],
+      "source": "taishi-i/awesome-ChatGPT-repositories",
+      "intro_zh": "高性能的OpenAI和Anthropic兼容LLM推理服务器，适用于Apple Silicon。支持本地MLX、连续批处理、多模态模型、MCP工具调用和Claude Code。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "abseil/abseil-cpp",
+      "url": "https://github.com/abseil/abseil-cpp",
+      "description_en": "Abseil Common Libraries (C++)",
+      "stars": 18234,
+      "language": "C++",
+      "topics": [],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "Abseil 通用库（C++）",
+      "intro_fallback": false
+    },
+    {
+      "repo": "ai/easings.net",
+      "url": "https://github.com/ai/easings.net",
+      "description_en": "Easing Functions Cheat Sheet",
+      "stars": 8733,
+      "language": "CSS",
+      "topics": [],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "缓动函数速查表",
+      "intro_fallback": false
+    },
+    {
+      "repo": "ahmetb/kubernetes-network-policy-recipes",
+      "url": "https://github.com/ahmetb/kubernetes-network-policy-recipes",
+      "description_en": "Example recipes for Kubernetes Network Policies that you can just copy paste",
+      "stars": 6195,
+      "language": "",
+      "topics": [
+        "kubernetes",
+        "networking",
+        "security"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "Kubernetes 网络策略的示例 recipes，您可以直接复制粘贴使用",
+      "intro_fallback": false
+    },
+    {
+      "repo": "Zxilly/go-size-analyzer",
+      "url": "https://github.com/Zxilly/go-size-analyzer",
+      "description_en": "A tool for analyzing the size of compiled Go binaries, offering cross-platform support, detailed breakdowns, and multiple output formats.",
+      "stars": 2198,
+      "language": "Go",
+      "topics": [
+        "analyzer",
+        "binary",
+        "dependency",
+        "go",
+        "golang",
+        "react",
+        "symbol",
+        "terminal-ui",
+        "treemap",
+        "typescript",
+        "visualization"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "用于分析编译后的Go二进制文件大小的工具，提供跨平台支持、详细分解和多种输出格式。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "ada-url/ada",
+      "url": "https://github.com/ada-url/ada",
+      "description_en": "WHATWG-compliant and fast URL parser written in modern C++, part of Internet Archive, Node.js, Clickhouse, Redpanda, Kong, Telegram, Adguard, Datadog and Cloudflare Workers.",
+      "stars": 1918,
+      "language": "C++",
+      "topics": [
+        "cpp",
+        "neon",
+        "parser",
+        "performance",
+        "simd",
+        "sse2",
+        "url",
+        "whatwg-url"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "WHATWG兼容且快速的URL解析器，使用现代C++编写，是Internet Archive、Node.js、Clickhouse、Redpanda、Kong、Telegram、Adguard、Datadog和Cloudflare Workers的一部分。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "Yu-Core/SwashbucklerDiary",
+      "url": "https://github.com/Yu-Core/SwashbucklerDiary",
+      "description_en": "侠客日记是一个开源、跨平台的本地日记app，使用Blazor开发，支持Android，Windows，macOS，Web，Linux。\"SwashbucklerDiary\" is an open source cross-platform local diary app using Blazor , support Android，Windows，macOS，Web，Linux.",
+      "stars": 1658,
+      "language": "C#",
+      "topics": [
+        "aspnetcore",
+        "blazor",
+        "blazor-hybrid",
+        "blazor-webassembly",
+        "csharp",
+        "maui-blazor"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "侠客日记是一个开源、跨平台的本地日记app，使用Blazor开发，支持Android，Windows，macOS，Web，Linux。它允许用户在不同设备和平台上记录和管理日记，具有良好的兼容性和可扩展性。用户可以使用Blazor技术创建和自定义自己的日记界面，实现个性化的记录和回顾。同时，作为开源软件，侠客日记的源代码对所有用户开放，方便开发者进行二次开发和改进。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "YiNNx/cmd-wrapped",
+      "url": "https://github.com/YiNNx/cmd-wrapped",
+      "description_en": "👩‍💻 A CLI Tool for Command Line Insights",
+      "stars": 1286,
+      "language": "Rust",
+      "topics": [
+        "atuin",
+        "bash",
+        "cli",
+        "commandline",
+        "fish",
+        "rust",
+        "shell",
+        "zsh"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "👩‍💻 一个用于命令行洞察的CLI工具",
+      "intro_fallback": false
+    }
+  ],
+  "log": [
+    "source HelloGitHub: 247 candidate repos",
+    "source GitHub Explore: 103 candidate repos",
+    "source best-of-lists: 24 candidate repos",
+    "  bonfy: no file for 2026-12-07, using 2026-12-06",
+    "source bonfy/github-trending: 51 candidate repos",
+    "source chinese-independent-developer: 303 candidate repos",
+    "source pawelborkar/awesome-repos: 255 candidate repos",
+    "source taishi-i/awesome-ChatGPT-repositories: 2775 candidate repos",
+    "source GitHubTrendingRSS: 62 candidate repos",
+    "source vitalets/github-trending-repos: 2 candidate repos",
+    "source daily-stars-explorer: 1 candidate repos",
+    "total candidates after merge: 3766",
+    "after 30d dedupe: 3655",
+    "meta fail BlackINT3/OpenArk: HTTP Error 404: Not Found",
+    "meta fail DGP-Studio/Snap.Hutao: HTTP Error 404: Not Found",
+    "metadata checked: 23, picked: 20",
+    "translated chunk 1: 5 items",
+    "translated chunk 2: 5 items",
+    "translated chunk 3: 5 items",
+    "translated chunk 4: 5 items"
+  ]
+}
