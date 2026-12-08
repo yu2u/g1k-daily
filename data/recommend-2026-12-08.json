@@ -1,0 +1,528 @@
+{
+  "date": "2026-12-08",
+  "count": 20,
+  "items": [
+    {
+      "repo": "restic/restic",
+      "url": "https://github.com/restic/restic",
+      "description_en": "Fast, secure, efficient backup program",
+      "stars": 37807,
+      "language": "Go",
+      "topics": [
+        "backup",
+        "dedupe",
+        "deduplication",
+        "go",
+        "restic",
+        "secure-by-default"
+      ],
+      "sources": [
+        "HelloGitHub",
+        "bonfy/github-trending"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "快速、安全、效率高的备份程序",
+      "intro_fallback": false
+    },
+    {
+      "repo": "micro-editor/micro",
+      "url": "https://github.com/micro-editor/micro",
+      "description_en": "A modern and intuitive terminal-based text editor",
+      "stars": 30146,
+      "language": "Go",
+      "topics": [
+        "command-line",
+        "cross-platform",
+        "editor",
+        "go",
+        "golang",
+        "micro",
+        "terminal",
+        "text-editor"
+      ],
+      "sources": [
+        "HelloGitHub",
+        "bonfy/github-trending"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "现代且直观的基于终端的文本编辑器",
+      "intro_fallback": false
+    },
+    {
+      "repo": "jaegertracing/jaeger",
+      "url": "https://github.com/jaegertracing/jaeger",
+      "description_en": "CNCF Jaeger, a Distributed Tracing Platform",
+      "stars": 23496,
+      "language": "Go",
+      "topics": [
+        "cncf",
+        "distributed-tracing",
+        "hacktoberfest",
+        "jaeger",
+        "observability",
+        "opentelemetry",
+        "tracing"
+      ],
+      "sources": [
+        "HelloGitHub",
+        "bonfy/github-trending"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "CNCF Jaeger，一个分布式追踪平台",
+      "intro_fallback": false
+    },
+    {
+      "repo": "google/osv.dev",
+      "url": "https://github.com/google/osv.dev",
+      "description_en": "Open source vulnerability DB and triage service.",
+      "stars": 3126,
+      "language": "Go",
+      "topics": [
+        "osv",
+        "osv-schema",
+        "security",
+        "security-tools",
+        "vulnerability",
+        "vulnerability-databases",
+        "vulnerability-management",
+        "vulnerability-scanners"
+      ],
+      "sources": [
+        "GitHub Explore",
+        "bonfy/github-trending"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "开源漏洞数据库和分类服务",
+      "intro_fallback": false
+    },
+    {
+      "repo": "ashishpatel26/500-AI-Agents-Projects",
+      "url": "https://github.com/ashishpatel26/500-AI-Agents-Projects",
+      "description_en": "The 500 AI Agents Projects is a curated collection of AI agent use cases across various industries. It showcases practical applications and provides links to open-source projects for implementation, illustrating how AI agents are transforming sectors such as healthcare, finance, education, retail, and more.",
+      "stars": 41194,
+      "language": "Python",
+      "topics": [
+        "ai-agents",
+        "genai"
+      ],
+      "sources": [
+        "bonfy/github-trending",
+        "pawelborkar/awesome-repos"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "500 AI代理项目是一份跨多个行业的AI代理用例精选集。它展示了实际应用，并提供了开源项目的链接以便实施，阐释了AI代理如何转变医疗保健、金融、教育、零售等多个领域。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "jackwener/OpenCLI",
+      "url": "https://github.com/jackwener/OpenCLI",
+      "description_en": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+      "stars": 32537,
+      "language": "JavaScript",
+      "topics": [
+        "agent-browser",
+        "ai-agent",
+        "ai-agents",
+        "ai-tools",
+        "automation",
+        "browser-automation",
+        "browser-use",
+        "chrome-extension",
+        "claude-code",
+        "cli",
+        "cursor",
+        "developer-tools",
+        "mcp",
+        "opencli",
+        "playwright",
+        "web-automation"
+      ],
+      "sources": [
+        "bonfy/github-trending",
+        "GitHubTrendingRSS"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "将任意网站变为您的CLI，并为AI代理（Claude Code，Cursor，MCP）自动化登录Chrome。170多个内置网站适配器+通用浏览器原语。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "manaflow-ai/cmux",
+      "url": "https://github.com/manaflow-ai/cmux",
+      "description_en": "Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multitasking, organization, and programmability.",
+      "stars": 29114,
+      "language": "Swift",
+      "topics": [
+        "amp",
+        "claude-code",
+        "cli",
+        "codex",
+        "coding-agents",
+        "gemini",
+        "ghostty",
+        "macos",
+        "multiplexer",
+        "multitasking",
+        "opencode",
+        "organization",
+        "parallel-agents",
+        "programmability",
+        "terminal",
+        "terminal-multiplexer",
+        "tmux",
+        "workspace-manager"
+      ],
+      "sources": [
+        "bonfy/github-trending",
+        "taishi-i/awesome-ChatGPT-repositories"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "基于Ghostty的开源macOS终端，具有垂直标签和AI编码代理通知功能。旨在实现多任务处理、组织和可编程性。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "lukasmasuch/best-of-ml-python",
+      "url": "https://github.com/lukasmasuch/best-of-ml-python",
+      "description_en": "🏆 A ranked list of awesome machine learning Python libraries. Updated weekly.",
+      "stars": 23891,
+      "language": "",
+      "topics": [
+        "automl",
+        "chatgpt",
+        "data-analysis",
+        "data-science",
+        "data-visualization",
+        "data-visualizations",
+        "deep-learning",
+        "gpt",
+        "gpt-3",
+        "jax",
+        "keras",
+        "machine-learning",
+        "ml",
+        "nlp",
+        "python",
+        "pytorch",
+        "scikit-learn",
+        "tensorflow",
+        "transformer"
+      ],
+      "sources": [
+        "best-of-lists",
+        "taishi-i/awesome-ChatGPT-repositories"
+      ],
+      "source": "best-of-lists",
+      "intro_zh": "🏆 一个很棒的机器学习Python库排名列表，每周更新。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "RinDig/icm-architect",
+      "url": "https://github.com/RinDig/icm-architect",
+      "description_en": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "stars": 9568,
+      "language": "Python",
+      "topics": [],
+      "sources": [
+        "bonfy/github-trending",
+        "GitHubTrendingRSS"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "代理技能：将任何过程、想法或问题设计为 ICM 工作空间（文件夹结构作为代理架构），或重新组织现有的文件夹成为一个",
+      "intro_fallback": false
+    },
+    {
+      "repo": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description_en": "Autonomous Hacking Agent for Red Team",
+      "stars": 8900,
+      "language": "Python",
+      "topics": [
+        "agent",
+        "ai",
+        "ai-penetration-testing",
+        "autonomous-exploit-testing",
+        "cybersecurity",
+        "generative-ai",
+        "hacking",
+        "langchain",
+        "langgraph",
+        "llm",
+        "pentest",
+        "pentesting"
+      ],
+      "sources": [
+        "bonfy/github-trending",
+        "GitHubTrendingRSS"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "红队自主黑客攻击代理",
+      "intro_fallback": false
+    },
+    {
+      "repo": "ruvnet/ruflo",
+      "url": "https://github.com/ruvnet/ruflo",
+      "description_en": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+      "stars": 83181,
+      "language": "TypeScript",
+      "topics": [
+        "agent-memory",
+        "agent-orchestration",
+        "agentic-ai",
+        "agentic-workflow",
+        "ai-agents",
+        "autonomous-agents",
+        "claude",
+        "claude-code",
+        "codex",
+        "hnsw",
+        "mcp",
+        "mcp-server",
+        "multi-agent",
+        "multi-agent-systems",
+        "plugins",
+        "rvf",
+        "swarm",
+        "swarm-intelligence",
+        "typescript",
+        "vector-search"
+      ],
+      "sources": [
+        "taishi-i/awesome-ChatGPT-repositories",
+        "GitHubTrendingRSS"
+      ],
+      "source": "taishi-i/awesome-ChatGPT-repositories",
+      "intro_zh": "🌊 原始代理整合架构。部署智能多玩家群集，协调自治工作流，并构建对话式人工智能系统。其功能包括自适应记忆、自学习智能、联合、向量RAG集成以及原生Claude Code / Codex / Hermes等多种集成",
+      "intro_fallback": false
+    },
+    {
+      "repo": "balena-io/etcher",
+      "url": "https://github.com/balena-io/etcher",
+      "description_en": "Flash OS images to SD cards & USB drives, safely and easily.",
+      "stars": 34827,
+      "language": "TypeScript",
+      "topics": [
+        "cross-platform",
+        "etcher",
+        "sd-cards",
+        "usb-drives"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "向SD卡和USB驱动器安全、轻松地写入Flash OS镜像。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "audacity/audacity",
+      "url": "https://github.com/audacity/audacity",
+      "description_en": "Audio Editor",
+      "stars": 19279,
+      "language": "C++",
+      "topics": [
+        "audio",
+        "cross-platform",
+        "editor",
+        "gplv2",
+        "qt-application",
+        "qt-qml",
+        "wxwidgets-applications"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "音频编辑器",
+      "intro_fallback": false
+    },
+    {
+      "repo": "aidenybai/million",
+      "url": "https://github.com/aidenybai/million",
+      "description_en": "Optimizing compiler for React",
+      "stars": 17657,
+      "language": "TypeScript",
+      "topics": [
+        "best-practices",
+        "blockdom",
+        "compiler",
+        "hacktoberfest",
+        "memo",
+        "million",
+        "millionjs",
+        "optimization",
+        "optimize",
+        "performance",
+        "preact",
+        "react",
+        "react-hooks",
+        "react-optimize",
+        "renderer",
+        "rendering",
+        "virtual-dom"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "React 优化编译器",
+      "intro_fallback": false
+    },
+    {
+      "repo": "apache/pouchdb",
+      "url": "https://github.com/apache/pouchdb",
+      "description_en": ":kangaroo: - PouchDB is a pocket-sized database.",
+      "stars": 17636,
+      "language": "JavaScript",
+      "topics": [
+        "couchdb",
+        "database",
+        "hacktoberfest",
+        "javascript",
+        "pouchdb"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "袋鼠 - PouchDB 是一个口袋大小的数据库。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "akaunting/akaunting",
+      "url": "https://github.com/akaunting/akaunting",
+      "description_en": "Online Accounting Software",
+      "stars": 10370,
+      "language": "PHP",
+      "topics": [
+        "accounting",
+        "akaunting",
+        "balance",
+        "billing",
+        "bookkeeping",
+        "budget",
+        "crm",
+        "erp",
+        "expenses",
+        "finance",
+        "fintech",
+        "invoices",
+        "invoicing",
+        "laravel",
+        "laravel-application",
+        "money",
+        "payments",
+        "payroll",
+        "php"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "在线会计软件",
+      "intro_fallback": false
+    },
+    {
+      "repo": "andreasfertig/cppinsights",
+      "url": "https://github.com/andreasfertig/cppinsights",
+      "description_en": "C++ Insights - See your source code with the eyes of a compiler",
+      "stars": 4698,
+      "language": "C++",
+      "topics": [
+        "ast",
+        "clang",
+        "cplusplus",
+        "cplusplus-11",
+        "cplusplus-14",
+        "cplusplus-17",
+        "cplusplus-20",
+        "cplusplus-23",
+        "cpp",
+        "cpp11",
+        "cpp14",
+        "cpp17",
+        "cpp20",
+        "cpp23",
+        "cpp26",
+        "llvm"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "C++ Insights - 用编译器的视角看待你的源代码",
+      "intro_fallback": false
+    },
+    {
+      "repo": "antirez/linenoise",
+      "url": "https://github.com/antirez/linenoise",
+      "description_en": "A small self-contained alternative to readline and libedit",
+      "stars": 4389,
+      "language": "C",
+      "topics": [],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "一个小型的、自成体系的readline和libedit的替代品",
+      "intro_fallback": false
+    },
+    {
+      "repo": "asottile/pyupgrade",
+      "url": "https://github.com/asottile/pyupgrade",
+      "description_en": "A tool (and pre-commit hook) to automatically upgrade syntax for newer versions of the language.",
+      "stars": 4126,
+      "language": "Python",
+      "topics": [
+        "linter",
+        "pre-commit",
+        "python"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "一个工具（以及预提交钩子），用于自动为语言的新版本升级语法。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "arry-lee/wereader",
+      "url": "https://github.com/arry-lee/wereader",
+      "description_en": "一个功能全面的微信读书笔记助手 wereader",
+      "stars": 959,
+      "language": "Python",
+      "topics": [
+        "notes",
+        "python",
+        "spider",
+        "weread"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "一个功能全面的WeChat读书笔记助手WeReader",
+      "intro_fallback": false
+    }
+  ],
+  "log": [
+    "source HelloGitHub: 247 candidate repos",
+    "source GitHub Explore: 103 candidate repos",
+    "source best-of-lists: 24 candidate repos",
+    "  bonfy: no file for 2026-12-08, using 2026-12-07",
+    "source bonfy/github-trending: 53 candidate repos",
+    "source chinese-independent-developer: 305 candidate repos",
+    "source pawelborkar/awesome-repos: 255 candidate repos",
+    "source taishi-i/awesome-ChatGPT-repositories: 2775 candidate repos",
+    "source GitHubTrendingRSS: 93 candidate repos",
+    "source vitalets/github-trending-repos: 2 candidate repos",
+    "source daily-stars-explorer: 1 candidate repos",
+    "total candidates after merge: 3793",
+    "after 30d dedupe: 3663",
+    "meta fail BlackINT3/OpenArk: HTTP Error 404: Not Found",
+    "meta fail DGP-Studio/Snap.Hutao: HTTP Error 404: Not Found",
+    "metadata checked: 23, picked: 20",
+    "translated chunk 1: 5 items",
+    "translated chunk 2: 5 items",
+    "translated chunk 3: 5 items",
+    "translated chunk 4: 5 items"
+  ]
+}
