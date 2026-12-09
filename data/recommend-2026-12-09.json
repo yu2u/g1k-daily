@@ -1,0 +1,528 @@
+{
+  "date": "2026-12-09",
+  "count": 20,
+  "items": [
+    {
+      "repo": "rxhanson/Rectangle",
+      "url": "https://github.com/rxhanson/Rectangle",
+      "description_en": "Move and resize windows on macOS with keyboard shortcuts and snap areas",
+      "stars": 30481,
+      "language": "Swift",
+      "topics": [],
+      "sources": [
+        "HelloGitHub",
+        "bonfy/github-trending"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "在macOS上使用键盘快捷键和窗口捕捉区域移动和调整窗口大小",
+      "intro_fallback": false
+    },
+    {
+      "repo": "vinta/awesome-python",
+      "url": "https://github.com/vinta/awesome-python",
+      "description_en": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
+      "stars": 338981,
+      "language": "Python",
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "python",
+        "python-frameworks",
+        "python-libraries",
+        "python-tools"
+      ],
+      "sources": [
+        "bonfy/github-trending",
+        "pawelborkar/awesome-repos"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "解决“我想在Python中做X，应该使用哪种工具？”的最终答案列表",
+      "intro_fallback": false
+    },
+    {
+      "repo": "avelino/awesome-go",
+      "url": "https://github.com/avelino/awesome-go",
+      "description_en": "A curated list of awesome Go frameworks, libraries and software",
+      "stars": 198598,
+      "language": "Go",
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "go",
+        "golang",
+        "golang-library",
+        "hacktoberfest"
+      ],
+      "sources": [
+        "bonfy/github-trending",
+        "pawelborkar/awesome-repos"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "精选的Go框架、库和软件列表",
+      "intro_fallback": false
+    },
+    {
+      "repo": "golang/go",
+      "url": "https://github.com/golang/go",
+      "description_en": "The Go programming language",
+      "stars": 139573,
+      "language": "Go",
+      "topics": [
+        "go",
+        "golang",
+        "language",
+        "programming-language"
+      ],
+      "sources": [
+        "bonfy/github-trending",
+        "pawelborkar/awesome-repos"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "Go编程语言",
+      "intro_fallback": false
+    },
+    {
+      "repo": "nodejs/node",
+      "url": "https://github.com/nodejs/node",
+      "description_en": "Node.js JavaScript runtime ✨🐢🚀✨",
+      "stars": 123799,
+      "language": "JavaScript",
+      "topics": [
+        "javascript",
+        "js",
+        "linux",
+        "macos",
+        "mit",
+        "node",
+        "nodejs",
+        "runtime",
+        "windows"
+      ],
+      "sources": [
+        "bonfy/github-trending",
+        "GitHubTrendingRSS"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "Node.js JavaScript 运行环境 ✨🐢🚀✨",
+      "intro_fallback": false
+    },
+    {
+      "repo": "rohitg00/ai-engineering-from-scratch",
+      "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+      "description_en": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+      "stars": 82757,
+      "language": "Python",
+      "topics": [
+        "agents",
+        "ai",
+        "ai-agents",
+        "ai-engineering",
+        "computer-vision",
+        "course",
+        "deep-learning",
+        "dsh",
+        "from-scratch",
+        "generative-ai",
+        "llm",
+        "machine-learning",
+        "mcp",
+        "python",
+        "rea",
+        "reinforcement-learning",
+        "rust",
+        "transformers",
+        "tutorial",
+        "typescript"
+      ],
+      "sources": [
+        "bonfy/github-trending",
+        "GitHubTrendingRSS"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "学习人工智能工程！学习它，搭建它，交付给他人。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "grafana/grafana",
+      "url": "https://github.com/grafana/grafana",
+      "description_en": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
+      "stars": 78567,
+      "language": "Go",
+      "topics": [
+        "alerting",
+        "analytics",
+        "business-intelligence",
+        "dashboard",
+        "data-visualization",
+        "elasticsearch",
+        "go",
+        "grafana",
+        "hacktoberfest",
+        "influxdb",
+        "metrics",
+        "monitoring",
+        "mysql",
+        "postgres",
+        "prometheus"
+      ],
+      "sources": [
+        "bonfy/github-trending",
+        "GitHubTrendingRSS"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "开放且可组合的可观测性和数据可视化平台。可从诸如Prometheus、Loki、Elasticsearch、InfluxDB、Postgres等多个来源可视化指标、日志和跟踪数据。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "prometheus/prometheus",
+      "url": "https://github.com/prometheus/prometheus",
+      "description_en": "The Prometheus monitoring system and time series database.",
+      "stars": 68491,
+      "language": "Go",
+      "topics": [
+        "alerting",
+        "graphing",
+        "hacktoberfest",
+        "metrics",
+        "monitoring",
+        "prometheus",
+        "time-series"
+      ],
+      "sources": [
+        "bonfy/github-trending",
+        "GitHubTrendingRSS"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "Prometheus 监控系统和时序数据库。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "prettier/prettier",
+      "url": "https://github.com/prettier/prettier",
+      "description_en": "Prettier is an opinionated code formatter.",
+      "stars": 52804,
+      "language": "JavaScript",
+      "topics": [
+        "angular",
+        "ast",
+        "css",
+        "flow",
+        "formatter",
+        "graphql",
+        "html",
+        "javascript",
+        "json",
+        "jsx",
+        "less",
+        "markdown",
+        "prettier",
+        "printer",
+        "scss",
+        "typescript",
+        "vue",
+        "yaml"
+      ],
+      "sources": [
+        "bonfy/github-trending",
+        "GitHubTrendingRSS"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "Prettier是一个有主见的代码格式化工具。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "helm/helm",
+      "url": "https://github.com/helm/helm",
+      "description_en": "The Kubernetes Package Manager",
+      "stars": 30821,
+      "language": "Go",
+      "topics": [
+        "chart",
+        "charts",
+        "cncf",
+        "helm",
+        "kubernetes"
+      ],
+      "sources": [
+        "bonfy/github-trending",
+        "GitHubTrendingRSS"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "Kubernetes 包管理器",
+      "intro_fallback": false
+    },
+    {
+      "repo": "goharbor/harbor",
+      "url": "https://github.com/goharbor/harbor",
+      "description_en": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
+      "stars": 30149,
+      "language": "Go",
+      "topics": [
+        "cloud-native",
+        "cncf",
+        "cncf-project",
+        "container",
+        "container-management",
+        "container-registry",
+        "containers",
+        "docker",
+        "hacktoberfest",
+        "helm",
+        "kubernetes",
+        "registry"
+      ],
+      "sources": [
+        "bonfy/github-trending",
+        "GitHubTrendingRSS"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "Harbor 是一个 CNCF 毕业的开源容器注册表，用于安全地管理容器镜像和其他 OCI 文物，具有策略、基于角色的访问控制、漏洞扫描和签名等功能。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "grafana/loki",
+      "url": "https://github.com/grafana/loki",
+      "description_en": "Like Prometheus, but for logs.",
+      "stars": 29623,
+      "language": "Go",
+      "topics": [
+        "cloudnative",
+        "grafana",
+        "hacktoberfest",
+        "logging",
+        "loki",
+        "prometheus"
+      ],
+      "sources": [
+        "bonfy/github-trending",
+        "GitHubTrendingRSS"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "类似于Prometheus，但用于日志。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "rancher/rancher",
+      "url": "https://github.com/rancher/rancher",
+      "description_en": "Complete container management platform",
+      "stars": 26306,
+      "language": "Go",
+      "topics": [
+        "cattle",
+        "containers",
+        "docker",
+        "kubernetes",
+        "orchestration",
+        "rancher"
+      ],
+      "sources": [
+        "bonfy/github-trending",
+        "GitHubTrendingRSS"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "完整的容器管理平台",
+      "intro_fallback": false
+    },
+    {
+      "repo": "lukasmasuch/best-of-ml-python",
+      "url": "https://github.com/lukasmasuch/best-of-ml-python",
+      "description_en": "🏆 A ranked list of awesome machine learning Python libraries. Updated weekly.",
+      "stars": 23894,
+      "language": "",
+      "topics": [
+        "automl",
+        "chatgpt",
+        "data-analysis",
+        "data-science",
+        "data-visualization",
+        "data-visualizations",
+        "deep-learning",
+        "gpt",
+        "gpt-3",
+        "jax",
+        "keras",
+        "machine-learning",
+        "ml",
+        "nlp",
+        "python",
+        "pytorch",
+        "scikit-learn",
+        "tensorflow",
+        "transformer"
+      ],
+      "sources": [
+        "best-of-lists",
+        "taishi-i/awesome-ChatGPT-repositories"
+      ],
+      "source": "best-of-lists",
+      "intro_zh": "🏆 一个很棒的机器学习Python库排名列表，每周更新。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "fluxcd/flux2",
+      "url": "https://github.com/fluxcd/flux2",
+      "description_en": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
+      "stars": 8782,
+      "language": "Go",
+      "topics": [
+        "continuous-delivery",
+        "gitops",
+        "gitops-toolkit",
+        "helm",
+        "kubernetes",
+        "kustomize"
+      ],
+      "sources": [
+        "bonfy/github-trending",
+        "GitHubTrendingRSS"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "面向Kubernetes的开放且可扩展的持续交付解决方案，由GitOps Toolkit驱动。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "bee-san/Ciphey",
+      "url": "https://github.com/bee-san/Ciphey",
+      "description_en": "⚡ Automatically decrypt encryptions without knowing the key or cipher, decode encodings, and crack hashes ⚡",
+      "stars": 21819,
+      "language": "Rust",
+      "topics": [
+        "artificial-intelligence",
+        "cipher",
+        "cpp",
+        "cryptography",
+        "ctf",
+        "ctf-tools",
+        "cyberchef-magic",
+        "decryption",
+        "deep-neural-network",
+        "encodings",
+        "encryptions",
+        "hacking",
+        "hacktoberfest",
+        "hashes",
+        "natural-language-processing",
+        "pentesting",
+        "python"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "⚡ 自动解密不需要知道密钥或密码的加密，解码编码，并破解哈希 ⚡",
+      "intro_fallback": false
+    },
+    {
+      "repo": "bobbyiliev/introduction-to-bash-scripting",
+      "url": "https://github.com/bobbyiliev/introduction-to-bash-scripting",
+      "description_en": "Free Introduction to Bash Scripting eBook",
+      "stars": 6406,
+      "language": "HTML",
+      "topics": [
+        "100daysofcode",
+        "bash",
+        "bash-script",
+        "bash-scripting",
+        "devops",
+        "ebook",
+        "hacktoberfest",
+        "introduction-to-bash-scripting"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "免费的Bash脚本编程入门电子书",
+      "intro_fallback": false
+    },
+    {
+      "repo": "blackboxo/CleanMyWechat",
+      "url": "https://github.com/blackboxo/CleanMyWechat",
+      "description_en": "自动删除 Windows 和 Mac 电脑端微信缓存数据，包括从所有聊天中自动下载的大量文件、视频、图片等数据内容，解放你的空间。",
+      "stars": 5630,
+      "language": "Python",
+      "topics": [
+        "cache",
+        "cache-storage",
+        "clean",
+        "delete",
+        "disk",
+        "disk-cache",
+        "mac-disk",
+        "mac-wechat",
+        "pyqt",
+        "pyqt5",
+        "python",
+        "wechat"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "自动删除Windows和Mac电脑端微信缓存数据，包括从所有聊天中自动下载的大量文件、视频、图片等数据内容，释放你的存储空间。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "bitnami/containers",
+      "url": "https://github.com/bitnami/containers",
+      "description_en": "Bitnami container images",
+      "stars": 4472,
+      "language": "Shell",
+      "topics": [
+        "bitnami",
+        "containers",
+        "docker",
+        "docker-image",
+        "non-root",
+        "vmware"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "Bitnami 容器镜像",
+      "intro_fallback": false
+    },
+    {
+      "repo": "blossom-editor/blossom",
+      "url": "https://github.com/blossom-editor/blossom",
+      "description_en": "A markdown editor that you can deploy on your own servers to achieve cloud storage and device synchronization（支持私有部署的云端存储双链笔记软件）",
+      "stars": 3797,
+      "language": "Java",
+      "topics": [
+        "blog",
+        "client-server",
+        "editor",
+        "markdown"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "支持私有部署的云端存储双链笔记软件，能够在您的服务器上部署，实现云存储和设备同步的markdown编辑器",
+      "intro_fallback": false
+    }
+  ],
+  "log": [
+    "source HelloGitHub: 247 candidate repos",
+    "source GitHub Explore: 103 candidate repos",
+    "source best-of-lists: 24 candidate repos",
+    "  bonfy: no file for 2026-12-09, using 2026-12-08",
+    "source bonfy/github-trending: 61 candidate repos",
+    "source chinese-independent-developer: 307 candidate repos",
+    "source pawelborkar/awesome-repos: 255 candidate repos",
+    "source taishi-i/awesome-ChatGPT-repositories: 2775 candidate repos",
+    "source GitHubTrendingRSS: 93 candidate repos",
+    "source vitalets/github-trending-repos: 2 candidate repos",
+    "source daily-stars-explorer: 1 candidate repos",
+    "total candidates after merge: 3796",
+    "after 30d dedupe: 3647",
+    "meta fail BlackINT3/OpenArk: HTTP Error 404: Not Found",
+    "meta fail DGP-Studio/Snap.Hutao: HTTP Error 404: Not Found",
+    "metadata checked: 23, picked: 20",
+    "translated chunk 1: 5 items",
+    "translated chunk 2: 5 items",
+    "translated chunk 3: 5 items",
+    "translated chunk 4: 5 items"
+  ]
+}
