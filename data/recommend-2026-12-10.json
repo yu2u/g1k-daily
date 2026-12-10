@@ -1,0 +1,509 @@
+{
+  "date": "2026-12-10",
+  "count": 20,
+  "items": [
+    {
+      "repo": "infiniflow/ragflow",
+      "url": "https://github.com/infiniflow/ragflow",
+      "description_en": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "stars": 95410,
+      "language": "Go",
+      "topics": [
+        "agent-harness",
+        "agent-native-database",
+        "agentic-ai",
+        "agentic-retrieval",
+        "agentic-search",
+        "ai",
+        "ai-agents",
+        "context-engine",
+        "context-engineering",
+        "context-management",
+        "harness-engineering",
+        "knowledge-compilation",
+        "rag",
+        "retrieval-augmented-generation",
+        "retrieval-harness",
+        "search-harness"
+      ],
+      "sources": [
+        "bonfy/github-trending",
+        "taishi-i/awesome-ChatGPT-repositories"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "RAGFlow 是一个原生代理数据库：一个扩展到上下文基础设施的检索增强生成（RAG）引擎。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "description_en": "Hindsight: Agent Memory That Learns",
+      "stars": 69345,
+      "language": "Python",
+      "topics": [
+        "agentic-ai",
+        "agents",
+        "ai-memory",
+        "memory"
+      ],
+      "sources": [
+        "bonfy/github-trending",
+        "GitHubTrendingRSS"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "回顾：一种可以学习的代理记忆",
+      "intro_fallback": false
+    },
+    {
+      "repo": "lukasmasuch/best-of-ml-python",
+      "url": "https://github.com/lukasmasuch/best-of-ml-python",
+      "description_en": "🏆 A ranked list of awesome machine learning Python libraries. Updated weekly.",
+      "stars": 23895,
+      "language": "",
+      "topics": [
+        "automl",
+        "chatgpt",
+        "data-analysis",
+        "data-science",
+        "data-visualization",
+        "data-visualizations",
+        "deep-learning",
+        "gpt",
+        "gpt-3",
+        "jax",
+        "keras",
+        "machine-learning",
+        "ml",
+        "nlp",
+        "python",
+        "pytorch",
+        "scikit-learn",
+        "tensorflow",
+        "transformer"
+      ],
+      "sources": [
+        "best-of-lists",
+        "taishi-i/awesome-ChatGPT-repositories"
+      ],
+      "source": "best-of-lists",
+      "intro_zh": "🏆 一个很棒的机器学习Python库排名列表，每周更新。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "description_en": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "stars": 21348,
+      "language": "Python",
+      "topics": [
+        "agent",
+        "coze",
+        "deepseek",
+        "dify",
+        "dingtalk",
+        "discord",
+        "feishu",
+        "kook",
+        "langbot",
+        "lark",
+        "line",
+        "llm",
+        "n8n",
+        "ollama",
+        "openai",
+        "plugins",
+        "qq",
+        "rag",
+        "telegram",
+        "wechat"
+      ],
+      "sources": [
+        "bonfy/github-trending",
+        "GitHubTrendingRSS"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "用于构建智能IM机器人的生产级平台 - 支持Workflow、Agent、知识库编排和插件系统，适用于Discord、Slack、LINE、Telegram、WeChat（企业微信、企微智能机器人、公众号）、飞书、钉钉、QQ、Matrix等平台。集成了ChatGPT（GPT）、DeepSeek、Dify、n8n、Langflow、Coze、Claude、Gemini、GLM、Ollama、SiliconFlow、Kimi、openclaw和hermes agent、Multica等第三方服务。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "maximhq/bifrost",
+      "url": "https://github.com/maximhq/bifrost",
+      "description_en": "Open-source, high-performance AI gateway that works as your LLM gateway, MCP gateway and agent gateway. One OpenAI-compatible API for 10,000+ models, with failover, load balancing, semantic caching, virtual keys, budgets and MCP Code Mode. Works with any SDK or agent and adds under 200µs of overhead at 5k RPS.",
+      "stars": 10337,
+      "language": "Go",
+      "topics": [
+        "agent-gateway",
+        "ai-gateway",
+        "ai-governance",
+        "api-gateway",
+        "claude-code",
+        "coding-agents",
+        "failover",
+        "gateway",
+        "guardrails",
+        "llm-cost",
+        "llm-gateway",
+        "llm-observability",
+        "llm-proxy",
+        "llm-router",
+        "load-balancing",
+        "mcp-gateway",
+        "model-context-protocol",
+        "model-router",
+        "openai-compatible",
+        "semantic-cache"
+      ],
+      "sources": [
+        "bonfy/github-trending",
+        "taishi-i/awesome-ChatGPT-repositories"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "开源、高性能的AI网关，能够作为您的LLM网关、MCP网关和代理网关。一个兼容OpenAI的API，支持10,000+个模型，具有故障转移、负载均衡、语义缓存、虚拟密钥、预算和MCP代码模式。可以与任何SDK或代理配合使用，在5k RPS下增加的开销小于200µs。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "DeanChensj/jiangshan-map",
+      "url": "https://github.com/DeanChensj/jiangshan-map",
+      "description_en": "江山时序 · 中国历史交互地图时间轴 (403 BCE – Present) | Interactive Historical Atlas of China across 18 dynasties, 200+ territory snapshots, ancient-to-modern place genealogy & classical poetry routes",
+      "stars": 10316,
+      "language": "JavaScript",
+      "topics": [
+        "ancient-china",
+        "cartography",
+        "china-map",
+        "chinese-history",
+        "classical-chinese-poetry",
+        "digital-humanities",
+        "gis",
+        "historical-atlas",
+        "historical-map",
+        "interactive-map"
+      ],
+      "sources": [
+        "bonfy/github-trending",
+        "chinese-independent-developer"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "江山时序 · 中国历史交互地图时间轴（公元前403年 – 现今）| 跨越18个朝代的中国交互历史地图，包含200+个领土快照、古代至现代的地方谱系和经典诗歌路线",
+      "intro_fallback": false
+    },
+    {
+      "repo": "astral-sh/uv",
+      "url": "https://github.com/astral-sh/uv",
+      "description_en": "An extremely fast Python package and project manager, written in Rust.",
+      "stars": 93165,
+      "language": "Rust",
+      "topics": [
+        "packaging",
+        "python",
+        "resolver",
+        "uv"
+      ],
+      "sources": [
+        "pawelborkar/awesome-repos",
+        "GitHubTrendingRSS"
+      ],
+      "source": "pawelborkar/awesome-repos",
+      "intro_zh": "一个极其快速的Python包和项目管理器，使用Rust编写。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "plastic-labs/honcho",
+      "url": "https://github.com/plastic-labs/honcho",
+      "description_en": "Memory library for building stateful agents",
+      "stars": 8452,
+      "language": "Python",
+      "topics": [
+        "agent-memory",
+        "agentic-rag",
+        "ai",
+        "ai-agents",
+        "ai-memory",
+        "context-engineering",
+        "continual-learning",
+        "dsh-plugin",
+        "llm",
+        "memory"
+      ],
+      "sources": [
+        "taishi-i/awesome-ChatGPT-repositories",
+        "GitHubTrendingRSS"
+      ],
+      "source": "taishi-i/awesome-ChatGPT-repositories",
+      "intro_zh": "用于构建有状态代理的内存库",
+      "intro_fallback": false
+    },
+    {
+      "repo": "brunodev85/winlator",
+      "url": "https://github.com/brunodev85/winlator",
+      "description_en": "Android application for running Windows applications with Wine and Box86/Box64",
+      "stars": 20452,
+      "language": "C",
+      "topics": [],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "运行Windows应用程序的Android应用，使用Wine和Box86/Box64",
+      "intro_fallback": false
+    },
+    {
+      "repo": "budtmo/docker-android",
+      "url": "https://github.com/budtmo/docker-android",
+      "description_en": "Android in docker solution with noVNC supported, video recording, mcp server and AI-agent",
+      "stars": 16285,
+      "language": "Python",
+      "topics": [
+        "ai-agent",
+        "android",
+        "android-emulator",
+        "aws",
+        "azure",
+        "cloud",
+        "docker",
+        "docker-android",
+        "emulator",
+        "gcp",
+        "genymotion",
+        "jenkins",
+        "kubernetes",
+        "mcp",
+        "mcp-server",
+        "mobile-app",
+        "novnc",
+        "nvidia",
+        "ollama",
+        "vllm"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "Android 在 Docker 中的解决方案，支持 noVNC、视频录制、MCP 服务器和 AI 代理",
+      "intro_fallback": false
+    },
+    {
+      "repo": "cameron314/concurrentqueue",
+      "url": "https://github.com/cameron314/concurrentqueue",
+      "description_en": "A fast multi-producer, multi-consumer lock-free concurrent queue for C++11",
+      "stars": 12556,
+      "language": "C++",
+      "topics": [],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "一种适用于C++11的快速多生产者、多消费者无锁并发队列",
+      "intro_fallback": false
+    },
+    {
+      "repo": "breezy-weather/breezy-weather",
+      "url": "https://github.com/breezy-weather/breezy-weather",
+      "description_en": "A feature-rich weather app with good visualizations and more than 50 sources.",
+      "stars": 12287,
+      "language": "Kotlin",
+      "topics": [],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "具有丰富功能的天气应用，拥有良好的可视化效果，并且拥有超过50个来源。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "bpmn-io/bpmn-js",
+      "url": "https://github.com/bpmn-io/bpmn-js",
+      "description_en": "A BPMN 2.0 rendering toolkit and web modeler.",
+      "stars": 9784,
+      "language": "JavaScript",
+      "topics": [
+        "bpmn",
+        "bpmn-js",
+        "browser",
+        "hacktoberfest",
+        "javascript",
+        "modeler",
+        "toolkit"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "BPMN 2.0 渲染工具包和网页模型设计器",
+      "intro_fallback": false
+    },
+    {
+      "repo": "cmus/cmus",
+      "url": "https://github.com/cmus/cmus",
+      "description_en": "Small, fast and powerful console music player for Unix-like operating systems.",
+      "stars": 6311,
+      "language": "C",
+      "topics": [],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "适用于类Unix操作系统的小型、快速、强大的控制台音乐播放器。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "charmbracelet/freeze",
+      "url": "https://github.com/charmbracelet/freeze",
+      "description_en": "Generate images of code and terminal output 📸",
+      "stars": 4939,
+      "language": "Go",
+      "topics": [],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "生成代码和终端输出的图像 📸",
+      "intro_fallback": false
+    },
+    {
+      "repo": "coleifer/sqlite-web",
+      "url": "https://github.com/coleifer/sqlite-web",
+      "description_en": "Web-based SQLite database browser written in Python",
+      "stars": 4194,
+      "language": "Python",
+      "topics": [
+        "database",
+        "flask",
+        "python",
+        "sqlite"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "用Python编写的基于Web的SQLite数据库浏览器",
+      "intro_fallback": false
+    },
+    {
+      "repo": "bostrot/wslmanager",
+      "url": "https://github.com/bostrot/wslmanager",
+      "description_en": "GUI for the Windows Subsystem for Linux — and native Linux/macOS VMs on Mac. Install, back up, move and configure distros without CLI flags; AI assistant with tools, MCP server for agents, remote WSL over SSH.",
+      "stars": 4097,
+      "language": "Dart",
+      "topics": [
+        "ai",
+        "developer-tools",
+        "docker",
+        "flutter",
+        "gui",
+        "llm",
+        "macos",
+        "mcp",
+        "model-context-protocol",
+        "rootfs",
+        "turnkey",
+        "virtual-machine",
+        "virtualization",
+        "windows",
+        "windows-subsystem-for-linux",
+        "wsl",
+        "wsl2"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "适用于Windows子系统Linux的GUI——以及在Mac上运行的原生Linux/macOS VM。无需CLI标志即可安装、备份、移动和配置发行版；配备工具的AI助手、MCP服务器用于代理、通过SSH远程访问WSL。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "context-labs/mactop",
+      "url": "https://github.com/context-labs/mactop",
+      "description_en": "mactop - Apple Silicon Monitor Top",
+      "stars": 2350,
+      "language": "Go",
+      "topics": [
+        "apple",
+        "apple-silicon",
+        "arm64",
+        "asitop",
+        "cpu-monitoring",
+        "go",
+        "golang",
+        "gpu-monitoring",
+        "macos",
+        "monitoring",
+        "terminal",
+        "termui",
+        "top"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "mactop - 苹果硅片显示器顶部",
+      "intro_fallback": false
+    },
+    {
+      "repo": "codeplea/genann",
+      "url": "https://github.com/codeplea/genann",
+      "description_en": "simple neural network library in C99",
+      "stars": 2305,
+      "language": "C",
+      "topics": [
+        "ann",
+        "backpropagation",
+        "c",
+        "feedforward-neural-network",
+        "genetic-algorithm",
+        "machine-learning",
+        "neural-network",
+        "single-file",
+        "tiny"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "C99简单神经网络库",
+      "intro_fallback": false
+    },
+    {
+      "repo": "cameron-goddard/Minesweeper-Desktop",
+      "url": "https://github.com/cameron-goddard/Minesweeper-Desktop",
+      "description_en": "A modern Minesweeper app for the Mac",
+      "stars": 253,
+      "language": "Swift",
+      "topics": [
+        "appkit",
+        "gameplaykit",
+        "macos",
+        "minesweeper",
+        "swift"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "适用于Mac的现代扫雷应用程序",
+      "intro_fallback": false
+    }
+  ],
+  "log": [
+    "source HelloGitHub: 247 candidate repos",
+    "source GitHub Explore: 103 candidate repos",
+    "source best-of-lists: 24 candidate repos",
+    "  bonfy: no file for 2026-12-10, using 2026-12-09",
+    "source bonfy/github-trending: 59 candidate repos",
+    "source chinese-independent-developer: 309 candidate repos",
+    "source pawelborkar/awesome-repos: 255 candidate repos",
+    "source taishi-i/awesome-ChatGPT-repositories: 2775 candidate repos",
+    "source GitHubTrendingRSS: 35 candidate repos",
+    "source vitalets/github-trending-repos: 2 candidate repos",
+    "source daily-stars-explorer: 1 candidate repos",
+    "total candidates after merge: 3757",
+    "after 30d dedupe: 3594",
+    "meta fail BlackINT3/OpenArk: HTTP Error 404: Not Found",
+    "meta fail DGP-Studio/Snap.Hutao: HTTP Error 404: Not Found",
+    "metadata checked: 23, picked: 20",
+    "translated chunk 1: 5 items",
+    "translated chunk 2: 5 items",
+    "translated chunk 3: 5 items",
+    "translated chunk 4: 5 items"
+  ]
+}
