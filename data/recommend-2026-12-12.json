@@ -3,32 +3,111 @@
   "count": 20,
   "items": [
     {
-      "repo": "NousResearch/hermes-agent",
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "description_en": "The agent that grows with you",
-      "stars": 270624,
+      "repo": "D4Vinci/Scrapling",
+      "url": "https://github.com/D4Vinci/Scrapling",
+      "description_en": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev",
+      "stars": 109144,
       "language": "Python",
       "topics": [
         "ai",
-        "ai-agent",
+        "ai-scraping",
+        "automation",
+        "crawler",
+        "crawling",
+        "crawling-python",
+        "data",
+        "data-extraction",
+        "mcp",
+        "mcp-server",
+        "playwright",
+        "python",
+        "scraping",
+        "selectors",
+        "stealth",
+        "web-scraper",
+        "web-scraping",
+        "web-scraping-python",
+        "webscraping",
+        "xpath"
+      ],
+      "sources": [
+        "GitHub Explore",
+        "bonfy/github-trending"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "🕷️ 最好的网页抓取框架，可以处理从单个请求到大规模爬取的一切！不要害羞，加入这里：https://discord.gg/EMgGbDceNQ，并在这里关注每日技巧和窍门：https://x.com/Scrapling_dev",
+      "intro_fallback": false
+    },
+    {
+      "repo": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description_en": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "stars": 210156,
+      "language": "JavaScript",
+      "topics": [
+        "agent-skills",
         "ai-agents",
-        "anthropic",
-        "chatgpt",
         "claude",
         "claude-code",
-        "codex",
-        "hermes",
-        "hermes-agent",
+        "claude-code-plugin",
+        "cursor-rules",
+        "developer-tools",
         "llm",
-        "nous-research",
-        "openai"
+        "prompt-engineering",
+        "yagni"
       ],
       "sources": [
         "bonfy/github-trending",
         "GitHubTrendingRSS"
       ],
       "source": "bonfy/github-trending",
-      "intro_zh": "与你一起成长的代理商",
+      "intro_zh": "让你的AI代理像房间里最懒的资深开发人员一样思考。最好的代码是你从未写过的代码。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "description_en": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "stars": 85981,
+      "language": "JavaScript",
+      "topics": [],
+      "sources": [
+        "bonfy/github-trending",
+        "GitHubTrendingRSS"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "用于多阶段安全审计的编码代理技能，具有独立验证的机器可读发现结果",
+      "intro_fallback": false
+    },
+    {
+      "repo": "yetone/magpie",
+      "url": "https://github.com/yetone/magpie",
+      "description_en": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
+      "stars": 48094,
+      "language": "Go",
+      "topics": [
+        "ai-agents",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "codex",
+        "deepseek",
+        "gemini-cli",
+        "github-copilot",
+        "glm",
+        "kimi",
+        "linux",
+        "llm",
+        "llm-gateway",
+        "macos",
+        "windows"
+      ],
+      "sources": [
+        "bonfy/github-trending",
+        "taishi-i/awesome-ChatGPT-repositories"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "汇集所有你付费的计划 —— Claude、ChatGPT、Copilot、GLM Coding Plan、Kimi Code 等 —— 并在任何代理中使用它们：Claude Code、Codex、Claude Desktop 等。当一个计划用完后，下一个计划自动接替。",
       "intro_fallback": false
     },
     {
@@ -63,413 +142,346 @@
         "taishi-i/awesome-ChatGPT-repositories"
       ],
       "source": "best-of-lists",
-      "intro_zh": "🏆 一个很棒的机器学习Python库排名列表，每周更新。",
+      "intro_zh": "🏆 一个很棒的机器学习Python库排名列表，每周更新",
       "intro_fallback": false
     },
     {
-      "repo": "forcedotcom/sf-skills",
-      "url": "https://github.com/forcedotcom/sf-skills",
-      "description_en": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
-      "stars": 1461,
+      "repo": "KKKKhazix/khazix-skills",
+      "url": "https://github.com/KKKKhazix/khazix-skills",
+      "description_en": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+      "stars": 23646,
       "language": "Python",
-      "topics": [],
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude",
+        "claude-code",
+        "codex",
+        "developer-tools",
+        "llm",
+        "skills",
+        "vibe-coding"
+      ],
       "sources": [
         "bonfy/github-trending",
         "GitHubTrendingRSS"
       ],
       "source": "bonfy/github-trending",
-      "intro_zh": "Salesforce 精选的代理技能集合，用于构建应用程序。针对 Agentforce Vibes 进行优化，与所有 AI 工具兼容。",
+      "intro_zh": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
       "intro_fallback": false
     },
     {
-      "repo": "datalab-to/marker",
-      "url": "https://github.com/datalab-to/marker",
-      "description_en": "Convert PDF to markdown + JSON quickly with high accuracy",
-      "stars": 41236,
+      "repo": "xtool-org/xtool",
+      "url": "https://github.com/xtool-org/xtool",
+      "description_en": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
+      "stars": 17725,
+      "language": "Swift",
+      "topics": [
+        "ios",
+        "linux",
+        "swift",
+        "swift-package-manager",
+        "windows",
+        "xcode"
+      ],
+      "sources": [
+        "bonfy/github-trending",
+        "GitHubTrendingRSS"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "跨平台Xcode替代品，在Linux、Windows、macOS上使用SwiftPM构建和部署iOS应用。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "MervinPraison/PraisonAI",
+      "url": "https://github.com/MervinPraison/PraisonAI",
+      "description_en": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+      "stars": 10128,
       "language": "Python",
       "topics": [
-        "deep-learning",
-        "document-conversion",
-        "document-parsing",
-        "docx",
-        "epub",
+        "agents",
+        "ai",
+        "ai-agent-framework",
+        "ai-agent-sdk",
+        "ai-agents",
+        "ai-agents-sdk",
+        "aiagents",
+        "air-gapped",
+        "framework",
         "llm",
-        "markdown",
-        "ocr",
-        "optical-character-recognition",
-        "pdf",
-        "pdf-converter",
-        "pdf-parser",
-        "pdf-to-markdown",
-        "pptx",
+        "multi-agent",
+        "multi-agent-system",
+        "multi-agents",
+        "on-premise",
+        "openclaw",
+        "private-ai",
         "python",
-        "table-extraction"
+        "regulated-industries",
+        "self-hosted"
       ],
       "sources": [
-        "HelloGitHub"
+        "bonfy/github-trending",
+        "GitHubTrendingRSS"
       ],
-      "source": "HelloGitHub",
-      "intro_zh": "快速高精度地将PDF转换为markdown + JSON",
+      "source": "bonfy/github-trending",
+      "intro_zh": "针对高度受监管团队和任何希望在自己的电脑上使用AI的人的私人AI代理。开源Python代理框架，能够完全离线运行。",
       "intro_fallback": false
     },
     {
-      "repo": "doocs/source-code-hunter",
-      "url": "https://github.com/doocs/source-code-hunter",
-      "description_en": "😱 从源码层面，剖析挖掘互联网行业主流技术的底层实现原理，为广大开发者 “提升技术深度” 提供便利。目前开放 Spring 全家桶，Mybatis、Netty、Dubbo 框架，及 Redis、Tomcat 中间件等",
-      "stars": 23116,
-      "language": "Java",
+      "repo": "weave-os/router",
+      "url": "https://github.com/weave-os/router",
+      "description_en": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+      "stars": 6191,
+      "language": "Go",
       "topics": [
-        "dubbo",
-        "mybatis",
-        "netty",
-        "redis",
-        "sourcecode-analysis",
-        "spring"
+        "agentic-coding",
+        "ai-gateway",
+        "anthropic",
+        "claude-code",
+        "codex",
+        "model-router",
+        "openai-compatible"
       ],
       "sources": [
-        "HelloGitHub"
+        "bonfy/github-trending",
+        "GitHubTrendingRSS"
       ],
-      "source": "HelloGitHub",
-      "intro_zh": "😱 从源码层面，剖析挖掘互联网行业主流技术的底层实现原理，为广大开发者 提升技术深度 提供便利。目前开放 Spring 全家桶，Mybatis、Netty、Dubbo 框架，及 Redis、Tomcat 中间件等",
+      "source": "bonfy/github-trending",
+      "intro_zh": "为代理系统建模的路由器。将每个提示路由到正确的模型，响应时间少于50ms。仅需修改端点，即可减少40-70%的成本。",
       "intro_fallback": false
     },
     {
-      "repo": "datawhalechina/llm-universe",
-      "url": "https://github.com/datawhalechina/llm-universe",
-      "description_en": "本项目是一个面向小白开发者的大模型应用开发教程，在线阅读地址：https://datawhalechina.github.io/llm-universe/",
-      "stars": 14383,
-      "language": "Jupyter Notebook",
-      "topics": [
-        "langchain",
-        "rag"
-      ],
-      "sources": [
-        "HelloGitHub"
-      ],
-      "source": "HelloGitHub",
-      "intro_zh": "该项目是一个针对初学开发者的大型模型应用开发教程，可在线阅读，访问地址为：https://datawhalechina.github.io/llm-universe/",
-      "intro_fallback": false
-    },
-    {
-      "repo": "dip/cmdk",
-      "url": "https://github.com/dip/cmdk",
-      "description_en": "Fast, unstyled command menu React component.",
-      "stars": 13342,
-      "language": "TypeScript",
-      "topics": [
-        "combobox",
-        "command-menu",
-        "command-palette",
-        "radix-ui",
-        "react"
-      ],
-      "sources": [
-        "HelloGitHub"
-      ],
-      "source": "HelloGitHub",
-      "intro_zh": "快速、无样式的命令菜单 React 组件。",
-      "intro_fallback": false
-    },
-    {
-      "repo": "cyrus-and/gdb-dashboard",
-      "url": "https://github.com/cyrus-and/gdb-dashboard",
-      "description_en": "Modular visual interface for GDB in Python",
-      "stars": 12301,
+      "repo": "harry0703/MoneyPrinterTurbo",
+      "url": "https://github.com/harry0703/MoneyPrinterTurbo",
+      "description_en": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
+      "stars": 148914,
       "language": "Python",
       "topics": [
-        "ansi",
-        "assembly",
-        "console",
-        "dashboard",
-        "dashboard-styles",
-        "debugger",
-        "divide",
-        "gdb",
-        "gdb-command",
-        "gdb-commands",
-        "interface",
-        "pygments",
+        "ai-video-generator",
+        "content-creation",
+        "ffmpeg",
+        "instagram-reels",
+        "llm",
         "python",
-        "stylable-attributes",
-        "subcommands",
-        "syntax-highlighting",
-        "terminal",
-        "tty",
-        "visual"
+        "short-video",
+        "subtitles",
+        "text-to-speech",
+        "tiktok",
+        "video-automation",
+        "video-workflow",
+        "workflow-automation",
+        "youtube-shorts"
       ],
       "sources": [
         "HelloGitHub"
       ],
       "source": "HelloGitHub",
-      "intro_zh": "Python中的GDB模块化视觉界面",
+      "intro_zh": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频，能够帮助用户快速创建高质量的视频内容。通过输入主题或关键词，AI 模型可以自动匹配相关的图像、音乐和特效，生成一段引人入胜的短视频。这种技术可以广泛应用于各个领域，如广告、教育、娱乐等。用户无需具备专业的视频编辑技能，就可以轻松制作出吸引人的短视频。",
       "intro_fallback": false
     },
     {
-      "repo": "dreamhunter2333/cloudflare_temp_email",
-      "url": "https://github.com/dreamhunter2333/cloudflare_temp_email",
-      "description_en": "Self-host temporary email on your own domain with Cloudflare Workers. Send and receive mail with attachments and use SMTP, IMAP, or Telegram. | 基于 Cloudflare Workers 自建域名临时邮箱，支持收发邮件、附件、SMTP、IMAP 和 Telegram。",
-      "stars": 12224,
-      "language": "TypeScript",
+      "repo": "facefusion/facefusion",
+      "url": "https://github.com/facefusion/facefusion",
+      "description_en": "Industry leading face manipulation platform",
+      "stars": 31093,
+      "language": "Python",
       "topics": [
-        "cloudflare-email",
-        "cloudflare-pages",
-        "cloudflare-workers",
-        "disposable-email",
-        "email",
-        "free",
-        "self-hosted",
-        "temporary-email"
+        "ai",
+        "deep-fake",
+        "deepfake",
+        "face-swap",
+        "faceswap",
+        "lip-sync",
+        "lipsync"
       ],
       "sources": [
         "HelloGitHub"
       ],
       "source": "HelloGitHub",
-      "intro_zh": "使用 Cloudflare Workers 在自己的域名上自建临时邮箱，支持发送和接收带有附件的邮件，以及使用 SMTP、IMAP 或 Telegram。",
+      "intro_zh": "行业领先的面部操纵平台",
       "intro_fallback": false
     },
     {
-      "repo": "cuixueshe/earthworm",
-      "url": "https://github.com/cuixueshe/earthworm",
-      "description_en": "Open-source origin of Julebu (julebu.ai / julebu.co) — learn English like a game by typing whole sentences, dictation, and active recall.",
-      "stars": 11324,
-      "language": "TypeScript",
+      "repo": "gravitational/teleport",
+      "url": "https://github.com/gravitational/teleport",
+      "description_en": "The easiest, and most secure way to access and protect all of your infrastructure.",
+      "stars": 21187,
+      "language": "Go",
       "topics": [
-        "anki-alternative",
-        "dictation",
-        "duolingo-alternative",
-        "english-learning",
-        "fsrs",
-        "language-learning",
-        "open-source",
-        "sentence-mining",
-        "spaced-repetition",
-        "typing-practice"
+        "audit",
+        "bastion",
+        "certificate",
+        "cluster",
+        "database-access",
+        "firewall",
+        "firewalls",
+        "go",
+        "golang",
+        "jumpserver",
+        "kubernetes",
+        "kubernetes-access",
+        "pam",
+        "postgres",
+        "rbac",
+        "rdp",
+        "security",
+        "ssh",
+        "teleport",
+        "teleport-binaries"
       ],
       "sources": [
         "HelloGitHub"
       ],
       "source": "HelloGitHub",
-      "intro_zh": "Julebu 的开源起源（julebu.ai / julebu.co）——通过输入完整句子、听写和主动回忆来像玩游戏一样学习英语。",
+      "intro_zh": "访问和保护所有基础设施的最简单、最安全的方式。",
       "intro_fallback": false
     },
     {
-      "repo": "cumulo-autumn/StreamDiffusion",
-      "url": "https://github.com/cumulo-autumn/StreamDiffusion",
-      "description_en": "StreamDiffusion: A Pipeline-Level Solution for Real-Time Interactive Generation",
-      "stars": 10842,
+      "repo": "getpelican/pelican",
+      "url": "https://github.com/getpelican/pelican",
+      "description_en": "Static site generator that supports Markdown and reST syntax. Powered by Python.",
+      "stars": 13389,
+      "language": "Python",
+      "topics": [
+        "pelican",
+        "python",
+        "static-site-generator"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "支持Markdown和reST语法的静态网站生成器，由Python驱动。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "guoyww/AnimateDiff",
+      "url": "https://github.com/guoyww/AnimateDiff",
+      "description_en": "Official implementation of AnimateDiff.",
+      "stars": 12309,
       "language": "Python",
       "topics": [],
       "sources": [
         "HelloGitHub"
       ],
       "source": "HelloGitHub",
-      "intro_zh": "StreamDiffusion：面向实时交互生成的管道级解决方案",
+      "intro_zh": "AnimateDiff 的官方实现。",
       "intro_fallback": false
     },
     {
-      "repo": "dotnet/yarp",
-      "url": "https://github.com/dotnet/yarp",
-      "description_en": "A toolkit for developing high-performance HTTP reverse proxy applications.",
-      "stars": 9671,
-      "language": "C#",
-      "topics": [],
-      "sources": [
-        "HelloGitHub"
-      ],
-      "source": "HelloGitHub",
-      "intro_zh": "用于开发高性能HTTP反向代理应用程序的工具包。",
-      "intro_fallback": false
-    },
-    {
-      "repo": "crossbeam-rs/crossbeam",
-      "url": "https://github.com/crossbeam-rs/crossbeam",
-      "description_en": "Tools for concurrent programming in Rust",
-      "stars": 8777,
+      "repo": "flxzt/rnote",
+      "url": "https://github.com/flxzt/rnote",
+      "description_en": "Sketch and take handwritten notes.",
+      "stars": 11964,
       "language": "Rust",
       "topics": [
-        "concurrency",
-        "data-structures",
-        "lock-free",
-        "parallelism",
+        "drawing",
+        "gtk",
+        "gtk-rs",
+        "gtk4",
+        "gtk4-rs",
+        "hacktoberfest",
+        "handwriting",
+        "infinite-canvas",
+        "notes",
+        "notes-app",
+        "pdf",
         "rust",
-        "synchronization",
-        "threads"
+        "wacom-tablet"
       ],
       "sources": [
         "HelloGitHub"
       ],
       "source": "HelloGitHub",
-      "intro_zh": "Rust 中的并发编程工具",
+      "intro_zh": "素描并记下手写笔记。",
       "intro_fallback": false
     },
     {
-      "repo": "exadel-inc/CompreFace",
-      "url": "https://github.com/exadel-inc/CompreFace",
-      "description_en": "Leading free and open-source face recognition system",
-      "stars": 8451,
+      "repo": "faisalman/ua-parser-js",
+      "url": "https://github.com/faisalman/ua-parser-js",
+      "description_en": "UAParser.js: The Essential Web Development Tool for User-Agent Detection. Detect Browsers, OS, Devices, Bots, Apps, AI Crawlers, and more. Run in Browser or Node",
+      "stars": 10221,
+      "language": "JavaScript",
+      "topics": [
+        "ai-detection",
+        "analytics",
+        "bot-detection",
+        "browser-detection",
+        "client-hints",
+        "device-detection",
+        "mobile-detection",
+        "user-agent",
+        "user-agent-parser"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "UAParser.js：用于User-Agent检测的必备网页开发工具。检测浏览器、操作系统、设备、机器人、应用程序、AI爬虫等。可在浏览器或Node中运行",
+      "intro_fallback": false
+    },
+    {
+      "repo": "gunnarmorling/1brc",
+      "url": "https://github.com/gunnarmorling/1brc",
+      "description_en": "1️⃣🐝🏎️ The One Billion Row Challenge -- A fun exploration of how quickly 1B rows from a text file can be aggregated with Java",
+      "stars": 8153,
       "language": "Java",
       "topics": [
-        "computer-vision",
-        "docker",
-        "docker-compose",
-        "face-detection",
-        "face-identification",
-        "face-mask-detection",
-        "face-recognition",
-        "face-verification",
-        "facenet",
-        "facial-recognition",
-        "hacktoberfest",
-        "hacktoberfest2021",
-        "insightface",
-        "rest-api"
+        "1brc",
+        "challenges"
       ],
       "sources": [
         "HelloGitHub"
       ],
       "source": "HelloGitHub",
-      "intro_zh": "领先的免费和开源人脸识别系统",
+      "intro_zh": "1️⃣🐝🏎️ 亿行挑战 -- 使用Java探索如何快速聚合文本文件中的10亿行的有趣尝试",
       "intro_fallback": false
     },
     {
-      "repo": "endless-sky/endless-sky",
-      "url": "https://github.com/endless-sky/endless-sky",
-      "description_en": "Space exploration, trading, and combat game.",
-      "stars": 7795,
-      "language": "C++",
-      "topics": [
-        "2d-game",
-        "adventure-game",
-        "arcade-game",
-        "c-plus-plus",
-        "cpp",
-        "endless-sky",
-        "exploration",
-        "free",
-        "game",
-        "game-development",
-        "gamedev",
-        "indie",
-        "modding",
-        "multiplatform",
-        "open-source",
-        "opengl",
-        "opensource",
-        "rpg",
-        "space",
-        "top-down"
-      ],
-      "sources": [
-        "HelloGitHub"
-      ],
-      "source": "HelloGitHub",
-      "intro_zh": "太空探索、交易和战斗游戏",
-      "intro_fallback": false
-    },
-    {
-      "repo": "dustin/go-humanize",
-      "url": "https://github.com/dustin/go-humanize",
-      "description_en": "Go Humans! (formatters for units to human friendly sizes)",
-      "stars": 4861,
-      "language": "Go",
+      "repo": "freedomofpress/dangerzone",
+      "url": "https://github.com/freedomofpress/dangerzone",
+      "description_en": "Take potentially dangerous PDFs, office documents, or images and convert them to safe PDFs",
+      "stars": 5877,
+      "language": "Python",
       "topics": [],
       "sources": [
         "HelloGitHub"
       ],
       "source": "HelloGitHub",
-      "intro_zh": "Go Humans！（用于将单位转换为人类友好大小的格式化工具）",
+      "intro_zh": "将潜在危险的PDF、办公文档或图像转换为安全的PDFs",
       "intro_fallback": false
     },
     {
-      "repo": "cruip/tailwind-landing-page-template",
-      "url": "https://github.com/cruip/tailwind-landing-page-template",
-      "description_en": "Simple Light is a free landing page template built on top of TailwindCSS and fully coded in React / Next.js. Made by",
-      "stars": 4540,
-      "language": "TypeScript",
+      "repo": "guofei9987/text_blind_watermark",
+      "url": "https://github.com/guofei9987/text_blind_watermark",
+      "description_en": "文本盲水印：把信息隐匿到文本中，put invisible blind watermark into a text.",
+      "stars": 1967,
+      "language": "Python",
+      "topics": [],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "文本盲水印：将信息隐匿到文本中，嵌入不可见的盲水印到文本中。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "gorisanson/pikachu-volleyball",
+      "url": "https://github.com/gorisanson/pikachu-volleyball",
+      "description_en": "Pikachu Volleyball reimplemented in JavaScript by reverse engineering the original game",
+      "stars": 1105,
+      "language": "JavaScript",
       "topics": [
-        "free",
-        "landing",
-        "landing-page",
-        "nextjs",
-        "page",
-        "react",
-        "reactjs",
-        "startup",
-        "tailwind",
-        "tailwindcss",
-        "vite",
-        "vitejs"
+        "game",
+        "pikachu-volleyball",
+        "reverse-engineering",
+        "video-game"
       ],
       "sources": [
         "HelloGitHub"
       ],
       "source": "HelloGitHub",
-      "intro_zh": "Simple Light 是一个免费的登录页模板，建立在 TailwindCSS 之上，并且完全使用 React / Next.js 编码，由",
-      "intro_fallback": false
-    },
-    {
-      "repo": "f-droid/fdroidclient",
-      "url": "https://github.com/f-droid/fdroidclient",
-      "description_en": "Android client application.",
-      "stars": 3382,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "installer",
-        "package-manager",
-        "store"
-      ],
-      "sources": [
-        "HelloGitHub"
-      ],
-      "source": "HelloGitHub",
-      "intro_zh": "Android 客户端应用程序",
-      "intro_fallback": false
-    },
-    {
-      "repo": "danvergara/dblab",
-      "url": "https://github.com/danvergara/dblab",
-      "description_en": "The database client every command line junkie deserves.",
-      "stars": 3255,
-      "language": "Go",
-      "topics": [
-        "cli",
-        "client",
-        "developer-tools",
-        "development",
-        "golang",
-        "mysql",
-        "oracle",
-        "postgresql",
-        "sqlite",
-        "sqlserver",
-        "tui",
-        "tview"
-      ],
-      "sources": [
-        "HelloGitHub"
-      ],
-      "source": "HelloGitHub",
-      "intro_zh": "每个命令行爱好者都应拥有的数据库客户端。",
-      "intro_fallback": false
-    },
-    {
-      "repo": "cvut/qtrvsim",
-      "url": "https://github.com/cvut/qtrvsim",
-      "description_en": "RISC-V CPU simulator for education purposes",
-      "stars": 653,
-      "language": "C++",
-      "topics": [
-        "computer-architecture",
-        "cpu-emulator",
-        "risc-v",
-        "teaching"
-      ],
-      "sources": [
-        "HelloGitHub"
-      ],
-      "source": "HelloGitHub",
-      "intro_zh": "用于教育目的的RISC-V CPU模拟器",
+      "intro_zh": "皮卡丘排球游戏通过逆向工程原始游戏用JavaScript重新实现",
       "intro_fallback": false
     }
   ],
@@ -477,16 +489,16 @@
     "source HelloGitHub: 247 candidate repos",
     "source GitHub Explore: 103 candidate repos",
     "source best-of-lists: 24 candidate repos",
-    "  bonfy: no file for 2026-12-12, using 2026-12-10",
-    "source bonfy/github-trending: 57 candidate repos",
+    "  bonfy: no file for 2026-12-12, using 2026-12-11",
+    "source bonfy/github-trending: 58 candidate repos",
     "source chinese-independent-developer: 310 candidate repos",
     "source pawelborkar/awesome-repos: 255 candidate repos",
     "source taishi-i/awesome-ChatGPT-repositories: 2781 candidate repos",
-    "source GitHubTrendingRSS: 35 candidate repos",
+    "source GitHubTrendingRSS: 32 candidate repos",
     "source vitalets/github-trending-repos: 2 candidate repos",
     "source daily-stars-explorer: 1 candidate repos",
-    "total candidates after merge: 3768",
-    "after 30d dedupe: 3587",
+    "total candidates after merge: 3762",
+    "after 30d dedupe: 3569",
     "meta fail BlackINT3/OpenArk: HTTP Error 404: Not Found",
     "meta fail DGP-Studio/Snap.Hutao: HTTP Error 404: Not Found",
     "meta fail en/periodical: HTTP Error 404: Not Found",
