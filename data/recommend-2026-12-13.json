@@ -1,0 +1,548 @@
+{
+  "date": "2026-12-13",
+  "count": 20,
+  "items": [
+    {
+      "repo": "lukasmasuch/best-of-ml-python",
+      "url": "https://github.com/lukasmasuch/best-of-ml-python",
+      "description_en": "🏆 A ranked list of awesome machine learning Python libraries. Updated weekly.",
+      "stars": 23894,
+      "language": "",
+      "topics": [
+        "automl",
+        "chatgpt",
+        "data-analysis",
+        "data-science",
+        "data-visualization",
+        "data-visualizations",
+        "deep-learning",
+        "gpt",
+        "gpt-3",
+        "jax",
+        "keras",
+        "machine-learning",
+        "ml",
+        "nlp",
+        "python",
+        "pytorch",
+        "scikit-learn",
+        "tensorflow",
+        "transformer"
+      ],
+      "sources": [
+        "best-of-lists",
+        "taishi-i/awesome-ChatGPT-repositories"
+      ],
+      "source": "best-of-lists",
+      "intro_zh": "🏆 一个很棒的机器学习Python库排名列表，每周更新。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "liyupi/ai-guide",
+      "url": "https://github.com/liyupi/ai-guide",
+      "description_en": "程序员鱼皮的 AI 资源大全 + Vibe Coding 零基础教程，分享 OpenClaw 保姆级教程、大模型玩法（DeepSeek / GPT / Gemini / Claude / GLM）、最新 AI 资讯、Prompt 提示词大全、AI 知识百科（Agent Skills / RAG / MCP / A2A）、AI 编程教程（Harness Engineering）、AI 工具用法（Cursor / Claude Code / TRAE / Codex / Copilot）、AI 开发框架教程（Spring AI / LangChain）、AI 产品变现指南，帮你快速掌握 AI 技术，走在时代前沿。本项目为开源文档 aiguide，已升级为鱼皮 AI 导航网站",
+      "stars": 22874,
+      "language": "JavaScript",
+      "topics": [
+        "ai",
+        "ai-agent",
+        "artificial-intelligence",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "codex",
+        "cursor",
+        "deep-learning",
+        "deepseek",
+        "gemini",
+        "generative-ai",
+        "gpt",
+        "llm",
+        "mcp",
+        "openai",
+        "rag",
+        "vibe-coding",
+        "vibecoding",
+        "vuepress"
+      ],
+      "sources": [
+        "bonfy/github-trending",
+        "taishi-i/awesome-ChatGPT-repositories"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "程序员鱼皮的 AI 资源大全 + Vibe Coding 零基础教程，分享 OpenClaw 保姆级教程、大模型玩法（DeepSeek / GPT / Gemini / Claude / GLM）、最新 AI 资讯、Prompt 提示词大全、AI 知识百科（Agent Skills / RAG / MCP / A2A）、AI 编程教程（Harness Engineering）、AI 工具用法（Cursor / Claude Code / TRAE / Codex / Copilot）、AI 开发框架教程（Spring AI / LangChain）、AI 产品变现指南，帮助您快速掌握 AI 技术，走在时代前沿。本项目为开源文档 aiguide，已升级为鱼皮 AI 导航网站",
+      "intro_fallback": false
+    },
+    {
+      "repo": "abhinavxd/libredesk",
+      "url": "https://github.com/abhinavxd/libredesk",
+      "description_en": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "stars": 3903,
+      "language": "Go",
+      "topics": [
+        "ai-agent",
+        "chat-widget",
+        "customer-service",
+        "customer-success",
+        "customer-support",
+        "customer-support-automation",
+        "golang",
+        "helpcenter",
+        "helpdesk",
+        "intercom",
+        "knowledge-base",
+        "livechat",
+        "omnichannel",
+        "self-hosted",
+        "support",
+        "ticketing-system",
+        "vue",
+        "zendesk"
+      ],
+      "sources": [
+        "bonfy/github-trending",
+        "GitHubTrendingRSS"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "开源的、自托管的客户支持桌面，集成在单个二进制文件中。它是Intercom、Zendesk、Chatwoot的轻量级替代品。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "hiyouga/LlamaFactory",
+      "url": "https://github.com/hiyouga/LlamaFactory",
+      "description_en": "Unified Efficient Fine-Tuning of 100+ LLMs & VLMs (ACL 2024)",
+      "stars": 76540,
+      "language": "Python",
+      "topics": [
+        "agent",
+        "ai",
+        "deepseek",
+        "fine-tuning",
+        "gemma",
+        "gpt",
+        "instruction-tuning",
+        "large-language-models",
+        "llama",
+        "llama3",
+        "llm",
+        "lora",
+        "moe",
+        "nlp",
+        "peft",
+        "qlora",
+        "quantization",
+        "qwen",
+        "rlhf",
+        "transformers"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "统一高效微调100+大语言模型和视觉语言模型（ACL 2024）",
+      "intro_fallback": false
+    },
+    {
+      "repo": "hyprwm/Hyprland",
+      "url": "https://github.com/hyprwm/Hyprland",
+      "description_en": "Hyprland is an independent, highly customizable, dynamic tiling Wayland compositor that doesn't sacrifice on its looks.",
+      "stars": 40967,
+      "language": "C++",
+      "topics": [
+        "compositor",
+        "cpp26",
+        "wayland",
+        "wayland-compositor"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "Hyprland 是一个独立的、可高度自定义的、动态的 Wayland 窗口管理器，拥有不错的外观。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "jart/cosmopolitan",
+      "url": "https://github.com/jart/cosmopolitan",
+      "description_en": "build-once run-anywhere c library",
+      "stars": 21747,
+      "language": "C",
+      "topics": [
+        "bios",
+        "containers",
+        "darwin",
+        "efi",
+        "freebsd",
+        "libc",
+        "linux",
+        "netbsd",
+        "openbsd",
+        "polyglot",
+        "windows",
+        "zip"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "一次构建，到处运行的C库",
+      "intro_fallback": false
+    },
+    {
+      "repo": "jianchang512/pyvideotrans",
+      "url": "https://github.com/jianchang512/pyvideotrans",
+      "description_en": "Translate the video from one language to another and embed dubbing & subtitles.",
+      "stars": 20065,
+      "language": "Python",
+      "topics": [
+        "speech-to-text",
+        "stt",
+        "subtitle-translation",
+        "text-to-speech",
+        "tts",
+        "video-transition"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "将视频从一种语言翻译成另一种语言，并嵌入配音和字幕。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "jason5ng32/MyIP",
+      "url": "https://github.com/jason5ng32/MyIP",
+      "description_en": "The best IP Toolbox. Check your IP address & geolocation, test IP for WebRTC and DNS IP leaks, run an IP quality check, browser fingerprint check, website availability check, network speed test, global latency test, MTR test, Whois search, and more.",
+      "stars": 12546,
+      "language": "JavaScript",
+      "topics": [
+        "awesome",
+        "censorship",
+        "dns",
+        "dnsleak",
+        "hacktoberfest",
+        "ip",
+        "ipinfo",
+        "leaks",
+        "myip",
+        "network",
+        "pingchecker",
+        "proxy",
+        "security",
+        "security-tools",
+        "speedtest",
+        "webrtc",
+        "whatismyip",
+        "whatismyipaddress",
+        "whois",
+        "whois-lookup"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "最佳的IP工具箱。检查您的IP地址和地理位置，测试IP的WebRTC和DNS泄漏，运行IP质量检查，浏览器指纹检查，网站可用性检查，网络速度测试，全球延迟测试，MTR测试，Whois搜索等。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "imsnif/bandwhich",
+      "url": "https://github.com/imsnif/bandwhich",
+      "description_en": "Terminal bandwidth utilization tool",
+      "stars": 12274,
+      "language": "Rust",
+      "topics": [
+        "bandwidth",
+        "cli",
+        "dashboard",
+        "networking"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "终端带宽利用工具",
+      "intro_fallback": false
+    },
+    {
+      "repo": "josdejong/jsoneditor",
+      "url": "https://github.com/josdejong/jsoneditor",
+      "description_en": "A web-based tool to view, edit, format, and validate JSON",
+      "stars": 12270,
+      "language": "JavaScript",
+      "topics": [],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "一个基于网页的工具，用于查看、编辑、格式化和验证JSON",
+      "intro_fallback": false
+    },
+    {
+      "repo": "ihmily/DouyinLiveRecorder",
+      "url": "https://github.com/ihmily/DouyinLiveRecorder",
+      "description_en": "可循环值守和多人录制的直播录制软件，支持抖音、TikTok、Youtube、快手、虎牙、斗鱼、B站、小红书、pandatv、sooplive、flextv、popkontv、twitcasting、winktv、百度、微博、酷狗、17Live、Twitch、Acfun、CHZZK、shopee等40+平台直播录制",
+      "stars": 11365,
+      "language": "Python",
+      "topics": [
+        "acfun-live",
+        "douyin",
+        "douyin-api",
+        "douyin-live",
+        "douyu",
+        "douyulive",
+        "flextv",
+        "huya",
+        "live-recorder",
+        "pandatv",
+        "shopee-live",
+        "showroom-live",
+        "sooplive",
+        "spider",
+        "tiktok",
+        "twitcasting",
+        "twitch",
+        "weibo-live",
+        "youtube"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "可循环值守和多人录制的直播录制软件，支持抖音、TikTok、Youtube、快手、虎牙、斗鱼、B站、小红书、pandatv、sooplive、flextv、popkontv、twitcasting、winktv、百度、微博、酷狗、17Live、Twitch、Acfun、CHZZK、shopee等40+平台直播录制",
+      "intro_fallback": false
+    },
+    {
+      "repo": "hybridgroup/gocv",
+      "url": "https://github.com/hybridgroup/gocv",
+      "description_en": "Go package for computer vision using OpenCV 4 and beyond. Includes support for DNN, CUDA, OpenCV Contrib, and OpenVINO.",
+      "stars": 7523,
+      "language": "Go",
+      "topics": [
+        "computer-vision",
+        "computervision",
+        "cuda",
+        "dnn",
+        "face-tracking",
+        "gocv",
+        "golang",
+        "image-processing",
+        "mjpeg",
+        "mjpeg-stream",
+        "object-classification",
+        "object-tracking",
+        "onnx",
+        "opencv",
+        "openvino",
+        "tensorflow",
+        "video",
+        "video-capture",
+        "yolo"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "使用OpenCV 4及以上的计算机视觉Go包。包含对DNN、CUDA、OpenCV Contrib和OpenVINO的支持。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "jarun/buku",
+      "url": "https://github.com/jarun/buku",
+      "description_en": ":bookmark: Personal mini-web in text",
+      "stars": 7265,
+      "language": "Python",
+      "topics": [
+        "bookmark",
+        "bookmark-manager",
+        "bookmarks",
+        "cli",
+        "command-line",
+        "console",
+        "organizer",
+        "privacy-aware",
+        "search",
+        "standalone",
+        "terminal"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "个人迷你网页文本",
+      "intro_fallback": false
+    },
+    {
+      "repo": "jd-opensource/nutui",
+      "url": "https://github.com/jd-opensource/nutui",
+      "description_en": "京东风格的移动端 Vue 组件库，支持多端小程序(A Vue.js UI Toolkit for Mobile Web)",
+      "stars": 6518,
+      "language": "Vue",
+      "topics": [
+        "components",
+        "jd",
+        "nutui",
+        "typescript",
+        "vite",
+        "vue",
+        "vue-components",
+        "vue3"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "京东风格的移动端Vue组件库，支持多端小程序（一个Vue.js的移动Web UI工具包）",
+      "intro_fallback": false
+    },
+    {
+      "repo": "jendrikseipp/vulture",
+      "url": "https://github.com/jendrikseipp/vulture",
+      "description_en": "Find dead Python code",
+      "stars": 5048,
+      "language": "Python",
+      "topics": [
+        "dead-code-removal",
+        "python"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "查找无效的Python代码",
+      "intro_fallback": false
+    },
+    {
+      "repo": "jedib0t/go-pretty",
+      "url": "https://github.com/jedib0t/go-pretty",
+      "description_en": "Table-writer and more in golang!",
+      "stars": 3562,
+      "language": "Go",
+      "topics": [
+        "ascii",
+        "golang",
+        "list",
+        "pretty",
+        "progress-bar",
+        "progressbar",
+        "string-manipulation",
+        "table",
+        "table-writer",
+        "tablewriter"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "使用golang实现表格写入及更多功能！",
+      "intro_fallback": false
+    },
+    {
+      "repo": "hunar4321/particle-life",
+      "url": "https://github.com/hunar4321/particle-life",
+      "description_en": "A simple program to simulate artificial life using attraction/reuplsion forces between many particles",
+      "stars": 3385,
+      "language": "HTML",
+      "topics": [
+        "cellular-automata",
+        "cpp",
+        "educational",
+        "game-of-life",
+        "generative-art",
+        "javascript",
+        "particle-life",
+        "particles",
+        "simulation"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "一个简单的程序，用于模拟人工生命，利用多个粒子之间的吸引/排斥力",
+      "intro_fallback": false
+    },
+    {
+      "repo": "hefengbao/jingmo",
+      "url": "https://github.com/hefengbao/jingmo",
+      "description_en": "『京墨』开源的中华文化阅读 APP，诗（词）文（名句）、汉字、成语、词语、歇后语、绕口令、传统节日、传统色、节气、人物等。",
+      "stars": 2262,
+      "language": "Kotlin",
+      "topics": [
+        "chinese-character",
+        "chinese-color",
+        "chinese-idiom",
+        "chinese-lyric",
+        "chinese-poem",
+        "chinese-poetry",
+        "chinese-tongue-twister",
+        "jetpack-compose"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "『京墨』是一个开源的中华文化阅读APP，收录了诗（词）文（名句）、汉字、成语、词语、歇后语、绕口令、传统节日、传统色、节气、人物等内容。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "inket/MacSymbolicator",
+      "url": "https://github.com/inket/MacSymbolicator",
+      "description_en": "Symbolicating macOS/iOS crash reports, easily.",
+      "stars": 1673,
+      "language": "Swift",
+      "topics": [
+        "app",
+        "crash-reports",
+        "dsym",
+        "ios",
+        "macos",
+        "symbolication"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "轻松符号化 macOS/iOS 崩溃报告",
+      "intro_fallback": false
+    },
+    {
+      "repo": "javers/javers",
+      "url": "https://github.com/javers/javers",
+      "description_en": "JaVers - object auditing and diff framework for Java",
+      "stars": 1576,
+      "language": "Java",
+      "topics": [
+        "hacktoberfest"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "JaVers - 用于Java的对象审计和差异框架",
+      "intro_fallback": false
+    }
+  ],
+  "log": [
+    "source HelloGitHub: 247 candidate repos",
+    "source GitHub Explore: 103 candidate repos",
+    "source best-of-lists: 24 candidate repos",
+    "  bonfy: no file for 2026-12-13, using 2026-12-12",
+    "source bonfy/github-trending: 57 candidate repos",
+    "source chinese-independent-developer: 306 candidate repos",
+    "source pawelborkar/awesome-repos: 255 candidate repos",
+    "source taishi-i/awesome-ChatGPT-repositories: 2781 candidate repos",
+    "source GitHubTrendingRSS: 32 candidate repos",
+    "source vitalets/github-trending-repos: 2 candidate repos",
+    "source daily-stars-explorer: 1 candidate repos",
+    "total candidates after merge: 3760",
+    "after 30d dedupe: 3547",
+    "meta fail BlackINT3/OpenArk: HTTP Error 404: Not Found",
+    "meta fail DGP-Studio/Snap.Hutao: HTTP Error 404: Not Found",
+    "meta fail en/periodical: HTTP Error 404: Not Found",
+    "meta fail en/user: HTTP Error 404: Not Found",
+    "metadata checked: 25, picked: 20",
+    "translated chunk 1: 5 items",
+    "translated chunk 2: 5 items",
+    "translated chunk 3: 5 items",
+    "translated chunk 4: 5 items"
+  ]
+}
