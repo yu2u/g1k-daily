@@ -3,40 +3,61 @@
   "count": 20,
   "items": [
     {
-      "repo": "iina/iina",
-      "url": "https://github.com/iina/iina",
-      "description_en": "The modern video player for macOS.",
-      "stars": 47546,
-      "language": "Swift",
+      "repo": "aquasecurity/trivy",
+      "url": "https://github.com/aquasecurity/trivy",
+      "description_en": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "stars": 40313,
+      "language": "Go",
       "topics": [
+        "containers",
+        "devsecops",
+        "docker",
+        "go",
+        "golang",
         "hacktoberfest",
-        "macos",
-        "mpv",
-        "swift",
-        "video",
-        "video-player"
+        "iac",
+        "infrastructure-as-code",
+        "kubernetes",
+        "misconfiguration",
+        "security",
+        "security-tools",
+        "vulnerability",
+        "vulnerability-detection",
+        "vulnerability-scanners"
       ],
-      "sources": [
-        "GitHub Explore",
-        "bonfy/github-trending"
-      ],
-      "source": "GitHub Explore",
-      "intro_zh": "适用于macOS的现代视频播放器",
-      "intro_fallback": false
-    },
-    {
-      "repo": "Alishahryar1/free-claude-code",
-      "url": "https://github.com/Alishahryar1/free-claude-code",
-      "description_en": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
-      "stars": 80436,
-      "language": "Python",
-      "topics": [],
       "sources": [
         "bonfy/github-trending",
         "GitHubTrendingRSS"
       ],
       "source": "bonfy/github-trending",
-      "intro_zh": "使用Claude Code、Codex、Antigravity、VSCode、Pi和OpenCode（以及其他6个工具）从终端、应用、IDE或手机免费获取（1.3B+免费令牌），现在还可以从浏览器中使用原生浏览器会话（多工具+多模型），例如OpenClaw（支持语音且遵守服务条款）",
+      "intro_zh": "查找容器、Kubernetes、代码仓库、云端等中的漏洞、配置错误、秘密、SBOM",
+      "intro_fallback": false
+    },
+    {
+      "repo": "oraios/serena",
+      "url": "https://github.com/oraios/serena",
+      "description_en": "A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent",
+      "stars": 32293,
+      "language": "Python",
+      "topics": [
+        "agent",
+        "ai",
+        "ai-coding",
+        "claude",
+        "claude-code",
+        "codex",
+        "ide",
+        "jetbrains",
+        "language-server",
+        "mcp-server",
+        "programming"
+      ],
+      "sources": [
+        "bonfy/github-trending",
+        "taishi-i/awesome-ChatGPT-repositories"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "一个强大的MCP工具包，用于编码，提供语义检索和编辑能力 - 您代理的IDE",
       "intro_fallback": false
     },
     {
@@ -71,398 +92,444 @@
         "taishi-i/awesome-ChatGPT-repositories"
       ],
       "source": "best-of-lists",
-      "intro_zh": "🏆 一个很棒的机器学习Python库排名列表，每周更新。",
+      "intro_zh": "🏆 一个很棒的机器学习Python库排名列表，每周更新",
       "intro_fallback": false
     },
     {
-      "repo": "meilisearch/meilisearch",
-      "url": "https://github.com/meilisearch/meilisearch",
-      "description_en": "A lightning-fast search engine API bringing AI-powered hybrid search to your sites and applications.",
-      "stars": 60226,
-      "language": "Rust",
+      "repo": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "description_en": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "stars": 323744,
+      "language": "JavaScript",
       "topics": [
-        "ai",
-        "api",
-        "app-search",
-        "database",
-        "enterprise-search",
-        "faceting",
-        "full-text-search",
-        "fuzzy-search",
-        "geosearch",
-        "hybrid-search",
-        "instantsearch",
-        "search",
-        "search-as-you-type",
-        "search-engine",
-        "semantic-search",
-        "site-search",
-        "typo-tolerance",
-        "vector-database",
-        "vector-search",
-        "vectors"
-      ],
-      "sources": [
-        "HelloGitHub"
-      ],
-      "source": "HelloGitHub",
-      "intro_zh": "一种闪电般快速的搜索引擎API，将人工智能驱动的混合搜索引入您的网站和应用程序。",
-      "intro_fallback": false
-    },
-    {
-      "repo": "mattermost-community/focalboard",
-      "url": "https://github.com/mattermost-community/focalboard",
-      "description_en": "Focalboard is an open source, self-hosted alternative to Trello, Notion, and Asana.",
-      "stars": 26589,
-      "language": "TypeScript",
-      "topics": [
-        "asana",
-        "collaboration",
-        "goal-tracking",
-        "golang",
-        "hacktoberfest",
-        "kanban-board",
-        "notion",
-        "project",
-        "project-management",
-        "trello"
-      ],
-      "sources": [
-        "HelloGitHub"
-      ],
-      "source": "HelloGitHub",
-      "intro_zh": "Focalboard 是一个开源的、自托管的 Trello、Notion 和 Asana 替代品。",
-      "intro_fallback": false
-    },
-    {
-      "repo": "marimo-team/marimo",
-      "url": "https://github.com/marimo-team/marimo",
-      "description_en": "A reactive notebook for Python — run reproducible experiments, query with SQL, execute as a script, deploy as an app, and version with git. Stored as pure Python. All in a modern, AI-native editor.",
-      "stars": 23982,
-      "language": "Python",
-      "topics": [
-        "artificial-intelligence",
-        "dag",
-        "data-science",
-        "data-visualization",
-        "dataflow",
+        "ai-agents",
+        "anthropic",
+        "claude",
+        "claude-code",
         "developer-tools",
-        "machine-learning",
-        "notebooks",
-        "pipeline",
-        "python",
-        "reactive",
-        "sql",
-        "web-app"
+        "llm",
+        "mcp",
+        "productivity"
       ],
       "sources": [
-        "HelloGitHub"
+        "taishi-i/awesome-ChatGPT-repositories",
+        "GitHubTrendingRSS"
       ],
-      "source": "HelloGitHub",
-      "intro_zh": "用于Python的反应式笔记本 —— 运行可复现的实验，使用SQL查询，作为脚本执行，部署为应用，并使用git进行版本控制。以纯Python存储。在现代的AI原生编辑器中实现。",
+      "source": "taishi-i/awesome-ChatGPT-repositories",
+      "intro_zh": "代理人性能优化系统。为 Claude Code、Codex、Opencode、Cursor 及其它产品提供技能、直觉、记忆、安全和研究驱动开发。",
       "intro_fallback": false
     },
     {
-      "repo": "microg/GmsCore",
-      "url": "https://github.com/microg/GmsCore",
-      "description_en": "Free implementation of Play Services",
-      "stars": 15763,
-      "language": "Java",
-      "topics": [
-        "android",
-        "auth",
-        "cloud-messaging",
-        "firebase",
-        "geolocation",
-        "google",
-        "google-cloud-messaging",
-        "java",
-        "kotlin",
-        "kotlin-android",
-        "maps",
-        "microg",
-        "mobile",
-        "push-notifications"
-      ],
-      "sources": [
-        "HelloGitHub"
-      ],
-      "source": "HelloGitHub",
-      "intro_zh": "免费的Google Play服务实现",
-      "intro_fallback": false
-    },
-    {
-      "repo": "naklecha/llama3-from-scratch",
-      "url": "https://github.com/naklecha/llama3-from-scratch",
-      "description_en": "llama3 implementation one matrix multiplication at a time",
-      "stars": 15187,
-      "language": "Jupyter Notebook",
-      "topics": [],
-      "sources": [
-        "HelloGitHub"
-      ],
-      "source": "HelloGitHub",
-      "intro_zh": "一步一步实现llama3，一次一个矩阵乘法",
-      "intro_fallback": false
-    },
-    {
-      "repo": "mobile-shell/mosh",
-      "url": "https://github.com/mobile-shell/mosh",
-      "description_en": "Mobile Shell",
-      "stars": 14725,
-      "language": "C++",
-      "topics": [],
-      "sources": [
-        "HelloGitHub"
-      ],
-      "source": "HelloGitHub",
-      "intro_zh": "移动外壳",
-      "intro_fallback": false
-    },
-    {
-      "repo": "markmead/hyperui",
-      "url": "https://github.com/markmead/hyperui",
-      "description_en": "Free Tailwind CSS v4 components for your next project, designed to enhance your web development with the latest features and styles 🚀",
-      "stars": 12295,
+      "repo": "garrytan/gstack",
+      "url": "https://github.com/garrytan/gstack",
+      "description_en": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+      "stars": 144296,
       "language": "TypeScript",
       "topics": [
-        "accessibility",
-        "components",
-        "css",
-        "design-system",
-        "frontend",
-        "html",
-        "tailwind",
-        "tailwindcss",
-        "tailwindui",
-        "templates",
-        "ui"
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "code-review",
+        "codex"
       ],
       "sources": [
-        "HelloGitHub"
+        "taishi-i/awesome-ChatGPT-repositories",
+        "GitHubTrendingRSS"
       ],
-      "source": "HelloGitHub",
-      "intro_zh": "为您的下一个项目提供免费的Tailwind CSS v4组件，旨在通过最新的功能和样式增强您的网页开发 🚀",
+      "source": "taishi-i/awesome-ChatGPT-repositories",
+      "intro_zh": "值得信赖的船代理编写代码：审查、QA、破坏性命令防护和携带自身证据的PRs，适用于Claude Code和其他编码代理。",
       "intro_fallback": false
     },
     {
-      "repo": "mrkai77/Loop",
-      "url": "https://github.com/mrkai77/Loop",
-      "description_en": "Window management made elegant.",
-      "stars": 12133,
-      "language": "Swift",
-      "topics": [
-        "macos",
-        "macos-app",
-        "menu",
-        "productivity",
-        "radial-menu",
-        "swift",
-        "swiftui",
-        "window-management"
-      ],
-      "sources": [
-        "HelloGitHub"
-      ],
-      "source": "HelloGitHub",
-      "intro_zh": "窗口管理变得优雅。",
-      "intro_fallback": false
-    },
-    {
-      "repo": "mxgmn/MarkovJunior",
-      "url": "https://github.com/mxgmn/MarkovJunior",
-      "description_en": "Probabilistic language based on pattern matching and constraint propagation, 153 examples",
-      "stars": 8668,
-      "language": "C#",
-      "topics": [
-        "algorithms",
-        "cellular-automata",
-        "csharp",
-        "gamedev",
-        "language",
-        "markovjunior",
-        "probabilistic-programming",
-        "procedural-generation",
-        "voxel"
-      ],
-      "sources": [
-        "HelloGitHub"
-      ],
-      "source": "HelloGitHub",
-      "intro_zh": "基于模式匹配和约束传播的概率语言，153个例子",
-      "intro_fallback": false
-    },
-    {
-      "repo": "milanvarady/Applite",
-      "url": "https://github.com/milanvarady/Applite",
-      "description_en": "A native macOS app store for software that isn't on the App Store, backed by Homebrew Cask",
-      "stars": 7194,
-      "language": "Swift",
-      "topics": [
-        "homebrew",
-        "homebrew-cask",
-        "macos",
-        "macos-app",
-        "swift",
-        "swiftui"
-      ],
-      "sources": [
-        "HelloGitHub"
-      ],
-      "source": "HelloGitHub",
-      "intro_zh": "一个原生的macOS应用商店，用于分发不在App Store上的软件，并由Homebrew Cask提供支持",
-      "intro_fallback": false
-    },
-    {
-      "repo": "moudey/Shell",
-      "url": "https://github.com/moudey/Shell",
-      "description_en": "Powerful context menu manager for Windows File Explorer",
-      "stars": 7041,
-      "language": "C++",
-      "topics": [
-        "context-menu",
-        "file-explorer",
-        "nilesoft-shell",
-        "right-click",
-        "shell-extension"
-      ],
-      "sources": [
-        "HelloGitHub"
-      ],
-      "source": "HelloGitHub",
-      "intro_zh": "适用于 Windows 资源管理器的强大上下文菜单管理器",
-      "intro_fallback": false
-    },
-    {
-      "repo": "munificent/game-programming-patterns",
-      "url": "https://github.com/munificent/game-programming-patterns",
-      "description_en": "Source repo for the book",
-      "stars": 4592,
-      "language": "HTML",
-      "topics": [
-        "architecture",
-        "book",
-        "c-plus-plus",
-        "design-patterns",
-        "game-development",
-        "markdown",
-        "optimization"
-      ],
-      "sources": [
-        "HelloGitHub"
-      ],
-      "source": "HelloGitHub",
-      "intro_zh": "书籍的源代码仓库",
-      "intro_fallback": false
-    },
-    {
-      "repo": "mum4k/termdash",
-      "url": "https://github.com/mum4k/termdash",
-      "description_en": "Terminal based dashboard.",
-      "stars": 3047,
-      "language": "Go",
-      "topics": [
-        "dashboard",
-        "golang",
-        "terminal-based"
-      ],
-      "sources": [
-        "HelloGitHub"
-      ],
-      "source": "HelloGitHub",
-      "intro_zh": "基于终端的仪表盘",
-      "intro_fallback": false
-    },
-    {
-      "repo": "meetqy/aspoem",
-      "url": "https://github.com/meetqy/aspoem",
-      "description_en": "Learn Chinese Poetry With AsPoem.com",
-      "stars": 2871,
-      "language": "TypeScript",
-      "topics": [],
-      "sources": [
-        "HelloGitHub"
-      ],
-      "source": "HelloGitHub",
-      "intro_zh": "在AsPoem.com上学习中文诗歌",
-      "intro_fallback": false
-    },
-    {
-      "repo": "nalgeon/codapi",
-      "url": "https://github.com/nalgeon/codapi",
-      "description_en": "Interactive code examples",
-      "stars": 2147,
-      "language": "Go",
-      "topics": [
-        "code-playground",
-        "interactive-code",
-        "interactive-snippets",
-        "playground",
-        "sandbox",
-        "snippets"
-      ],
-      "sources": [
-        "HelloGitHub"
-      ],
-      "source": "HelloGitHub",
-      "intro_zh": "交互式代码示例",
-      "intro_fallback": false
-    },
-    {
-      "repo": "mat/besticon",
-      "url": "https://github.com/mat/besticon",
-      "description_en": "Favicon service written in Go",
-      "stars": 1007,
-      "language": "Go",
-      "topics": [
-        "favicon",
-        "go",
-        "icons",
-        "microservice",
-        "service",
-        "website"
-      ],
-      "sources": [
-        "HelloGitHub"
-      ],
-      "source": "HelloGitHub",
-      "intro_zh": "使用Go编写的Favicon服务",
-      "intro_fallback": false
-    },
-    {
-      "repo": "mitxela/candle",
-      "url": "https://github.com/mitxela/candle",
-      "description_en": "",
-      "stars": 536,
+      "repo": "tmux/tmux",
+      "url": "https://github.com/tmux/tmux",
+      "description_en": "tmux source code",
+      "stars": 50922,
       "language": "C",
       "topics": [],
       "sources": [
+        "pawelborkar/awesome-repos",
+        "GitHubTrendingRSS"
+      ],
+      "source": "pawelborkar/awesome-repos",
+      "intro_zh": "tmux 源代码",
+      "intro_fallback": false
+    },
+    {
+      "repo": "alirezarezvani/claude-skills",
+      "url": "https://github.com/alirezarezvani/claude-skills",
+      "description_en": "410 Claude Code skills & agent skills & plugins (120+ Agents, custom commands, 410+ skills, customizable references, scripts)for Claude Code, Codex, Gemini CLI, Cursor, and 8 more coding agents — engineering, marketing, product, compliance, C-level advisory, research, business operations, commercial & finance, and your daily productivity skills.",
+      "stars": 31340,
+      "language": "Python",
+      "topics": [
+        "agent-plugins",
+        "agent-skills",
+        "agentic-ai",
+        "ai-coding-agent",
+        "anthropic-claude",
+        "claude-ai",
+        "claude-code",
+        "claude-code-plugins",
+        "claude-code-skills",
+        "claude-skills",
+        "codex-skills",
+        "coding-agent-plugins",
+        "cursor-skills",
+        "developer-tools",
+        "gemini-cli-skills",
+        "openai-codex",
+        "openclaw",
+        "openclaw-plugins",
+        "openclaw-skills",
+        "prompt-engineering"
+      ],
+      "sources": [
+        "taishi-i/awesome-ChatGPT-repositories",
+        "GitHubTrendingRSS"
+      ],
+      "source": "taishi-i/awesome-ChatGPT-repositories",
+      "intro_zh": "410个Claude Code技能和代理技能及插件（120+代理，自定义命令，410+技能，自定义参考，脚本）适用于Claude Code、Codex、Gemini CLI、Cursor以及另外8个编码代理——工程、营销、产品、合规、C级顾问、研究、业务运营、商业及金融，以及您的日常生产力技能。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "openinterpreter/openinterpreter",
+      "url": "https://github.com/openinterpreter/openinterpreter",
+      "description_en": "A coding agent for open models like Kimi K3.1 and GLM 5.3",
+      "stars": 69087,
+      "language": "Rust",
+      "topics": [
+        "acp",
+        "coding-agent",
+        "deepseek",
+        "kimi",
+        "python",
+        "qwen",
+        "rust"
+      ],
+      "sources": [
         "HelloGitHub"
       ],
       "source": "HelloGitHub",
-      "intro_zh": "mitxela/candle：一个开源的C项目。",
-      "intro_fallback": true
+      "intro_zh": "用于Kimi K3.1和GLM 5.3等开源模型的编码代理",
+      "intro_fallback": false
+    },
+    {
+      "repo": "outline/outline",
+      "url": "https://github.com/outline/outline",
+      "description_en": "The fastest knowledge base for growing teams. Beautiful, realtime collaborative, feature packed, and markdown compatible.",
+      "stars": 41589,
+      "language": "TypeScript",
+      "topics": [
+        "docker",
+        "javascript",
+        "mobx",
+        "nodejs",
+        "react",
+        "slack",
+        "wiki"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "适合成长团队的最快知识库。 它既美观，又支持实时协作，功能丰富，并且兼容markdown。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "qarmin/czkawka",
+      "url": "https://github.com/qarmin/czkawka",
+      "description_en": "Multi functional app to find duplicates, empty folders, similar images etc.",
+      "stars": 36237,
+      "language": "Rust",
+      "topics": [
+        "cleaner",
+        "duplicates",
+        "multiplatform",
+        "optimization",
+        "optimizer",
+        "rust",
+        "similar-images",
+        "similar-music",
+        "similar-videos"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "多功能应用，用于查找重复文件、空文件夹、相似图片等。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "origin-brain/rust-by-practice",
+      "url": "https://github.com/origin-brain/rust-by-practice",
+      "description_en": "Practice your rust skill hardly",
+      "stars": 14843,
+      "language": "Rust",
+      "topics": [
+        "example",
+        "examples",
+        "exercise",
+        "exercises",
+        "learning",
+        "practice",
+        "rust",
+        "study"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "努力练习你的Rust技能",
+      "intro_fallback": false
+    },
+    {
+      "repo": "papermark/papermark",
+      "url": "https://github.com/papermark/papermark",
+      "description_en": "Papermark is the open-source DocSend alternative  and secure data rooms with built-in analytics and custom domains.",
+      "stars": 9540,
+      "language": "TypeScript",
+      "topics": [
+        "dataroom",
+        "next-auth",
+        "nextjs",
+        "open-source",
+        "pdf",
+        "postgresql",
+        "prisma",
+        "tailwindcss",
+        "typescript",
+        "zod"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "Papermark 是开源的 DocSend 替代品，提供安全的数据室，内置分析和自定义域名。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "pemistahl/grex",
+      "url": "https://github.com/pemistahl/grex",
+      "description_en": "A command-line tool and Rust library with Python bindings for generating regular expressions from user-provided test cases",
+      "stars": 8326,
+      "language": "Rust",
+      "topics": [
+        "cli",
+        "command-line-tool",
+        "python",
+        "python-library",
+        "regex",
+        "regex-pattern",
+        "regexp",
+        "regular-expression",
+        "regular-expressions",
+        "rust",
+        "rust-cli",
+        "rust-crate",
+        "rust-library",
+        "terminal",
+        "tool"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "命令行工具和Rust库，带有Python绑定，用于从用户提供的测试用例生成正则表达式",
+      "intro_fallback": false
+    },
+    {
+      "repo": "newmarcel/KeepingYouAwake",
+      "url": "https://github.com/newmarcel/KeepingYouAwake",
+      "description_en": "Prevents your Mac from going to sleep.",
+      "stars": 7117,
+      "language": "Objective-C",
+      "topics": [
+        "caffeine",
+        "macos",
+        "menubar",
+        "objective-c",
+        "utility"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "防止你的 Mac 进入睡眠状态。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "openemr/openemr",
+      "url": "https://github.com/openemr/openemr",
+      "description_en": "The most popular open source electronic health records and medical practice management solution.",
+      "stars": 5700,
+      "language": "PHP",
+      "topics": [
+        "ehr",
+        "emr",
+        "fhir",
+        "global-health",
+        "health",
+        "healthcare",
+        "hit",
+        "international",
+        "linux",
+        "medical",
+        "medical-informatics",
+        "medical-information",
+        "medical-records",
+        "openemr",
+        "osx",
+        "php",
+        "practice-management",
+        "proprietary-counterparts",
+        "sponsors",
+        "windows"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "最受欢迎的开源电子健康记录和医疗实践管理解决方案。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "pimutils/khal",
+      "url": "https://github.com/pimutils/khal",
+      "description_en": ":calendar: CLI calendar application",
+      "stars": 3106,
+      "language": "Python",
+      "topics": [
+        "calendar",
+        "icalendar",
+        "python",
+        "terminal"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": ":calendar: 命令行界面日历应用程序",
+      "intro_fallback": false
+    },
+    {
+      "repo": "posit-dev/great-tables",
+      "url": "https://github.com/posit-dev/great-tables",
+      "description_en": "Make awesome display tables using Python",
+      "stars": 2937,
+      "language": "Python",
+      "topics": [
+        "data-science",
+        "data-visualization",
+        "dataframe",
+        "docx",
+        "excel",
+        "html-table",
+        "jupyter",
+        "latex",
+        "pandas",
+        "polars",
+        "pyarrow",
+        "python",
+        "quarto",
+        "reporting",
+        "reproducible-research",
+        "shiny",
+        "table",
+        "tables",
+        "tabular-data",
+        "typst"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "使用Python创建惊人的显示表格",
+      "intro_fallback": false
+    },
+    {
+      "repo": "pixpark/gpupixel",
+      "url": "https://github.com/pixpark/gpupixel",
+      "description_en": "Real-time image filter engine based on GPU",
+      "stars": 2546,
+      "language": "C++",
+      "topics": [
+        "ai",
+        "android",
+        "beautyface",
+        "face-detection",
+        "filter",
+        "gpu",
+        "gpuimage",
+        "image",
+        "ios",
+        "landmarks",
+        "opengl",
+        "thinface",
+        "video",
+        "webrtc"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "基于GPU的实时图像滤镜引擎",
+      "intro_fallback": false
+    },
+    {
+      "repo": "qqfly/how-to-learn-robotics",
+      "url": "https://github.com/qqfly/how-to-learn-robotics",
+      "description_en": "开源机器人学学习指南",
+      "stars": 1945,
+      "language": "Python",
+      "topics": [
+        "chinese",
+        "learning-notes",
+        "robotics"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "开源机器人学学习指南 \n\n机器人学是一门涉及机器人设计、制造和应用的跨学科领域，包括计算机科学、工程学、电子学和人工智能等。开源机器人学项目为人们提供了一个学习和参与机器人学研究和开发的机会。 \n\n以下是一些流行的开源机器人学项目和学习资源： \n\n1. ROS（机器人操作系统） \n2. OpenCV（开源计算机视觉库） \n3. PCL（点云库） \n4. Gazebo（机器人模拟器） \n5. Python机器人学库（如PyRobot和Python-Robotics） \n\n学习机器人学的步骤： \n\n1. 学习编程语言（如Python、C++） \n2. 了解机器人学基础知识（如机器人运动学、动力学） \n3. 学习ROS和其他开源机器人学工具 \n4. 参与开源机器人学项目和社区 \n5. 通过项目实践和实验室学习经验 \n\n学习资源： \n\n1. 在线课程（如Coursera、Udemy） \n2. 书籍（如《机器人学导论》、《ROS机器人学编程》） \n3. 研究论文和学术期刊 \n4. 开源机器人学社区和论坛（如ROS论坛、Reddit的r/robotics） \n\n通过这些资源和步骤，人们可以更好地学习和参与开源机器人学项目，推动机器人学的发展和应用。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "readpage/undraw-ui",
+      "url": "https://github.com/readpage/undraw-ui",
+      "description_en": "vue评论组件，🔥基于vue3的UI组件，主要功能有评论，聊天，搜索，锚点。你的⭐️Star ，是作者开发的动力！",
+      "stars": 982,
+      "language": "Vue",
+      "topics": [
+        "typescript",
+        "vue"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "Vue 评论组件，基于 Vue 3 的 UI 组件，主要功能包括评论、聊天、搜索和锚点。您的 ⭐️ Star 是作者开发的动力！",
+      "intro_fallback": false
     }
   ],
   "log": [
     "source HelloGitHub: 247 candidate repos",
     "source GitHub Explore: 103 candidate repos",
     "source best-of-lists: 24 candidate repos",
-    "  bonfy: no file for 2026-12-16, using 2026-12-14",
-    "source bonfy/github-trending: 55 candidate repos",
-    "source chinese-independent-developer: 310 candidate repos",
+    "  bonfy: no file for 2026-12-16, using 2026-12-15",
+    "source bonfy/github-trending: 58 candidate repos",
+    "source chinese-independent-developer: 313 candidate repos",
     "source pawelborkar/awesome-repos: 255 candidate repos",
     "source taishi-i/awesome-ChatGPT-repositories: 2782 candidate repos",
-    "source GitHubTrendingRSS: 43 candidate repos",
+    "source GitHubTrendingRSS: 97 candidate repos",
     "source vitalets/github-trending-repos: 2 candidate repos",
     "source daily-stars-explorer: 1 candidate repos",
-    "total candidates after merge: 3763",
-    "after 30d dedupe: 3515",
+    "total candidates after merge: 3817",
+    "after 30d dedupe: 3552",
     "meta fail BlackINT3/OpenArk: HTTP Error 404: Not Found",
     "meta fail DGP-Studio/Snap.Hutao: HTTP Error 404: Not Found",
     "meta fail en/periodical: HTTP Error 404: Not Found",
     "meta fail en/user: HTTP Error 404: Not Found",
-    "metadata checked: 26, picked: 20",
+    "metadata checked: 28, picked: 20",
     "translated chunk 1: 5 items",
     "translated chunk 2: 5 items",
     "translated chunk 3: 5 items",
