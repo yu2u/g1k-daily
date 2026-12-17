@@ -1,0 +1,521 @@
+{
+  "date": "2026-12-17",
+  "count": 20,
+  "items": [
+    {
+      "repo": "addyosmani/agent-skills",
+      "url": "https://github.com/addyosmani/agent-skills",
+      "description_en": "Production-grade engineering skills for AI coding agents.",
+      "stars": 125355,
+      "language": "JavaScript",
+      "topics": [
+        "agent-skills",
+        "antigravity",
+        "claude-code",
+        "codex",
+        "cursor",
+        "skills"
+      ],
+      "sources": [
+        "bonfy/github-trending",
+        "GitHubTrendingRSS"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "适用于AI编码代理的生产级工程技能。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "lukasmasuch/best-of-ml-python",
+      "url": "https://github.com/lukasmasuch/best-of-ml-python",
+      "description_en": "🏆 A ranked list of awesome machine learning Python libraries. Updated weekly.",
+      "stars": 23890,
+      "language": "",
+      "topics": [
+        "automl",
+        "chatgpt",
+        "data-analysis",
+        "data-science",
+        "data-visualization",
+        "data-visualizations",
+        "deep-learning",
+        "gpt",
+        "gpt-3",
+        "jax",
+        "keras",
+        "machine-learning",
+        "ml",
+        "nlp",
+        "python",
+        "pytorch",
+        "scikit-learn",
+        "tensorflow",
+        "transformer"
+      ],
+      "sources": [
+        "best-of-lists",
+        "taishi-i/awesome-ChatGPT-repositories"
+      ],
+      "source": "best-of-lists",
+      "intro_zh": "🏆 一个很棒的机器学习Python库排名列表，每周更新。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "jamwithai/production-agentic-rag-course",
+      "url": "https://github.com/jamwithai/production-agentic-rag-course",
+      "description_en": "",
+      "stars": 11051,
+      "language": "Python",
+      "topics": [],
+      "sources": [
+        "bonfy/github-trending",
+        "GitHubTrendingRSS"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "jamwithai/production-agentic-rag-course：一个开源的Python项目。",
+      "intro_fallback": true
+    },
+    {
+      "repo": "vllm-project/vllm-ascend",
+      "url": "https://github.com/vllm-project/vllm-ascend",
+      "description_en": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+      "stars": 3415,
+      "language": "Python",
+      "topics": [
+        "inference",
+        "llm",
+        "llm-serving",
+        "llmops",
+        "mlops",
+        "model-serving",
+        "transformer",
+        "vllm"
+      ],
+      "sources": [
+        "bonfy/github-trending",
+        "GitHubTrendingRSS"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "社区维护的硬件插件适用于华为Ascend上的vLLM",
+      "intro_fallback": false
+    },
+    {
+      "repo": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "description_en": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "stars": 324052,
+      "language": "JavaScript",
+      "topics": [
+        "ai-agents",
+        "anthropic",
+        "claude",
+        "claude-code",
+        "developer-tools",
+        "llm",
+        "mcp",
+        "productivity"
+      ],
+      "sources": [
+        "taishi-i/awesome-ChatGPT-repositories",
+        "GitHubTrendingRSS"
+      ],
+      "source": "taishi-i/awesome-ChatGPT-repositories",
+      "intro_zh": "代理性能优化系统。为 Claude Code、Codex、Opencode、Cursor 及其后续产品提供技能、直觉、记忆、安全和研究驱动的开发支持。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "strapi/strapi",
+      "url": "https://github.com/strapi/strapi",
+      "description_en": "🚀 Strapi is the leading open-source headless CMS. It’s 100% JavaScript/TypeScript, fully customizable, and developer-first.",
+      "stars": 73628,
+      "language": "TypeScript",
+      "topics": [
+        "api",
+        "cms",
+        "cms-framework",
+        "content-management",
+        "content-management-system",
+        "customizable",
+        "dashboard",
+        "graphql",
+        "hacktoberfest",
+        "headless-cms",
+        "jamstack",
+        "javascript",
+        "mysql",
+        "no-code",
+        "nodejs",
+        "posgresql",
+        "rest",
+        "strapi",
+        "typescript"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "🚀 Strapi 是领先的开源无头 CMS ，它 100% 基于 JavaScript/TypeScript ，完全可定制，并以开发者为中心。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "sudheerj/reactjs-interview-questions",
+      "url": "https://github.com/sudheerj/reactjs-interview-questions",
+      "description_en": "List of top 500 ReactJS Interview Questions & Answers....Coding exercise questions are coming soon!!",
+      "stars": 44915,
+      "language": "JavaScript",
+      "topics": [
+        "interview-preparation",
+        "interview-questions",
+        "javascript",
+        "javascript-applications",
+        "javascript-framework",
+        "javascript-interview-questions",
+        "react",
+        "react-interview-questions",
+        "react-native",
+        "react-router",
+        "react16",
+        "reactjs",
+        "redux"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "ReactJS 面试问题及答案前 500 名列表...编码练习题即将推出!!",
+      "intro_fallback": false
+    },
+    {
+      "repo": "searxng/searxng",
+      "url": "https://github.com/searxng/searxng",
+      "description_en": "SearXNG is a free internet metasearch engine which aggregates results from various search services and databases. Users are neither tracked nor profiled.",
+      "stars": 40594,
+      "language": "Python",
+      "topics": [
+        "bing",
+        "brave",
+        "degoogle",
+        "duckduckgo",
+        "google",
+        "metasearch",
+        "privacy",
+        "python",
+        "qwant",
+        "search",
+        "search-engine",
+        "searx",
+        "searxng",
+        "startpage",
+        "yahoo"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "SearXNG是一个免费的互联网元搜索引擎，它聚合了来自各种搜索服务和数据库的结果。用户既不会被追踪也不会被建立个人档案。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "rustfs/rustfs",
+      "url": "https://github.com/rustfs/rustfs",
+      "description_en": "RustFS is an open-source, S3-compatible high-performance object storage system supporting migration and coexistence with other S3-compatible platforms such as MinIO and Ceph.",
+      "stars": 37322,
+      "language": "Rust",
+      "topics": [
+        "ai-native",
+        "ai-storage",
+        "amazon-s3",
+        "bigdata",
+        "cloud-native",
+        "filesystem",
+        "minio",
+        "multi-cloud",
+        "object-storage",
+        "objectstorage",
+        "rust",
+        "s3"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "RustFS是一个开源的、兼容S3的高性能对象存储系统，支持与其他兼容S3的平台（如MinIO和Ceph）进行迁移和共存。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "seerge/g-helper",
+      "url": "https://github.com/seerge/g-helper",
+      "description_en": "Lightweight Armoury Crate alternative for Asus laptops with nearly the same functionality. Works with ROG Zephyrus, Flow, TUF, Strix, Scar, ProArt, Vivobook, Zenbook, Expertbook, ROG Ally, and more.",
+      "stars": 16505,
+      "language": "C#",
+      "topics": [
+        "ally",
+        "amd",
+        "armoury",
+        "asus",
+        "aura",
+        "cpu",
+        "fan",
+        "g-helper",
+        "g14",
+        "g16",
+        "ghelper",
+        "gpu",
+        "intel",
+        "mux",
+        "nvidia",
+        "overclock",
+        "power",
+        "rog",
+        "strix",
+        "tuf"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "适用于华硕笔记本的轻量级Armoury Crate替代品，拥有几乎相同的功能。支持ROG Zephyrus、Flow、TUF、Strix、Scar、ProArt、Vivobook、Zenbook、Expertbook、ROG Ally等多款机型。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "shadow1ng/fscan",
+      "url": "https://github.com/shadow1ng/fscan",
+      "description_en": "一款内网综合扫描工具，方便一键自动化、全方位漏扫扫描。(An intranet comprehensive scanning tool, enabling one-click automated, all-round vulnerability scanning)",
+      "stars": 14906,
+      "language": "Go",
+      "topics": [
+        "fscan",
+        "scanner",
+        "scanning",
+        "sec",
+        "security",
+        "security-tools"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "一款内网综合扫描工具，方便一键自动化、全方位漏洞扫描",
+      "intro_fallback": false
+    },
+    {
+      "repo": "runcat-dev/RunCat365",
+      "url": "https://github.com/runcat-dev/RunCat365",
+      "description_en": "A cute running cat animation on your windows taskbar.",
+      "stars": 10382,
+      "language": "C#",
+      "topics": [],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "你的Windows任务栏上有一个可爱的奔跑猫动画。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "shopspring/decimal",
+      "url": "https://github.com/shopspring/decimal",
+      "description_en": "Arbitrary-precision fixed-point decimal numbers in Go",
+      "stars": 7543,
+      "language": "Go",
+      "topics": [
+        "bignumber",
+        "decimals",
+        "go",
+        "golang",
+        "money",
+        "precision"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "Go语言中的任意精度定点十进制数",
+      "intro_fallback": false
+    },
+    {
+      "repo": "riverqueue/river",
+      "url": "https://github.com/riverqueue/river",
+      "description_en": "The polyglot queue: Fast and reliable background jobs in Go, Java, JS, Ruby, and Rust on Postgres/SQLite.",
+      "stars": 6015,
+      "language": "Go",
+      "topics": [
+        "background-jobs",
+        "go",
+        "golang",
+        "javascript",
+        "postgres",
+        "postgresql",
+        "queue",
+        "ruby",
+        "rust",
+        "sqlite",
+        "typescript"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "多语言队列：在Postgres/SQLite上使用Go，Java，JS，Ruby和Rust实现快速可靠的后台任务。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "signalwire/freeswitch",
+      "url": "https://github.com/signalwire/freeswitch",
+      "description_en": "FreeSWITCH is a Software Defined Telecom Stack enabling the digital transformation from proprietary telecom switches to a versatile software implementation that runs on any commodity hardware. From a Raspberry PI to a multi-core server, FreeSWITCH can unlock the telecommunications potential of any device.",
+      "stars": 5374,
+      "language": "C",
+      "topics": [
+        "freeswitch",
+        "iot",
+        "open-source",
+        "signalwire",
+        "sip",
+        "source-code",
+        "telephony",
+        "voip",
+        "webrtc"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "FreeSWITCH 是一个软件定义的电信栈，实现从专有电信交换机到在任何普通硬件上运行的多功能软件实现的数字化转型。从树莓派到多核服务器，FreeSWITCH 都可以解锁任何设备的电信潜力。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "rytilahti/python-miio",
+      "url": "https://github.com/rytilahti/python-miio",
+      "description_en": "Python library & console tool for controlling Xiaomi smart appliances",
+      "stars": 4348,
+      "language": "Python",
+      "topics": [
+        "home-assistant",
+        "home-automation",
+        "miio",
+        "miot",
+        "miot-spec",
+        "python",
+        "smart-home",
+        "xiaomi"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "Python 库和控制台工具，用于控制小米智能家电",
+      "intro_fallback": false
+    },
+    {
+      "repo": "sfsam/Itsycal",
+      "url": "https://github.com/sfsam/Itsycal",
+      "description_en": "Itsycal is a tiny calendar for your Mac's menu bar. http://www.mowglii.com/itsycal",
+      "stars": 4074,
+      "language": "Objective-C",
+      "topics": [],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "Itsycal 是一个为您的 Mac 菜单栏设计的微型日历。 http://www.mowglii.com/itsycal",
+      "intro_fallback": false
+    },
+    {
+      "repo": "setchi/FancyScrollView",
+      "url": "https://github.com/setchi/FancyScrollView",
+      "description_en": "A versatile Unity scroll view component that enables highly flexible animations.",
+      "stars": 3535,
+      "language": "C#",
+      "topics": [
+        "csharp",
+        "infinite-scroll",
+        "scroller",
+        "scrollview",
+        "ugui",
+        "unity",
+        "unity-asset",
+        "unity-scripts",
+        "unity3d",
+        "unity3d-games"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "一个多功能的Unity滚动视图组件，能够实现高度灵活的动画效果。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "sherlockchou86/VideoPipe",
+      "url": "https://github.com/sherlockchou86/VideoPipe",
+      "description_en": "A cross-platform video structuring (video analysis) framework based on CV models & mLLM.",
+      "stars": 3011,
+      "language": "C++",
+      "topics": [
+        "ai",
+        "behaviour-analysis",
+        "cv",
+        "deep-learning",
+        "deepstream",
+        "face-recognition",
+        "feature-extraction",
+        "gstreamer",
+        "image-classification",
+        "image-segmentation",
+        "license-plate-recognition",
+        "llm",
+        "multimodal-large-language-models",
+        "object-detection",
+        "ollama",
+        "openai",
+        "opencv",
+        "reid",
+        "similarity-search",
+        "video-analysis"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "基于CV模型和多模态大语言模型的跨平台视频结构化（视频分析）框架",
+      "intro_fallback": false
+    },
+    {
+      "repo": "stephband/scribe",
+      "url": "https://github.com/stephband/scribe",
+      "description_en": "Renders music in HTML.",
+      "stars": 665,
+      "language": "HTML",
+      "topics": [],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "在HTML中渲染音乐。",
+      "intro_fallback": false
+    }
+  ],
+  "log": [
+    "source HelloGitHub: 247 candidate repos",
+    "source GitHub Explore: 103 candidate repos",
+    "source best-of-lists: 24 candidate repos",
+    "  bonfy: no file for 2026-12-17, using 2026-12-16",
+    "source bonfy/github-trending: 55 candidate repos",
+    "source chinese-independent-developer: 316 candidate repos",
+    "source pawelborkar/awesome-repos: 255 candidate repos",
+    "source taishi-i/awesome-ChatGPT-repositories: 2782 candidate repos",
+    "source GitHubTrendingRSS: 97 candidate repos",
+    "source vitalets/github-trending-repos: 2 candidate repos",
+    "source daily-stars-explorer: 1 candidate repos",
+    "total candidates after merge: 3819",
+    "after 30d dedupe: 3539",
+    "meta fail BlackINT3/OpenArk: HTTP Error 404: Not Found",
+    "meta fail DGP-Studio/Snap.Hutao: HTTP Error 404: Not Found",
+    "meta fail en/periodical: HTTP Error 404: Not Found",
+    "meta fail en/user: HTTP Error 404: Not Found",
+    "metadata checked: 28, picked: 20",
+    "translated chunk 1: 5 items",
+    "translated chunk 2: 5 items",
+    "translated chunk 3: 5 items",
+    "translated chunk 4: 5 items"
+  ]
+}
