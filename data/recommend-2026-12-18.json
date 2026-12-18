@@ -1,0 +1,521 @@
+{
+  "date": "2026-12-18",
+  "count": 20,
+  "items": [
+    {
+      "repo": "lukasmasuch/best-of-ml-python",
+      "url": "https://github.com/lukasmasuch/best-of-ml-python",
+      "description_en": "🏆 A ranked list of awesome machine learning Python libraries. Updated weekly.",
+      "stars": 23891,
+      "language": "",
+      "topics": [
+        "automl",
+        "chatgpt",
+        "data-analysis",
+        "data-science",
+        "data-visualization",
+        "data-visualizations",
+        "deep-learning",
+        "gpt",
+        "gpt-3",
+        "jax",
+        "keras",
+        "machine-learning",
+        "ml",
+        "nlp",
+        "python",
+        "pytorch",
+        "scikit-learn",
+        "tensorflow",
+        "transformer"
+      ],
+      "sources": [
+        "best-of-lists",
+        "taishi-i/awesome-ChatGPT-repositories"
+      ],
+      "source": "best-of-lists",
+      "intro_zh": "🏆 一个很棒的机器学习Python库排名列表，每周更新。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "description_en": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "stars": 324455,
+      "language": "JavaScript",
+      "topics": [
+        "ai-agents",
+        "anthropic",
+        "claude",
+        "claude-code",
+        "developer-tools",
+        "llm",
+        "mcp",
+        "productivity"
+      ],
+      "sources": [
+        "taishi-i/awesome-ChatGPT-repositories",
+        "GitHubTrendingRSS"
+      ],
+      "source": "taishi-i/awesome-ChatGPT-repositories",
+      "intro_zh": "代理性能优化系统。技能、直觉、记忆、安全和研究优先的开发适用于 Claude Code、Codex、Opencode、Cursor 及其更高版本。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "transloadit/uppy",
+      "url": "https://github.com/transloadit/uppy",
+      "description_en": "The next open source file uploader for web browsers :dog:",
+      "stars": 31115,
+      "language": "TypeScript",
+      "topics": [
+        "dropbox",
+        "encoding",
+        "file-uploader",
+        "file-uploads",
+        "files",
+        "instagram",
+        "javascript",
+        "mit",
+        "modular",
+        "open-source",
+        "pick-files",
+        "resumable",
+        "transloadit",
+        "tus",
+        "uploader",
+        "uppy",
+        "webbrowser"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "下一个开源的文件上传器，适用于网页浏览器：dog:",
+      "intro_fallback": false
+    },
+    {
+      "repo": "ungoogled-software/ungoogled-chromium",
+      "url": "https://github.com/ungoogled-software/ungoogled-chromium",
+      "description_en": "Google Chromium, sans integration with Google",
+      "stars": 28525,
+      "language": "Python",
+      "topics": [
+        "chromium",
+        "control",
+        "google-chromium",
+        "inox",
+        "iridium",
+        "privacy",
+        "transparency"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "去掉与Google集成的Google Chromium",
+      "intro_fallback": false
+    },
+    {
+      "repo": "super-productivity/super-productivity",
+      "url": "https://github.com/super-productivity/super-productivity",
+      "description_en": "A to-do list, time tracker and daily planner for focused personal work. Private, offline-first and open source.",
+      "stars": 24737,
+      "language": "TypeScript",
+      "topics": [
+        "android",
+        "flowmodoro",
+        "flowtime",
+        "habit-tracker",
+        "ios",
+        "issue-tracker",
+        "linux",
+        "local-first",
+        "macos",
+        "open-source",
+        "pomodoro",
+        "pomodoro-timer",
+        "privacy",
+        "productivity",
+        "task-manager",
+        "time-tracker",
+        "time-tracking",
+        "to-do-list",
+        "todo",
+        "windows"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "用于专注个人工作的待办事项列表、时间跟踪器和每日计划表。它是私有的、离线优先且开源的。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "transact-rs/sqlx",
+      "url": "https://github.com/transact-rs/sqlx",
+      "description_en": "🧰 The Rust SQL Toolkit. An async, pure Rust SQL crate featuring compile-time checked queries without a DSL. Supports PostgreSQL, MySQL, and SQLite.",
+      "stars": 17886,
+      "language": "Rust",
+      "topics": [
+        "async",
+        "await",
+        "mariadb",
+        "mysql",
+        "postgres",
+        "postgresql",
+        "rust",
+        "sql",
+        "sqlite"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "🧰 Rust SQL 工具包。一个异步的纯 Rust SQL 包，具有编译时检查的查询功能，不需要 DSL。支持 PostgreSQL、MySQL 和 SQLite。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "theatre-js/theatre",
+      "url": "https://github.com/theatre-js/theatre",
+      "description_en": "Motion design editor for the web",
+      "stars": 13333,
+      "language": "TypeScript",
+      "topics": [
+        "animation",
+        "devtools",
+        "generative-art",
+        "motion-design",
+        "r3f",
+        "threejs"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "用于网页的动态设计编辑器",
+      "intro_fallback": false
+    },
+    {
+      "repo": "tiny-craft/tiny-rdm",
+      "url": "https://github.com/tiny-craft/tiny-rdm",
+      "description_en": "Tiny RDM (Tiny Redis Desktop Manager) - A modern, colorful, super lightweight Redis GUI client for Mac, Windows, and Linux. It also provides a web version that can be deployed via Docker.",
+      "stars": 13197,
+      "language": "Vue",
+      "topics": [
+        "go",
+        "golang",
+        "icon-pack",
+        "naive-ui",
+        "redis",
+        "redis-client",
+        "redis-desktop",
+        "redis-gui",
+        "redis-manager",
+        "redis-web",
+        "vue",
+        "wails",
+        "wails-app",
+        "web-view"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "Tiny RDM（Tiny Redis Desktop Manager）- 一个现代化、色彩丰富、超级轻量的Redis GUI客户端，支持Mac、Windows和Linux平台。同时，它还提供了一个可以通过Docker部署的网页版。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "ultrafunkamsterdam/undetected-chromedriver",
+      "url": "https://github.com/ultrafunkamsterdam/undetected-chromedriver",
+      "description_en": "Custom Selenium Chromedriver | Zero-Config | Passes ALL bot mitigation systems (like Distil / Imperva/ Datadadome / CloudFlare IUAM)",
+      "stars": 12935,
+      "language": "Python",
+      "topics": [
+        "anti-bot",
+        "anti-detection",
+        "automation",
+        "bot-detection",
+        "browser",
+        "captcha",
+        "chrome",
+        "chromedriver",
+        "cloudflare",
+        "cloudflare-bypass",
+        "distil",
+        "navigator",
+        "python3",
+        "scraping",
+        "selenium",
+        "testing",
+        "webdriver"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "自定义Selenium Chromedriver | 零配置 | 可绕过所有bot防御系统（如Distil / Imperva/ Datadadome / CloudFlare IUAM）",
+      "intro_fallback": false
+    },
+    {
+      "repo": "svenstaro/genact",
+      "url": "https://github.com/svenstaro/genact",
+      "description_en": "🌀 A nonsense activity generator",
+      "stars": 12320,
+      "language": "Rust",
+      "topics": [
+        "cli",
+        "fake",
+        "hacktoberfest",
+        "nonsense",
+        "useless",
+        "wasm",
+        "webassembly"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "🌀 一个无意义活动生成器",
+      "intro_fallback": false
+    },
+    {
+      "repo": "tsparticles/tsparticles",
+      "url": "https://github.com/tsparticles/tsparticles",
+      "description_en": "tsParticles - Easily create highly customizable JavaScript particles effects, confetti explosions and fireworks animations and use them as animated backgrounds for your website. Ready to use components available for React.js, Vue.js (2.x and 3.x), Angular, Svelte, jQuery, Preact, Inferno, Solid, Riot and Web Components.",
+      "stars": 9177,
+      "language": "TypeScript",
+      "topics": [
+        "2d",
+        "angular",
+        "animations",
+        "bg",
+        "canvas",
+        "confetti",
+        "fireworks",
+        "hacktoberfest",
+        "html",
+        "javascript",
+        "js",
+        "npm",
+        "particles",
+        "react",
+        "svelte",
+        "ts",
+        "tsparticles",
+        "typescript",
+        "vue",
+        "web"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "tsParticles - 轻松创建高度可定制的JavaScript粒子效果，彩纸爆炸和烟花动画，并将其用作网站的动画背景。已有可用的组件可供React.js，Vue.js（2.x和3.x），Angular，Svelte，jQuery，Preact，Inferno，Solid，Riot和Web Components使用。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "tconbeer/harlequin",
+      "url": "https://github.com/tconbeer/harlequin",
+      "description_en": "The SQL IDE for Your Terminal. Now with hsql, your agent's favorite sql client.",
+      "stars": 6568,
+      "language": "Python",
+      "topics": [
+        "agent",
+        "cli",
+        "client",
+        "database",
+        "db",
+        "db-cli",
+        "db-client",
+        "duckdb",
+        "mariadb",
+        "mssql",
+        "mysql",
+        "odbc",
+        "postgres",
+        "python",
+        "redshift",
+        "snowflake",
+        "sql",
+        "sqlite",
+        "textual",
+        "tui"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "用于终端的SQL集成开发环境。现在配备hsql，您的代理商最喜欢的sql客户端。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "tombonez/noTunes",
+      "url": "https://github.com/tombonez/noTunes",
+      "description_en": "A simple macOS application that will prevent iTunes or Apple Music from launching.",
+      "stars": 6262,
+      "language": "Swift",
+      "topics": [
+        "itunes",
+        "macos",
+        "swift"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "一个简单的macOS应用程序，用于防止iTunes或Apple Music启动。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "tyxsspa/AnyText",
+      "url": "https://github.com/tyxsspa/AnyText",
+      "description_en": "Official implementation code of the paper <AnyText: Multilingual Visual Text Generation And Editing>",
+      "stars": 4901,
+      "language": "Python",
+      "topics": [],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "论文《AnyText: 多语言视觉文本生成和编辑》的官方实现代码",
+      "intro_fallback": false
+    },
+    {
+      "repo": "ts1/BLEUnlock",
+      "url": "https://github.com/ts1/BLEUnlock",
+      "description_en": "Lock/unlock your Mac with your iPhone, Apple Watch, or any other Bluetooth LE devices",
+      "stars": 4566,
+      "language": "Swift",
+      "topics": [
+        "ble",
+        "bluetooth-low-energy",
+        "corebluetooth",
+        "macos",
+        "swift"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "使用iPhone、Apple Watch或其他任何蓝牙LE设备锁定/解锁您的Mac",
+      "intro_fallback": false
+    },
+    {
+      "repo": "univrsal/input-overlay",
+      "url": "https://github.com/univrsal/input-overlay",
+      "description_en": "Show keyboard, gamepad and mouse input on stream",
+      "stars": 4359,
+      "language": "C++",
+      "topics": [
+        "input",
+        "keyboard",
+        "obs",
+        "overlay",
+        "plugin"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "在直播中显示键盘、游戏手柄和鼠标输入",
+      "intro_fallback": false
+    },
+    {
+      "repo": "thomiceli/opengist",
+      "url": "https://github.com/thomiceli/opengist",
+      "description_en": "Self-hosted pastebin powered by Git, open-source alternative to Github Gist.",
+      "stars": 3437,
+      "language": "Go",
+      "topics": [
+        "docker",
+        "gist",
+        "git",
+        "go",
+        "golang",
+        "opengist",
+        "pastebin",
+        "pastebin-service",
+        "self-hosted",
+        "typescript"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "由Git驱动的自托管pastebin，Github Gist的开源替代品。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "txstc55/ugly-avatar",
+      "url": "https://github.com/txstc55/ugly-avatar",
+      "description_en": "",
+      "stars": 3087,
+      "language": "JavaScript",
+      "topics": [],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "txstc55/ugly-avatar：一个开源的JavaScript项目。",
+      "intro_fallback": true
+    },
+    {
+      "repo": "tkem/cachetools",
+      "url": "https://github.com/tkem/cachetools",
+      "description_en": "Extensible memoizing collections and decorators",
+      "stars": 2799,
+      "language": "Python",
+      "topics": [],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "可扩展的缓存集合和装饰器",
+      "intro_fallback": false
+    },
+    {
+      "repo": "superhighfives/pika",
+      "url": "https://github.com/superhighfives/pika",
+      "description_en": "An open-source colour picker app for macOS",
+      "stars": 2643,
+      "language": "Swift",
+      "topics": [
+        "app",
+        "macos",
+        "swift",
+        "swiftui",
+        "xcode"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "适用于macOS的开源颜色拾取器应用程序",
+      "intro_fallback": false
+    }
+  ],
+  "log": [
+    "source HelloGitHub: 247 candidate repos",
+    "source GitHub Explore: 103 candidate repos",
+    "source best-of-lists: 24 candidate repos",
+    "  bonfy: no file for 2026-12-18, using 2026-12-17",
+    "source bonfy/github-trending: 56 candidate repos",
+    "source chinese-independent-developer: 282 candidate repos",
+    "source pawelborkar/awesome-repos: 255 candidate repos",
+    "source taishi-i/awesome-ChatGPT-repositories: 2782 candidate repos",
+    "source GitHubTrendingRSS: 97 candidate repos",
+    "source vitalets/github-trending-repos: 2 candidate repos",
+    "source daily-stars-explorer: 1 candidate repos",
+    "total candidates after merge: 3786",
+    "after 30d dedupe: 3487",
+    "meta fail BlackINT3/OpenArk: HTTP Error 404: Not Found",
+    "meta fail DGP-Studio/Snap.Hutao: HTTP Error 404: Not Found",
+    "meta fail en/periodical: HTTP Error 404: Not Found",
+    "meta fail en/user: HTTP Error 404: Not Found",
+    "metadata checked: 28, picked: 20",
+    "translated chunk 1: 5 items",
+    "translated chunk 2: 5 items",
+    "translated chunk 3: 5 items",
+    "translated chunk 4: 5 items"
+  ]
+}
