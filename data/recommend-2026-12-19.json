@@ -1,0 +1,524 @@
+{
+  "date": "2026-12-19",
+  "count": 20,
+  "items": [
+    {
+      "repo": "vercel/next.js",
+      "url": "https://github.com/vercel/next.js",
+      "description_en": "The React Framework",
+      "stars": 144059,
+      "language": "JavaScript",
+      "topics": [
+        "blog",
+        "browser",
+        "compiler",
+        "components",
+        "hybrid",
+        "nextjs",
+        "node",
+        "react",
+        "server-rendering",
+        "ssg",
+        "static",
+        "static-site-generator",
+        "universal",
+        "vercel"
+      ],
+      "sources": [
+        "bonfy/github-trending",
+        "pawelborkar/awesome-repos"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "React 框架",
+      "intro_fallback": false
+    },
+    {
+      "repo": "commaai/openpilot",
+      "url": "https://github.com/commaai/openpilot",
+      "description_en": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "stars": 65911,
+      "language": "Python",
+      "topics": [
+        "advanced-driver-assistance-systems",
+        "driver-assistance-systems",
+        "robotics"
+      ],
+      "sources": [
+        "bonfy/github-trending",
+        "GitHubTrendingRSS"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "openpilot是一个机器人操作系统，目前它升级了300+支持车型的驾驶辅助系统。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "lukasmasuch/best-of-ml-python",
+      "url": "https://github.com/lukasmasuch/best-of-ml-python",
+      "description_en": "🏆 A ranked list of awesome machine learning Python libraries. Updated weekly.",
+      "stars": 23892,
+      "language": "",
+      "topics": [
+        "automl",
+        "chatgpt",
+        "data-analysis",
+        "data-science",
+        "data-visualization",
+        "data-visualizations",
+        "deep-learning",
+        "gpt",
+        "gpt-3",
+        "jax",
+        "keras",
+        "machine-learning",
+        "ml",
+        "nlp",
+        "python",
+        "pytorch",
+        "scikit-learn",
+        "tensorflow",
+        "transformer"
+      ],
+      "sources": [
+        "best-of-lists",
+        "taishi-i/awesome-ChatGPT-repositories"
+      ],
+      "source": "best-of-lists",
+      "intro_zh": "🏆 一个很棒的机器学习Python库排名列表，每周更新。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "google-gemini/gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "description_en": "Skills for the Gemini API, SDK and model/agent interactions",
+      "stars": 6679,
+      "language": "Python",
+      "topics": [
+        "gemini",
+        "gemini-api",
+        "skills"
+      ],
+      "sources": [
+        "bonfy/github-trending",
+        "GitHubTrendingRSS"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "Gemini API、SDK 和模型/代理交互的技能",
+      "intro_fallback": false
+    },
+    {
+      "repo": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "description_en": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "stars": 324786,
+      "language": "JavaScript",
+      "topics": [
+        "ai-agents",
+        "anthropic",
+        "claude",
+        "claude-code",
+        "developer-tools",
+        "llm",
+        "mcp",
+        "productivity"
+      ],
+      "sources": [
+        "taishi-i/awesome-ChatGPT-repositories",
+        "GitHubTrendingRSS"
+      ],
+      "source": "taishi-i/awesome-ChatGPT-repositories",
+      "intro_zh": "代理性能优化系统，包括技能、直觉、记忆、安全以及以研究为先的开发，为 Claude Code、Codex、Opencode、Cursor 及其他产品提供支持。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "zellij-org/zellij",
+      "url": "https://github.com/zellij-org/zellij",
+      "description_en": "A terminal workspace with batteries included",
+      "stars": 36699,
+      "language": "Rust",
+      "topics": [
+        "multiplexer",
+        "terminal",
+        "workspace"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "一个带有内置电池的终端工作空间",
+      "intro_fallback": false
+    },
+    {
+      "repo": "vercel/swr",
+      "url": "https://github.com/vercel/swr",
+      "description_en": "React Hooks for Data Fetching",
+      "stars": 32502,
+      "language": "TypeScript",
+      "topics": [
+        "cache",
+        "data",
+        "data-fetching",
+        "fetch",
+        "hook",
+        "hooks",
+        "nextjs",
+        "react",
+        "react-native",
+        "stale-while-revalidate",
+        "suspense",
+        "swr",
+        "vercel"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "用于数据获取的React Hooks",
+      "intro_fallback": false
+    },
+    {
+      "repo": "yorukot/superfile",
+      "url": "https://github.com/yorukot/superfile",
+      "description_en": "Pretty fancy and modern terminal file manager",
+      "stars": 24262,
+      "language": "Go",
+      "topics": [
+        "bubbletea",
+        "cli",
+        "file-manager",
+        "filemanager",
+        "filesystem",
+        "golang",
+        "hacktoberfest",
+        "linux-app",
+        "terminal-app",
+        "terminal-based",
+        "tui"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "很时尚和现代的终端文件管理器",
+      "intro_fallback": false
+    },
+    {
+      "repo": "wasp-lang/wasp",
+      "url": "https://github.com/wasp-lang/wasp",
+      "description_en": "The batteries-included full-stack framework for the AI era. Develop JS/TS web apps (React, Node.js, and Prisma) using declarative code that abstracts away complex full-stack features like auth, background jobs, RPC, email sending, end-to-end type safety, single-command deployment, and more.",
+      "stars": 18837,
+      "language": "TypeScript",
+      "topics": [
+        "javascript",
+        "node",
+        "open-source",
+        "prisma",
+        "react",
+        "wasp",
+        "web-app"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "人工智能时代的包含全部功能的全栈框架。使用声明式代码开发JS/TS网页应用（React、Node.js和Prisma），抽象掉复杂的全栈功能，如身份验证、后台任务、RPC、发送电子邮件、端到端类型安全、单命令部署等。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "xpipe-io/xpipe",
+      "url": "https://github.com/xpipe-io/xpipe",
+      "description_en": "Access your entire server infrastructure from your local desktop",
+      "stars": 14695,
+      "language": "Java",
+      "topics": [
+        "bash",
+        "docker",
+        "filemanager",
+        "files",
+        "incus",
+        "java",
+        "javafx",
+        "k8s",
+        "kubernetes",
+        "lxd",
+        "networking",
+        "podman",
+        "sftp",
+        "ssh",
+        "tailscale",
+        "wsl"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "从本地桌面访问整个服务器基础设施",
+      "intro_fallback": false
+    },
+    {
+      "repo": "wanghongenpin/proxypin",
+      "url": "https://github.com/wanghongenpin/proxypin",
+      "description_en": "Open source free capture HTTP(S) traffic  software ProxyPin, supporting full platform systems",
+      "stars": 14675,
+      "language": "Dart",
+      "topics": [
+        "capture-traffic",
+        "charles",
+        "fiddler",
+        "proxy",
+        "proxypin",
+        "zhuabao"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "开源免费捕获HTTP(S)流量软件ProxyPin，支持全平台系统",
+      "intro_fallback": false
+    },
+    {
+      "repo": "veracrypt/VeraCrypt",
+      "url": "https://github.com/veracrypt/VeraCrypt",
+      "description_en": "Disk encryption with strong security based on TrueCrypt",
+      "stars": 12371,
+      "language": "C",
+      "topics": [
+        "encryption",
+        "encryption-algorithms",
+        "encryption-decryption",
+        "idrix",
+        "veracrypt",
+        "veracrypt-source"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "基于TrueCrypt的强安全性磁盘加密",
+      "intro_fallback": false
+    },
+    {
+      "repo": "xuchengsheng/spring-reading",
+      "url": "https://github.com/xuchengsheng/spring-reading",
+      "description_en": "涵盖了 Spring 框架的核心概念和关键功能，包括控制反转（IOC）容器的使用，面向切面编程（AOP）的原理与实践，事务管理的方式与实现，Spring MVC 的流程与控制器工作机制，以及 Spring 中数据访问、安全、Boot 自动配置等方面的深入研究。此外，它还包含了 Spring 事件机制的应用、高级主题如缓存抽象和响应式编程，以及对 Spring 源码的编程风格与设计模式的深入探讨。",
+      "stars": 9916,
+      "language": "Java",
+      "topics": [
+        "annotations",
+        "awareinterface",
+        "backenddevelopment",
+        "java",
+        "javabackend",
+        "mybatis",
+        "mybatis-plus",
+        "opensource",
+        "servlet",
+        "sourcecodeanalysis",
+        "spring",
+        "spring-aop",
+        "spring-boot",
+        "spring-cloud",
+        "spring-data-jpa",
+        "spring-security",
+        "springboot2",
+        "springframework",
+        "springmvc",
+        "web"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "该内容已经是中文，若需要将其英文原版翻译成中文，则英文原版应为： \nIt covers the core concepts and key features of the Spring framework, including the use of the Inversion of Control (IOC) container, the principles and practices of Aspect-Oriented Programming (AOP), the ways and implementations of transaction management, the process and controller working mechanism of Spring MVC, as well as in-depth research on data access, security, Boot auto-configuration and other aspects in Spring. In addition, it also includes the application of the Spring event mechanism, advanced topics such as cache abstraction and reactive programming, and an in-depth exploration of the programming style and design patterns of the Spring source code. \n\n若无英文原版，则无需翻译。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "vimwiki/vimwiki",
+      "url": "https://github.com/vimwiki/vimwiki",
+      "description_en": "Personal Wiki for Vim",
+      "stars": 9523,
+      "language": "Vim Script",
+      "topics": [
+        "hacktoberfest",
+        "personal-organizer",
+        "vim",
+        "vim-plugin",
+        "vimwiki",
+        "wiki"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "Vim 个人维基",
+      "intro_fallback": false
+    },
+    {
+      "repo": "xhongc/music-tag-web",
+      "url": "https://github.com/xhongc/music-tag-web",
+      "description_en": "音乐标签编辑器，可编辑本地音乐文件的元数据, 音乐刮削。（Editable local music file metadata.）",
+      "stars": 6262,
+      "language": "Python",
+      "topics": [
+        "docker",
+        "mp3tag",
+        "music",
+        "music-scaper",
+        "music-tag",
+        "musictag",
+        "nas",
+        "navidrome",
+        "tag"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "音乐标签编辑器，可编辑本地音乐文件的元数据，支持音乐刮削功能，允许用户修改和编辑本地音乐文件的元数据信息。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "version-fox/vfox",
+      "url": "https://github.com/version-fox/vfox",
+      "description_en": "A cross-platform and extendable version manager with support for Java, Node.js, Golang, Python, Flutter, .NET & more",
+      "stars": 4023,
+      "language": "Go",
+      "topics": [
+        "asdf",
+        "bash",
+        "cli",
+        "cmd",
+        "cross-platform",
+        "development-tools",
+        "golang",
+        "linux",
+        "lua",
+        "macos",
+        "nodejs",
+        "plugin-manager",
+        "powershell",
+        "sdk",
+        "tools",
+        "version-manager",
+        "windows",
+        "zsh"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "一个跨平台且可扩展的版本管理器，支持Java、Node.js、Golang、Python、Flutter、.NET等多种语言",
+      "intro_fallback": false
+    },
+    {
+      "repo": "yuka-friends/Windrecorder",
+      "url": "https://github.com/yuka-friends/Windrecorder",
+      "description_en": "Windrecorder is a memory search app by records everything on your screen in small size, to let you rewind what you have seen, query through OCR text or image description, and get activity statistics, like Microsoft's Windows Recall or Rewind.",
+      "stars": 3989,
+      "language": "Python",
+      "topics": [
+        "ffmpeg",
+        "productivity",
+        "recall",
+        "rewind",
+        "search",
+        "streamlit"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "Windrecorder 是一个记忆搜索应用，通过以小尺寸记录屏幕上的所有内容，允许您倒带查看您所见过的内容，通过 OCR 文本或图像描述进行查询，并获取活动统计信息，类似于 Microsoft 的 Windows Recall 或 Rewind。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "xxxily/h5player",
+      "url": "https://github.com/xxxily/h5player",
+      "description_en": "This software supports all audio and video websites, such as TikTok, YouTube, Bilibili, TED, Instagram, Twitter, etc. Features include: variable playback speed, screen capture, video download, custom settings, and extensions, etc., providing you with a pleasant online audio and video playback experience.",
+      "stars": 3809,
+      "language": "TypeScript",
+      "topics": [
+        "chrome-extension",
+        "h5player",
+        "player",
+        "tampermonkey",
+        "userscript",
+        "video",
+        "video-player",
+        "webplayer"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "该软件支持所有音频和视频网站，如TikTok、YouTube、Bilibili、TED、Instagram、Twitter等。其功能包括：可变播放速度、屏幕截图、视频下载、自定义设置和扩展等，为您提供愉快的在线音频和视频播放体验。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "weserv/images",
+      "url": "https://github.com/weserv/images",
+      "description_en": "Source code of wsrv.nl (formerly images.weserv.nl), to be used on your own server(s).",
+      "stars": 2880,
+      "language": "C++",
+      "topics": [
+        "bsd-3-clause",
+        "docker",
+        "image-manipulation",
+        "image-processing",
+        "image-server",
+        "libvips",
+        "nginx",
+        "vips"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "weserv.nl（以前的images.weserv.nl）的源代码，可用于自己的服务器。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "xluohome/phonedata",
+      "url": "https://github.com/xluohome/phonedata",
+      "description_en": "手机号码归属地信息库、手机号归属地查询   phone.dat 最后更新：2023年02月",
+      "stars": 2223,
+      "language": "Go",
+      "topics": [
+        "golang",
+        "java",
+        "phonenumber",
+        "php",
+        "python"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "手机号码归属地信息库、手机号归属地查询 phone.dat 最后更新：2023年02月",
+      "intro_fallback": false
+    }
+  ],
+  "log": [
+    "source HelloGitHub: 247 candidate repos",
+    "source GitHub Explore: 103 candidate repos",
+    "source best-of-lists: 24 candidate repos",
+    "  bonfy: no file for 2026-12-19, using 2026-12-18",
+    "source bonfy/github-trending: 58 candidate repos",
+    "source chinese-independent-developer: 286 candidate repos",
+    "source pawelborkar/awesome-repos: 255 candidate repos",
+    "source taishi-i/awesome-ChatGPT-repositories: 2782 candidate repos",
+    "source GitHubTrendingRSS: 80 candidate repos",
+    "source vitalets/github-trending-repos: 2 candidate repos",
+    "source daily-stars-explorer: 1 candidate repos",
+    "total candidates after merge: 3781",
+    "after 30d dedupe: 3465",
+    "meta fail BlackINT3/OpenArk: HTTP Error 404: Not Found",
+    "meta fail DGP-Studio/Snap.Hutao: HTTP Error 404: Not Found",
+    "meta fail en/periodical: HTTP Error 404: Not Found",
+    "meta fail en/user: HTTP Error 404: Not Found",
+    "metadata checked: 29, picked: 20",
+    "translated chunk 1: 5 items",
+    "translated chunk 2: 5 items",
+    "translated chunk 3: 5 items",
+    "translated chunk 4: 5 items"
+  ]
+}
