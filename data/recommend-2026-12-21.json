@@ -1,0 +1,523 @@
+{
+  "date": "2026-12-21",
+  "count": 20,
+  "items": [
+    {
+      "repo": "asgeirtj/system_prompts_leaks",
+      "url": "https://github.com/asgeirtj/system_prompts_leaks",
+      "description_en": "Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google Antigravity, xAI Grok, Meta Muse, Moonshot Kimi, Alibaba Qwen, Z.ai GLM ZCode, MiniMax, Cursor, Perplexity, DeepSeek and 30+ others. Updated daily.",
+      "stars": 74970,
+      "language": "Python",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "ai-prompts",
+        "anthropic",
+        "chatbot",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "codex",
+        "cursor",
+        "gemini",
+        "generative-ai",
+        "google",
+        "grok",
+        "llm",
+        "openai",
+        "prompt",
+        "prompt-engineering",
+        "system-prompt",
+        "system-prompts"
+      ],
+      "sources": [
+        "bonfy/github-trending",
+        "taishi-i/awesome-ChatGPT-repositories"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "泄露的ChatGPT、Claude、Gemini等系统提示。每个流行聊天机器人自2025年5月以来每个版本的完整隐藏系统提示。另外包括Anthropic Claude代码、OpenAI Codex、Google Antigravity、xAI Grok、Meta Muse、Moonshot Kimi、Alibaba Qwen、Z.ai GLM ZCode、MiniMax、Cursor、Perplexity、DeepSeek及30多个其他系统。每日更新。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "description_en": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "stars": 53026,
+      "language": "Python",
+      "topics": [
+        "agent-skills",
+        "agentic-skills",
+        "ai-agent-skills",
+        "ai-agents",
+        "ai-coding",
+        "ai-workflows",
+        "antigravity",
+        "antigravity-skills",
+        "claude-code",
+        "claude-code-skills",
+        "codex-cli",
+        "codex-skills",
+        "cursor",
+        "cursor-skills",
+        "developer-tools",
+        "gemini-cli",
+        "gemini-skills",
+        "kiro",
+        "mcp",
+        "skill-library"
+      ],
+      "sources": [
+        "bonfy/github-trending",
+        "GitHubTrendingRSS"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "3,823+ 种可重用的 AI 代理技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 添加了本地目录发现、代理所有权选择和计划预览功能。支持 CLI、MCP 和插件。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "lukasmasuch/best-of-ml-python",
+      "url": "https://github.com/lukasmasuch/best-of-ml-python",
+      "description_en": "🏆 A ranked list of awesome machine learning Python libraries. Updated weekly.",
+      "stars": 23893,
+      "language": "",
+      "topics": [
+        "automl",
+        "chatgpt",
+        "data-analysis",
+        "data-science",
+        "data-visualization",
+        "data-visualizations",
+        "deep-learning",
+        "gpt",
+        "gpt-3",
+        "jax",
+        "keras",
+        "machine-learning",
+        "ml",
+        "nlp",
+        "python",
+        "pytorch",
+        "scikit-learn",
+        "tensorflow",
+        "transformer"
+      ],
+      "sources": [
+        "best-of-lists",
+        "taishi-i/awesome-ChatGPT-repositories"
+      ],
+      "source": "best-of-lists",
+      "intro_zh": "🏆 一个很棒的机器学习Python库排名列表，每周更新。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "onehumanbeing/esp32-iphone-agent",
+      "url": "https://github.com/onehumanbeing/esp32-iphone-agent",
+      "description_en": "Manina AI: let an AI model use a real iPhone with a $7 ESP32: AirPlay eyes, USB HID hands, any OpenAI-compatible vision model. No Mac, no developer account, no jailbreak.",
+      "stars": 6327,
+      "language": "Swift",
+      "topics": [
+        "ai-agent",
+        "airplay",
+        "claude-code",
+        "computer-use",
+        "esp32",
+        "esp32-s3",
+        "ios",
+        "ios-automation",
+        "iphone",
+        "iphone-automation",
+        "llm",
+        "manina-ai",
+        "mcp",
+        "mcp-server",
+        "mobile-agent",
+        "phone-agent",
+        "screen-mirroring",
+        "seeed-xiao",
+        "usb-hid",
+        "xiao-esp32s3"
+      ],
+      "sources": [
+        "bonfy/github-trending",
+        "taishi-i/awesome-ChatGPT-repositories"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "Manina AI：让AI模型使用真实的iPhone和7美元的ESP32：AirPlay眼睛，USB HID手，任何兼容OpenAI的视觉模型。不需要Mac，不需要开发者账户，不需要越狱。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "google/GNM",
+      "url": "https://github.com/google/GNM",
+      "description_en": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "stars": 4839,
+      "language": "Python",
+      "topics": [
+        "3dmm",
+        "digital-human",
+        "gnm",
+        "parametric-model"
+      ],
+      "sources": [
+        "bonfy/github-trending",
+        "GitHubTrendingRSS"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "一个开源的参数化人体模型和感知堆栈生态系统，从GNM Head开始。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "HiveForensics-AI/knolo-core",
+      "url": "https://github.com/HiveForensics-AI/knolo-core",
+      "description_en": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+      "stars": 981,
+      "language": "JavaScript",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "deterministic-search",
+        "gemini-cli-extension",
+        "knolo",
+        "knowledge-bases",
+        "knowledge-sharing",
+        "llm",
+        "local-first-ai",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "multi-agent-systems",
+        "provenance",
+        "rag",
+        "retrieval-engineering",
+        "verifiable-ai"
+      ],
+      "sources": [
+        "bonfy/github-trending",
+        "GitHubTrendingRSS"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "AI 代理之间共享知识的开放框架。将知识打包成可移植、可验证的知识图像，通过摘要固定它，在 MCP 上本地挂载，并证明使用了什么。本地优先、确定性、无需向量数据库。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "description_en": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "stars": 325887,
+      "language": "JavaScript",
+      "topics": [
+        "ai-agents",
+        "anthropic",
+        "claude",
+        "claude-code",
+        "developer-tools",
+        "llm",
+        "mcp",
+        "productivity"
+      ],
+      "sources": [
+        "taishi-i/awesome-ChatGPT-repositories",
+        "GitHubTrendingRSS"
+      ],
+      "source": "taishi-i/awesome-ChatGPT-repositories",
+      "intro_zh": "代理人性能优化系统，包括技能、直觉、记忆、安全和以研究为先的开发，适用于Claude Code、Codex、Opencode、Cursor等，以及更广泛的应用。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "f/prompts.chat",
+      "url": "https://github.com/f/prompts.chat",
+      "description_en": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+      "stars": 180456,
+      "language": "MDX",
+      "topics": [
+        "ai",
+        "artificial-intelligence",
+        "awesome-list",
+        "chatgpt",
+        "chatgpt-prompts",
+        "claude",
+        "gemini",
+        "gpt",
+        "gpt-4",
+        "llm",
+        "machine-learning",
+        "nextjs",
+        "open-source",
+        "openai",
+        "prompt-engineering",
+        "prompts",
+        "prompts-chat",
+        "typescript"
+      ],
+      "sources": [
+        "taishi-i/awesome-ChatGPT-repositories",
+        "GitHubTrendingRSS"
+      ],
+      "source": "taishi-i/awesome-ChatGPT-repositories",
+      "intro_zh": "原名 Awesome ChatGPT Prompts ，分享、发现并从社区收集提示。完全免费和开源 —— 可以为您的组织自行托管，确保完全隐私。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "1jehuang/jcode",
+      "url": "https://github.com/1jehuang/jcode",
+      "description_en": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "stars": 23217,
+      "language": "Rust",
+      "topics": [
+        "ai",
+        "ai-agent",
+        "ai-coding-agent",
+        "claude",
+        "cli",
+        "coding-agent",
+        "llm",
+        "mcp",
+        "openai",
+        "rust",
+        "terminal",
+        "tui"
+      ],
+      "sources": [
+        "taishi-i/awesome-ChatGPT-repositories",
+        "GitHubTrendingRSS"
+      ],
+      "source": "taishi-i/awesome-ChatGPT-repositories",
+      "intro_zh": "高性能编码代理引擎，使用Rust编写，专为高强度多代理开发工作流程设计",
+      "intro_fallback": false
+    },
+    {
+      "repo": "GoogleChrome/lighthouse",
+      "url": "https://github.com/GoogleChrome/lighthouse",
+      "description_en": "Automated auditing, performance metrics, and best practices for the web.",
+      "stars": 31406,
+      "language": "JavaScript",
+      "topics": [
+        "audit",
+        "best-practices",
+        "chrome-devtools",
+        "developer-tools",
+        "performance-analysis",
+        "performance-metrics",
+        "pwa",
+        "web"
+      ],
+      "sources": [
+        "GitHub Explore"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "自动审计，性能指标和网络最佳实践。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "AlexNisnevich/untrusted",
+      "url": "https://github.com/AlexNisnevich/untrusted",
+      "description_en": "A meta-JavaScript adventure game by Alex Nisnevich and Greg Shuflin.",
+      "stars": 4678,
+      "language": "JavaScript",
+      "topics": [],
+      "sources": [
+        "GitHub Explore"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "Alex Nisnevich 和 Greg Shuflin 开发的元JavaScript冒险游戏。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "CVEProject/cvelistV5",
+      "url": "https://github.com/CVEProject/cvelistV5",
+      "description_en": "CVE cache of the official CVE List in CVE JSON 5 format",
+      "stars": 3435,
+      "language": "",
+      "topics": [],
+      "sources": [
+        "GitHub Explore"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "CVE官方CVE列表的CVE JSON 5格式缓存",
+      "intro_fallback": false
+    },
+    {
+      "repo": "Hextris/hextris",
+      "url": "https://github.com/Hextris/hextris",
+      "description_en": "Fast paced HTML5 puzzle game inspired by Tetris!",
+      "stars": 2455,
+      "language": "JavaScript",
+      "topics": [],
+      "sources": [
+        "GitHub Explore"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "受俄罗斯经典游戏Tetris启发的快节奏HTML5益智游戏！",
+      "intro_fallback": false
+    },
+    {
+      "repo": "zhenorzz/goploy",
+      "url": "https://github.com/zhenorzz/goploy",
+      "description_en": "Devops, Deploy, CI/CD, Terminal, Sftp, Server monitor, Crontab Manager, Nginx Manager.",
+      "stars": 1267,
+      "language": "Vue",
+      "topics": [
+        "cicd",
+        "deploy",
+        "devops",
+        "go",
+        "golang",
+        "nginx",
+        "terminal",
+        "vue"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "Devops，部署，CI/CD，终端，Sftp，服务器监控，Crontab 管理器，Nginx 管理器",
+      "intro_fallback": false
+    },
+    {
+      "repo": "zxyle/PDF-Explained",
+      "url": "https://github.com/zxyle/PDF-Explained",
+      "description_en": "《PDF 解析》",
+      "stars": 1130,
+      "language": "",
+      "topics": [
+        "chinese-translation",
+        "explained",
+        "john-whitington",
+        "oreilly-books",
+        "pdf",
+        "pdftk"
+      ],
+      "sources": [
+        "HelloGitHub"
+      ],
+      "source": "HelloGitHub",
+      "intro_zh": "PDF 解析",
+      "intro_fallback": false
+    },
+    {
+      "repo": "Heydon/REVENGE.CSS",
+      "url": "https://github.com/Heydon/REVENGE.CSS",
+      "description_en": "A CSS bookmarklet that puts pink error boxes (with messages in comic sans) everywhere you write bad HTML.",
+      "stars": 880,
+      "language": "CSS",
+      "topics": [],
+      "sources": [
+        "GitHub Explore"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "一个CSS书签工具，会在您编写的HTML代码有错误的地方添加粉色错误框（并以漫画字体显示错误信息）。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "AccessLint/accesslint.js",
+      "url": "https://github.com/AccessLint/accesslint.js",
+      "description_en": "Keep accessibility errors in check.",
+      "stars": 535,
+      "language": "TypeScript",
+      "topics": [
+        "a11y",
+        "accessibility"
+      ],
+      "sources": [
+        "GitHub Explore"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "保持无障碍错误在可控范围内。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "CERTCC/VINCE",
+      "url": "https://github.com/CERTCC/VINCE",
+      "description_en": "VINCE is the Vulnerability Information and Coordination Environment developed and used by the CERT Coordination Center to improve coordinated vulnerability disclosure. VINCE is a Python-based web platform.",
+      "stars": 117,
+      "language": "Python",
+      "topics": [
+        "api",
+        "cert",
+        "coordination",
+        "csirt",
+        "django",
+        "psirt",
+        "python",
+        "vulnerability",
+        "vulnerability-identification",
+        "vulnerability-management"
+      ],
+      "sources": [
+        "GitHub Explore"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "VINCE 是脆弱性信息和协调环境，由CERT 协调中心开发和使用，以改善协调的漏洞披露。VINCE 是一个基于 Python 的 web 平台。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "GaidamakUA/Voxenko",
+      "url": "https://github.com/GaidamakUA/Voxenko",
+      "description_en": "A free & open-source Voxel editor, made with the Godot Engine!",
+      "stars": 31,
+      "language": "GDScript",
+      "topics": [
+        "art",
+        "draw",
+        "gamedev",
+        "gdscript",
+        "godot",
+        "godot-engine",
+        "godot3",
+        "godotengine",
+        "graphics",
+        "voxel",
+        "voxel-editors",
+        "voxels"
+      ],
+      "sources": [
+        "GitHub Explore"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "一个免费且开源的Voxel编辑器，使用Godot Engine制作！",
+      "intro_fallback": false
+    },
+    {
+      "repo": "Bequen/GridEditor",
+      "url": "https://github.com/Bequen/GridEditor",
+      "description_en": "Simple voxel editor with Blender like keybinds",
+      "stars": 18,
+      "language": "C++",
+      "topics": [
+        "cpp",
+        "opengl",
+        "voxel",
+        "voxel-editors"
+      ],
+      "sources": [
+        "GitHub Explore"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "简单的体素编辑器，具有类似Blender的快捷键绑定",
+      "intro_fallback": false
+    }
+  ],
+  "log": [
+    "source HelloGitHub: 247 candidate repos",
+    "source GitHub Explore: 103 candidate repos",
+    "source best-of-lists: 24 candidate repos",
+    "  bonfy: no file for 2026-12-21, using 2026-12-20",
+    "source bonfy/github-trending: 51 candidate repos",
+    "source chinese-independent-developer: 283 candidate repos",
+    "source pawelborkar/awesome-repos: 255 candidate repos",
+    "source taishi-i/awesome-ChatGPT-repositories: 2782 candidate repos",
+    "source GitHubTrendingRSS: 675 candidate repos",
+    "source vitalets/github-trending-repos: 2 candidate repos",
+    "source daily-stars-explorer: 1 candidate repos",
+    "total candidates after merge: 4354",
+    "after 30d dedupe: 4001",
+    "meta fail BlackINT3/OpenArk: HTTP Error 404: Not Found",
+    "meta fail DGP-Studio/Snap.Hutao: HTTP Error 404: Not Found",
+    "meta fail en/periodical: HTTP Error 404: Not Found",
+    "meta fail en/user: HTTP Error 404: Not Found",
+    "metadata checked: 30, picked: 20",
+    "translated chunk 1: 5 items",
+    "translated chunk 2: 5 items",
+    "translated chunk 3: 5 items",
+    "translated chunk 4: 5 items"
+  ]
+}
