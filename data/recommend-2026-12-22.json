@@ -1,0 +1,493 @@
+{
+  "date": "2026-12-22",
+  "count": 20,
+  "items": [
+    {
+      "repo": "debpalash/VoiceStudio",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "description_en": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "stars": 133638,
+      "language": "Python",
+      "topics": [
+        "ai",
+        "audiobook",
+        "cuda",
+        "dubbing",
+        "elevenlabs-alternative",
+        "huggingface",
+        "local-first",
+        "mlx",
+        "omnivoice-studio",
+        "speech-to-text",
+        "text-to-speech",
+        "transcription",
+        "translate",
+        "tts",
+        "voice-ai",
+        "voice-cloning",
+        "voice-generation",
+        "voicestudio",
+        "workflow"
+      ],
+      "sources": [
+        "bonfy/github-trending",
+        "GitHubTrendingRSS"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "VoiceStudio 是开源的、完全本地的 ElevenLabs 替代品 —— 支持 646 种语言的语音克隆、语音设计、视频配音、听写、转录和有声书创建。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "google-research/harness2",
+      "url": "https://github.com/google-research/harness2",
+      "description_en": "",
+      "stars": 31888,
+      "language": "Python",
+      "topics": [],
+      "sources": [
+        "bonfy/github-trending",
+        "GitHubTrendingRSS"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "google-research/harness2：一个开源的Python项目。",
+      "intro_fallback": true
+    },
+    {
+      "repo": "lukasmasuch/best-of-ml-python",
+      "url": "https://github.com/lukasmasuch/best-of-ml-python",
+      "description_en": "🏆 A ranked list of awesome machine learning Python libraries. Updated weekly.",
+      "stars": 23891,
+      "language": "",
+      "topics": [
+        "automl",
+        "chatgpt",
+        "data-analysis",
+        "data-science",
+        "data-visualization",
+        "data-visualizations",
+        "deep-learning",
+        "gpt",
+        "gpt-3",
+        "jax",
+        "keras",
+        "machine-learning",
+        "ml",
+        "nlp",
+        "python",
+        "pytorch",
+        "scikit-learn",
+        "tensorflow",
+        "transformer"
+      ],
+      "sources": [
+        "best-of-lists",
+        "taishi-i/awesome-ChatGPT-repositories"
+      ],
+      "source": "best-of-lists",
+      "intro_zh": "🏆 一个很棒的机器学习Python库排名列表，每周更新。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "livekit/agents",
+      "url": "https://github.com/livekit/agents",
+      "description_en": "A framework for building realtime voice AI agents 🤖🎙️📹",
+      "stars": 15973,
+      "language": "Python",
+      "topics": [
+        "agents",
+        "ai",
+        "openai",
+        "real-time",
+        "video",
+        "voice"
+      ],
+      "sources": [
+        "bonfy/github-trending",
+        "taishi-i/awesome-ChatGPT-repositories"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "用于构建实时语音AI代理的框架 🤖🎙️📹",
+      "intro_fallback": false
+    },
+    {
+      "repo": "SnailSploit/Claude-Red",
+      "url": "https://github.com/SnailSploit/Claude-Red",
+      "description_en": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
+      "stars": 13254,
+      "language": "Python",
+      "topics": [
+        "claude-ai",
+        "claude-pt",
+        "claude-skills",
+        "redteam",
+        "redteam-tools",
+        "skills"
+      ],
+      "sources": [
+        "bonfy/github-trending",
+        "GitHubTrendingRSS"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "Claude-Red 是一个为 Claude 技能系统设计的攻击安全技能库。每个技能都是一个结构化的 SKILL.md 文件，它使 Claude 具有针对特定攻击面的专家级方法论 —— 从 SQLi 到 shellcode，从 EDR 逃避到漏洞开发。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description_en": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "stars": 6822,
+      "language": "Python",
+      "topics": [],
+      "sources": [
+        "bonfy/github-trending",
+        "taishi-i/awesome-ChatGPT-repositories"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "反向工程任意网站成为一个打字的API客户端。支持Claude Code、Codex、Cursor和OpenCode。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "description_en": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "stars": 326470,
+      "language": "JavaScript",
+      "topics": [
+        "ai-agents",
+        "anthropic",
+        "claude",
+        "claude-code",
+        "developer-tools",
+        "llm",
+        "mcp",
+        "productivity"
+      ],
+      "sources": [
+        "taishi-i/awesome-ChatGPT-repositories",
+        "GitHubTrendingRSS"
+      ],
+      "source": "taishi-i/awesome-ChatGPT-repositories",
+      "intro_zh": "代理性能优化系统。技能，直觉，记忆，安全和以研究为先的开发，为 Claude Code，Codex，Opencode，Cursor 及其以外的产品。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "f/prompts.chat",
+      "url": "https://github.com/f/prompts.chat",
+      "description_en": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+      "stars": 180511,
+      "language": "MDX",
+      "topics": [
+        "ai",
+        "artificial-intelligence",
+        "awesome-list",
+        "chatgpt",
+        "chatgpt-prompts",
+        "claude",
+        "gemini",
+        "gpt",
+        "gpt-4",
+        "llm",
+        "machine-learning",
+        "nextjs",
+        "open-source",
+        "openai",
+        "prompt-engineering",
+        "prompts",
+        "prompts-chat",
+        "typescript"
+      ],
+      "sources": [
+        "taishi-i/awesome-ChatGPT-repositories",
+        "GitHubTrendingRSS"
+      ],
+      "source": "taishi-i/awesome-ChatGPT-repositories",
+      "intro_zh": "原名 Awesome ChatGPT Prompts，分享、发现和收藏来自社区的提示。免费开源 —— 可以为您的组织自行托管，拥有完全的隐私。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "SeleniumHQ/selenium",
+      "url": "https://github.com/SeleniumHQ/selenium",
+      "description_en": "A browser automation framework and ecosystem.",
+      "stars": 34676,
+      "language": "Java",
+      "topics": [
+        "dotnet",
+        "java",
+        "javascript",
+        "python",
+        "ruby",
+        "rust",
+        "selenium",
+        "webdriver"
+      ],
+      "sources": [
+        "GitHub Explore"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "浏览器自动化框架和生态系统。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "apify/crawlee",
+      "url": "https://github.com/apify/crawlee",
+      "description_en": "Crawlee—A web scraping and browser automation library for Node.js to build reliable crawlers. In JavaScript and TypeScript. Extract data for AI, LLMs, RAG, or GPTs. Download HTML, PDF, JPG, PNG, and other files from websites. Works with Puppeteer, Playwright, Cheerio, JSDOM, and raw HTTP. Both headful and headless mode. With proxy rotation.",
+      "stars": 26822,
+      "language": "TypeScript",
+      "topics": [
+        "apify",
+        "automation",
+        "crawler",
+        "crawling",
+        "headless",
+        "headless-chrome",
+        "javascript",
+        "nodejs",
+        "npm",
+        "playwright",
+        "puppeteer",
+        "scraper",
+        "scraping",
+        "typescript",
+        "web-crawler",
+        "web-crawling",
+        "web-scraping"
+      ],
+      "sources": [
+        "GitHub Explore"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "Crawlee是一款用于Node.js的网页抓取和浏览器自动化库，用于构建可靠的爬虫。支持JavaScript和TypeScript。可用于为AI，LLMs，RAG或GPTs提取数据。可以从网站下载HTML，PDF，JPG，PNG和其他文件。支持与Puppeteer，Playwright，Cheerio，JSDOM和原始HTTP一起工作。同时支持有头和无头模式，并具有代理轮换功能。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "PuerkitoBio/goquery",
+      "url": "https://github.com/PuerkitoBio/goquery",
+      "description_en": "A little like that j-thing, only in Go.",
+      "stars": 15004,
+      "language": "Go",
+      "topics": [
+        "goquery",
+        "html-parsing",
+        "jquery",
+        "selector-strings"
+      ],
+      "sources": [
+        "GitHub Explore"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "有点像那个j-thing，只不过是用Go实现的。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "browserless/browserless",
+      "url": "https://github.com/browserless/browserless",
+      "description_en": "Self-hosted headless browsers in Docker for Puppeteer, Playwright and AI agents. Or use our cloud.",
+      "stars": 14045,
+      "language": "TypeScript",
+      "topics": [
+        "browserless",
+        "chrome",
+        "docker",
+        "firefox",
+        "nodejs",
+        "playwright",
+        "puppeteer",
+        "typescript",
+        "webkit",
+        "websocket"
+      ],
+      "sources": [
+        "GitHub Explore"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "基于Docker的自托管无头浏览器，适用于Puppeteer、Playwright和AI代理。或者您也可以使用我们的云服务。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "a11yproject/a11yproject.com",
+      "url": "https://github.com/a11yproject/a11yproject.com",
+      "description_en": "The A11Y Project is a community-driven effort to make digital accessibility easier.",
+      "stars": 3917,
+      "language": "Nunjucks",
+      "topics": [
+        "a11y",
+        "accessibility",
+        "eleventy",
+        "inclusive-design",
+        "user-experience"
+      ],
+      "sources": [
+        "GitHub Explore"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "A11Y Project 是一个社区驱动的项目，旨在使数字无障碍更容易实现。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "adobe/leonardo",
+      "url": "https://github.com/adobe/leonardo",
+      "description_en": "Generate colors based on a desired contrast ratio",
+      "stars": 2227,
+      "language": "JavaScript",
+      "topics": [
+        "a11y",
+        "color",
+        "color-generator",
+        "color-palette",
+        "color-palette-generator",
+        "color-picker",
+        "color-theme",
+        "color-theme-switcher",
+        "color-themes",
+        "colors",
+        "colorscheme",
+        "colorscheme-generator",
+        "contrast",
+        "contrast-ratio",
+        "dark"
+      ],
+      "sources": [
+        "GitHub Explore"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "根据期望的对比度生成颜色",
+      "intro_fallback": false
+    },
+    {
+      "repo": "brunopulis/awesome-a11y",
+      "url": "https://github.com/brunopulis/awesome-a11y",
+      "description_en": "A curate list about A11Y",
+      "stars": 2022,
+      "language": "",
+      "topics": [
+        "a11y",
+        "accessibility",
+        "assistive-technology",
+        "awesome",
+        "awesome-list",
+        "wai-aria",
+        "wcag"
+      ],
+      "sources": [
+        "GitHub Explore"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "关于无障碍的精选列表",
+      "intro_fallback": false
+    },
+    {
+      "repo": "aquasecurity/trivy-db",
+      "url": "https://github.com/aquasecurity/trivy-db",
+      "description_en": "",
+      "stars": 369,
+      "language": "Go",
+      "topics": [
+        "hacktoberfest"
+      ],
+      "sources": [
+        "GitHub Explore"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "aquasecurity/trivy-db：一个开源的Go项目。主题：hacktoberfest",
+      "intro_fallback": true
+    },
+    {
+      "repo": "aduggin/accessibility-fails",
+      "url": "https://github.com/aduggin/accessibility-fails",
+      "description_en": "An HTML page with lots of accessibility errors to use as a test page to see which errors are picked up by automated tools",
+      "stars": 340,
+      "language": "HTML",
+      "topics": [],
+      "sources": [
+        "GitHub Explore"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "一个包含大量无障碍错误的HTML页面，用于测试自动化工具能够检测出哪些错误",
+      "intro_fallback": false
+    },
+    {
+      "repo": "bliporg/blip",
+      "url": "https://github.com/bliporg/blip",
+      "description_en": "Blip is a cross-platform fully scriptable game engine and distribution platform.",
+      "stars": 292,
+      "language": "Go",
+      "topics": [
+        "ai",
+        "game-engine",
+        "lua-scripting",
+        "luau",
+        "minecraft",
+        "multiplayer",
+        "prompt-crafting",
+        "roblox",
+        "ugc",
+        "user-generated-content",
+        "vibe-coding"
+      ],
+      "sources": [
+        "GitHub Explore"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "Blip 是一个跨平台的完全可脚本化的游戏引擎和发行平台。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "ZingGrid/zinggrid",
+      "url": "https://github.com/ZingGrid/zinggrid",
+      "description_en": "ZingGrid - A fully-featured, native, web-component, data table and data grid for Javascript applications.",
+      "stars": 105,
+      "language": "JavaScript",
+      "topics": [],
+      "sources": [
+        "GitHub Explore"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "ZingGrid - 一个针对Javascript应用程序的功能齐全、原生、网页组件的数据表格和数据网格。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "Perkovec/Vuxel",
+      "url": "https://github.com/Perkovec/Vuxel",
+      "description_en": "Open Source Voxel Editor",
+      "stars": 25,
+      "language": "JavaScript",
+      "topics": [
+        "3d",
+        "editor",
+        "voxel",
+        "voxel-editors",
+        "voxels"
+      ],
+      "sources": [
+        "GitHub Explore"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "开源体素编辑器",
+      "intro_fallback": false
+    }
+  ],
+  "log": [
+    "source HelloGitHub: 247 candidate repos",
+    "source GitHub Explore: 103 candidate repos",
+    "source best-of-lists: 24 candidate repos",
+    "  bonfy: no file for 2026-12-22, using 2026-12-21",
+    "source bonfy/github-trending: 52 candidate repos",
+    "source chinese-independent-developer: 280 candidate repos",
+    "source pawelborkar/awesome-repos: 255 candidate repos",
+    "source taishi-i/awesome-ChatGPT-repositories: 2787 candidate repos",
+    "source GitHubTrendingRSS: 675 candidate repos",
+    "source vitalets/github-trending-repos: 2 candidate repos",
+    "source daily-stars-explorer: 1 candidate repos",
+    "total candidates after merge: 4358",
+    "after 30d dedupe: 3989",
+    "meta fail BlackINT3/OpenArk: HTTP Error 404: Not Found",
+    "meta fail DGP-Studio/Snap.Hutao: HTTP Error 404: Not Found",
+    "meta fail en/periodical: HTTP Error 404: Not Found",
+    "meta fail en/user: HTTP Error 404: Not Found",
+    "metadata checked: 32, picked: 20",
+    "translated chunk 1: 5 items",
+    "translated chunk 2: 5 items",
+    "translated chunk 3: 5 items",
+    "translated chunk 4: 5 items"
+  ]
+}
