@@ -1,0 +1,522 @@
+{
+  "date": "2026-12-23",
+  "count": 20,
+  "items": [
+    {
+      "repo": "lukasmasuch/best-of-ml-python",
+      "url": "https://github.com/lukasmasuch/best-of-ml-python",
+      "description_en": "🏆 A ranked list of awesome machine learning Python libraries. Updated weekly.",
+      "stars": 23892,
+      "language": "",
+      "topics": [
+        "automl",
+        "chatgpt",
+        "data-analysis",
+        "data-science",
+        "data-visualization",
+        "data-visualizations",
+        "deep-learning",
+        "gpt",
+        "gpt-3",
+        "jax",
+        "keras",
+        "machine-learning",
+        "ml",
+        "nlp",
+        "python",
+        "pytorch",
+        "scikit-learn",
+        "tensorflow",
+        "transformer"
+      ],
+      "sources": [
+        "best-of-lists",
+        "taishi-i/awesome-ChatGPT-repositories"
+      ],
+      "source": "best-of-lists",
+      "intro_zh": "🏆 一个很棒的机器学习Python库排名列表，每周更新。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "NVIDIA/garak",
+      "url": "https://github.com/NVIDIA/garak",
+      "description_en": "the LLM vulnerability scanner",
+      "stars": 12657,
+      "language": "Python",
+      "topics": [
+        "ai",
+        "llm-evaluation",
+        "llm-security",
+        "security-scanners",
+        "vulnerability-assessment"
+      ],
+      "sources": [
+        "bonfy/github-trending",
+        "GitHubTrendingRSS"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "LLM 漏洞扫描器",
+      "intro_fallback": false
+    },
+    {
+      "repo": "NVIDIA/NOCA",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "description_en": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "stars": 9596,
+      "language": "Python",
+      "topics": [],
+      "sources": [
+        "bonfy/github-trending",
+        "GitHubTrendingRSS"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "NVIDIA Open Computer Agent（NOCA）：一种用于隔离目标机器的桌面、浏览器和终端工作流的计算机使用代理和CLI。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "scenario-labs/skills",
+      "url": "https://github.com/scenario-labs/skills",
+      "description_en": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
+      "stars": 5981,
+      "language": "Python",
+      "topics": [
+        "3d-models",
+        "agent-skills",
+        "ai-agents",
+        "ai-art",
+        "blender",
+        "claude-code",
+        "claude-skills",
+        "codex",
+        "game-assets",
+        "game-development",
+        "generative-ai",
+        "image-generation",
+        "maya",
+        "mcp",
+        "model-context-protocol",
+        "skills-sh",
+        "unity",
+        "unreal-engine",
+        "video-generation",
+        "zbrush"
+      ],
+      "sources": [
+        "bonfy/github-trending",
+        "taishi-i/awesome-ChatGPT-repositories"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "从任何AI代理获取生产就绪的图像、视频、音频和3D：选择合适模型、预算前花费和通过Scenario MCP保持角色和品牌的一致性，以及驾驭Blender、Maya、ZBrush、Unreal和Unity的专家团队。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "description_en": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "stars": 327047,
+      "language": "JavaScript",
+      "topics": [
+        "ai-agents",
+        "anthropic",
+        "claude",
+        "claude-code",
+        "developer-tools",
+        "llm",
+        "mcp",
+        "productivity"
+      ],
+      "sources": [
+        "taishi-i/awesome-ChatGPT-repositories",
+        "GitHubTrendingRSS"
+      ],
+      "source": "taishi-i/awesome-ChatGPT-repositories",
+      "intro_zh": "代理人性能优化系统，包括技能、直觉、记忆、安全和以研究为先的开发，应用于Claude Code、Codex、Opencode、Cursor等，并将继续拓展。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "f/prompts.chat",
+      "url": "https://github.com/f/prompts.chat",
+      "description_en": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+      "stars": 180615,
+      "language": "MDX",
+      "topics": [
+        "ai",
+        "artificial-intelligence",
+        "awesome-list",
+        "chatgpt",
+        "chatgpt-prompts",
+        "claude",
+        "gemini",
+        "gpt",
+        "gpt-4",
+        "llm",
+        "machine-learning",
+        "nextjs",
+        "open-source",
+        "openai",
+        "prompt-engineering",
+        "prompts",
+        "prompts-chat",
+        "typescript"
+      ],
+      "sources": [
+        "taishi-i/awesome-ChatGPT-repositories",
+        "GitHubTrendingRSS"
+      ],
+      "source": "taishi-i/awesome-ChatGPT-repositories",
+      "intro_zh": "原名 Awesome ChatGPT Prompts ，分享、发现和收藏来自社区的提示。完全免费和开源 —— 为您的组织自行托管，拥有完全的隐私。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "description_en": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "stars": 167695,
+      "language": "Python",
+      "topics": [
+        "ai-skills",
+        "antigravity",
+        "claude",
+        "claude-code",
+        "codex",
+        "command-line",
+        "copilot",
+        "cursor-ai",
+        "html5",
+        "kiro",
+        "landing-page",
+        "mobile-ui",
+        "qoder",
+        "react",
+        "tailwindcss",
+        "trae",
+        "ui-design",
+        "uikit",
+        "windsurf-ai"
+      ],
+      "sources": [
+        "taishi-i/awesome-ChatGPT-repositories",
+        "GitHubTrendingRSS"
+      ],
+      "source": "taishi-i/awesome-ChatGPT-repositories",
+      "intro_zh": "一个提供设计智能的AI技能，用于跨多个平台构建专业的UI/UX。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "tony-sha/pressplot",
+      "url": "https://github.com/tony-sha/pressplot",
+      "description_en": "Zero-dependency deterministic publication-grade chart & bespoke infographic engine for AI coding agents — 17 chart types, 9 art-directed themes, CLI, MCP server, and Agent Skill.",
+      "stars": 1,
+      "language": "TypeScript",
+      "topics": [
+        "agent-skill",
+        "charts",
+        "chord",
+        "claude-code",
+        "codex",
+        "data-visualization",
+        "editorial",
+        "infographics",
+        "mcp",
+        "mcp-server",
+        "pi-coding-agent",
+        "pi-extension",
+        "pi-package",
+        "ridgeline",
+        "sankey",
+        "sunburst",
+        "svg",
+        "tufte",
+        "typescript",
+        "zero-dependencies"
+      ],
+      "sources": [
+        "chinese-independent-developer",
+        "GitHubTrendingRSS"
+      ],
+      "source": "chinese-independent-developer",
+      "intro_zh": "零依赖确定性出版级图表和定制信息图引擎，适用于AI编码代理——17种图表类型，9种艺术指导主题，CLI，MCP服务器和Agent Skill。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "dgtlmoon/changedetection.io",
+      "url": "https://github.com/dgtlmoon/changedetection.io",
+      "description_en": "Best and simplest tool for website change detection, web page monitoring, and website change alerts. Perfect for tracking content changes, price drops, restock alerts, and website defacement monitoring— MCP included! all for free or enjoy our SaaS plan!",
+      "stars": 36604,
+      "language": "Python",
+      "topics": [
+        "back-in-stock",
+        "change-alert",
+        "change-detection",
+        "change-monitoring",
+        "monitoring",
+        "notifications",
+        "restock-monitor",
+        "rss",
+        "self-hosted",
+        "url-monitor",
+        "web-scraping",
+        "website-change-detection",
+        "website-change-detector",
+        "website-change-monitor",
+        "website-change-notification",
+        "website-change-tracker",
+        "website-defacement-monitoring",
+        "website-monitor",
+        "website-monitoring",
+        "website-watcher"
+      ],
+      "sources": [
+        "GitHub Explore"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "最佳且最简单的网站变更检测工具，用于网站监控、网页监控和网站变更提醒。非常适合追踪内容变更、价格下降、库存补货提醒和网站篡改监控——包括MCP！全部功能均可免费使用，或享受我们的SaaS计划！",
+      "intro_fallback": false
+    },
+    {
+      "repo": "cheeriojs/cheerio",
+      "url": "https://github.com/cheeriojs/cheerio",
+      "description_en": "The fast, flexible, and elegant library for parsing and manipulating HTML and XML.",
+      "stars": 30572,
+      "language": "TypeScript",
+      "topics": [
+        "cheerio",
+        "dom",
+        "hacktoberfest",
+        "html",
+        "htmlparser",
+        "htmlparser2",
+        "jquery",
+        "parser",
+        "scraper",
+        "selector"
+      ],
+      "sources": [
+        "GitHub Explore"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "用于解析和操作HTML和XML的快速、灵活、优雅的库。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "gocolly/colly",
+      "url": "https://github.com/gocolly/colly",
+      "description_en": "Elegant Scraper and Crawler Framework for Golang",
+      "stars": 25619,
+      "language": "Go",
+      "topics": [
+        "crawler",
+        "crawling",
+        "framework",
+        "go",
+        "golang",
+        "scraper",
+        "scraping",
+        "spider"
+      ],
+      "sources": [
+        "GitHub Explore"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "Golang 的优雅抓取和爬虫框架",
+      "intro_fallback": false
+    },
+    {
+      "repo": "getmaxun/maxun",
+      "url": "https://github.com/getmaxun/maxun",
+      "description_en": "Turn any website into a structured API. Extract, automate, search and monitor the web.",
+      "stars": 18673,
+      "language": "TypeScript",
+      "topics": [
+        "agents",
+        "api",
+        "automation",
+        "browser-automation",
+        "crawler",
+        "crawling",
+        "data-extraction",
+        "no-code",
+        "nocode",
+        "playwright",
+        "robotic-process-automation",
+        "rpa",
+        "scraper",
+        "self-hosted",
+        "web-scraper",
+        "web-scraping",
+        "web-search",
+        "webscraping"
+      ],
+      "sources": [
+        "GitHub Explore"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "将任何网站转换为结构化API，提取、自动化、搜索和监控网络。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "gabrielecirulli/2048",
+      "url": "https://github.com/gabrielecirulli/2048",
+      "description_en": "The source code for 2048",
+      "stars": 13545,
+      "language": "JavaScript",
+      "topics": [
+        "2048",
+        "2048-game",
+        "game",
+        "javascript",
+        "online-game",
+        "puzzle-game"
+      ],
+      "sources": [
+        "GitHub Explore"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "2048 的源代码",
+      "intro_fallback": false
+    },
+    {
+      "repo": "doublespeakgames/adarkroom",
+      "url": "https://github.com/doublespeakgames/adarkroom",
+      "description_en": "A Dark Room - A Minimalist Text Adventure",
+      "stars": 8465,
+      "language": "JavaScript",
+      "topics": [],
+      "sources": [
+        "GitHub Explore"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "一个黑暗的房间 - 一个极简主义的文字冒险游戏",
+      "intro_fallback": false
+    },
+    {
+      "repo": "guillaumechereau/goxel",
+      "url": "https://github.com/guillaumechereau/goxel",
+      "description_en": "Goxel: Free and Open Source 3D Voxel Editor",
+      "stars": 3287,
+      "language": "C++",
+      "topics": [
+        "voxel-editors",
+        "voxels"
+      ],
+      "sources": [
+        "GitHub Explore"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "Goxel：免费且开源的3D体素编辑器",
+      "intro_fallback": false
+    },
+    {
+      "repo": "fejes713/accessibility-guide",
+      "url": "https://github.com/fejes713/accessibility-guide",
+      "description_en": "A curated collection of web accessibility tips, tricks, and best practices",
+      "stars": 565,
+      "language": "JavaScript",
+      "topics": [],
+      "sources": [
+        "GitHub Explore"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "精选的网页无障碍技巧、窍门和最佳实践集锦",
+      "intro_fallback": false
+    },
+    {
+      "repo": "grking/zoxel",
+      "url": "https://github.com/grking/zoxel",
+      "description_en": "A cross-platform editor for small voxel models.",
+      "stars": 84,
+      "language": "Python",
+      "topics": [],
+      "sources": [
+        "GitHub Explore"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "一个用于编辑小型体素模型的跨平台编辑器。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "crawlee-cloud/crawlee-cloud",
+      "url": "https://github.com/crawlee-cloud/crawlee-cloud",
+      "description_en": "Self-hosted, open-source platform for running Apify Actors. Drop-in compatible with the Apify SDK.",
+      "stars": 66,
+      "language": "TypeScript",
+      "topics": [
+        "apify",
+        "apify-actor",
+        "apify-alternative",
+        "apify-platform",
+        "apify-sdk",
+        "automation",
+        "crawlee",
+        "crawlee-framework",
+        "crawlee-project",
+        "docker",
+        "open-source",
+        "scraper",
+        "scraping",
+        "self-hosted",
+        "selfhosted",
+        "web-scraping",
+        "web-scraping-automation"
+      ],
+      "sources": [
+        "GitHub Explore"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "自托管的开源平台，用于运行Apify Actors，与Apify SDK完全兼容。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "chrmoritz/Troxel",
+      "url": "https://github.com/chrmoritz/Troxel",
+      "description_en": "WebGL-based voxel viewer and editor",
+      "stars": 64,
+      "language": "CoffeeScript",
+      "topics": [],
+      "sources": [
+        "GitHub Explore"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "基于WebGL的体素查看器和编辑器",
+      "intro_fallback": false
+    },
+    {
+      "repo": "emilk/sproxel",
+      "url": "https://github.com/emilk/sproxel",
+      "description_en": "Fork of http://code.google.com/p/sproxel/",
+      "stars": 27,
+      "language": "Python",
+      "topics": [],
+      "sources": [
+        "GitHub Explore"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "http://code.google.com/p/sproxel/ 的分支版本",
+      "intro_fallback": false
+    }
+  ],
+  "log": [
+    "source HelloGitHub: 247 candidate repos",
+    "source GitHub Explore: 103 candidate repos",
+    "source best-of-lists: 24 candidate repos",
+    "  bonfy: no file for 2026-12-23, using 2026-12-22",
+    "source bonfy/github-trending: 45 candidate repos",
+    "source chinese-independent-developer: 279 candidate repos",
+    "source pawelborkar/awesome-repos: 255 candidate repos",
+    "source taishi-i/awesome-ChatGPT-repositories: 2787 candidate repos",
+    "source GitHubTrendingRSS: 723 candidate repos",
+    "source vitalets/github-trending-repos: 2 candidate repos",
+    "source daily-stars-explorer: 1 candidate repos",
+    "total candidates after merge: 4397",
+    "after 30d dedupe: 4011",
+    "meta fail BlackINT3/OpenArk: HTTP Error 404: Not Found",
+    "meta fail DGP-Studio/Snap.Hutao: HTTP Error 404: Not Found",
+    "meta fail en/periodical: HTTP Error 404: Not Found",
+    "meta fail en/user: HTTP Error 404: Not Found",
+    "metadata checked: 35, picked: 20",
+    "translated chunk 1: 5 items",
+    "translated chunk 2: 5 items",
+    "translated chunk 3: 5 items",
+    "translated chunk 4: 5 items"
+  ]
+}
