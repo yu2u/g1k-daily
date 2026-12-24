@@ -1,0 +1,501 @@
+{
+  "date": "2026-12-24",
+  "count": 20,
+  "items": [
+    {
+      "repo": "twbs/bootstrap",
+      "url": "https://github.com/twbs/bootstrap",
+      "description_en": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
+      "stars": 175663,
+      "language": "JavaScript",
+      "topics": [
+        "bootstrap",
+        "css",
+        "css-framework",
+        "html",
+        "javascript",
+        "sass",
+        "scss"
+      ],
+      "sources": [
+        "bonfy/github-trending",
+        "GitHubTrendingRSS"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "用于开发响应式、移动优先的Web项目的最流行的HTML、CSS和JavaScript框架。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "hacksider/Deep-Live-Cam",
+      "url": "https://github.com/hacksider/Deep-Live-Cam",
+      "description_en": "real time face swap and one-click video deepfake with only a single image",
+      "stars": 101545,
+      "language": "Python",
+      "topics": [
+        "ai",
+        "ai-deep-fake",
+        "ai-face",
+        "ai-webcam",
+        "artificial-intelligence",
+        "deep-fake",
+        "deepfake",
+        "deepfake-webcam",
+        "faceswap",
+        "fake-webcam",
+        "gan",
+        "real-time-deepfake",
+        "realtime",
+        "realtime-deepfake",
+        "realtime-face-changer",
+        "video-deepfake",
+        "webcam",
+        "webcamera"
+      ],
+      "sources": [
+        "bonfy/github-trending",
+        "GitHubTrendingRSS"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "实时人脸替换和一键视频深度伪造，只需单张图片",
+      "intro_fallback": false
+    },
+    {
+      "repo": "google/skills",
+      "url": "https://github.com/google/skills",
+      "description_en": "Agent Skills for Google products and technologies",
+      "stars": 27191,
+      "language": "Python",
+      "topics": [
+        "google",
+        "googlecloud",
+        "skills"
+      ],
+      "sources": [
+        "bonfy/github-trending",
+        "GitHubTrendingRSS"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "适用于 Google 产品和技术的代理技能",
+      "intro_fallback": false
+    },
+    {
+      "repo": "lukasmasuch/best-of-ml-python",
+      "url": "https://github.com/lukasmasuch/best-of-ml-python",
+      "description_en": "🏆 A ranked list of awesome machine learning Python libraries. Updated weekly.",
+      "stars": 23890,
+      "language": "",
+      "topics": [
+        "automl",
+        "chatgpt",
+        "data-analysis",
+        "data-science",
+        "data-visualization",
+        "data-visualizations",
+        "deep-learning",
+        "gpt",
+        "gpt-3",
+        "jax",
+        "keras",
+        "machine-learning",
+        "ml",
+        "nlp",
+        "python",
+        "pytorch",
+        "scikit-learn",
+        "tensorflow",
+        "transformer"
+      ],
+      "sources": [
+        "best-of-lists",
+        "taishi-i/awesome-ChatGPT-repositories"
+      ],
+      "source": "best-of-lists",
+      "intro_zh": "🏆 一个很棒的机器学习Python库排名列表，每周更新。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "description_en": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "stars": 327606,
+      "language": "JavaScript",
+      "topics": [
+        "ai-agents",
+        "anthropic",
+        "claude",
+        "claude-code",
+        "developer-tools",
+        "llm",
+        "mcp",
+        "productivity"
+      ],
+      "sources": [
+        "taishi-i/awesome-ChatGPT-repositories",
+        "GitHubTrendingRSS"
+      ],
+      "source": "taishi-i/awesome-ChatGPT-repositories",
+      "intro_zh": "代理性能优化系统。为 Claude Code、Codex、Opencode、Cursor 及其他开发项目提供技能、直觉、记忆、安全和研究优先的开发支持。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "f/prompts.chat",
+      "url": "https://github.com/f/prompts.chat",
+      "description_en": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+      "stars": 180736,
+      "language": "MDX",
+      "topics": [
+        "ai",
+        "artificial-intelligence",
+        "awesome-list",
+        "chatgpt",
+        "chatgpt-prompts",
+        "claude",
+        "gemini",
+        "gpt",
+        "gpt-4",
+        "llm",
+        "machine-learning",
+        "nextjs",
+        "open-source",
+        "openai",
+        "prompt-engineering",
+        "prompts",
+        "prompts-chat",
+        "typescript"
+      ],
+      "sources": [
+        "taishi-i/awesome-ChatGPT-repositories",
+        "GitHubTrendingRSS"
+      ],
+      "source": "taishi-i/awesome-ChatGPT-repositories",
+      "intro_zh": "原名 Awesome ChatGPT Prompts，是一个分享、发现和收藏来自社区的提示的平台。免费且开源，允许您为您的组织自行托管，以确保完全的隐私。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "jellyfin/jellyfin",
+      "url": "https://github.com/jellyfin/jellyfin",
+      "description_en": "The Free Software Media System - Server Backend & API",
+      "stars": 60859,
+      "language": "C#",
+      "topics": [
+        "csharp",
+        "dotnet",
+        "hacktoberfest",
+        "jellyfin"
+      ],
+      "sources": [
+        "GitHub Explore"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "免费软件媒体系统 - 服务器后端和API",
+      "intro_fallback": false
+    },
+    {
+      "repo": "lightpanda-io/browser",
+      "url": "https://github.com/lightpanda-io/browser",
+      "description_en": "Lightpanda: the headless browser designed for AI and automation",
+      "stars": 43811,
+      "language": "Zig",
+      "topics": [
+        "browser",
+        "browser-automation",
+        "cdp",
+        "headless",
+        "lightpanda",
+        "playwright",
+        "puppeteer",
+        "zig"
+      ],
+      "sources": [
+        "GitHub Explore"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "Lightpanda：为AI和自动化设计的无头浏览器",
+      "intro_fallback": false
+    },
+    {
+      "repo": "mpv-player/mpv",
+      "url": "https://github.com/mpv-player/mpv",
+      "description_en": "🎥 Command line media player",
+      "stars": 38745,
+      "language": "C",
+      "topics": [
+        "audio",
+        "c",
+        "ffmpeg",
+        "mplayer",
+        "mpv",
+        "multimedia",
+        "video"
+      ],
+      "sources": [
+        "GitHub Explore"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "命令行媒体播放器",
+      "intro_fallback": false
+    },
+    {
+      "repo": "jhy/jsoup",
+      "url": "https://github.com/jhy/jsoup",
+      "description_en": "jsoup: the Java HTML parser, built for HTML editing, cleaning, scraping, and XSS safety.",
+      "stars": 11437,
+      "language": "Java",
+      "topics": [
+        "css",
+        "css-selectors",
+        "dom",
+        "html",
+        "java",
+        "java-html-parser",
+        "jsoup",
+        "parser",
+        "web-scraping",
+        "xml",
+        "xpath"
+      ],
+      "sources": [
+        "GitHub Explore"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "jsoup：Java HTML 解析器，用于 HTML 编辑、清理、抓取和 XSS 安全。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "jdan/tota11y",
+      "url": "https://github.com/jdan/tota11y",
+      "description_en": "an accessibility (a11y) visualization toolkit",
+      "stars": 5071,
+      "language": "JavaScript",
+      "topics": [],
+      "sources": [
+        "GitHub Explore"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "无障碍（a11y）可视化工具包",
+      "intro_fallback": false
+    },
+    {
+      "repo": "jxnblk/colorable",
+      "url": "https://github.com/jxnblk/colorable",
+      "description_en": "Color combination contrast tester",
+      "stars": 2071,
+      "language": "HTML",
+      "topics": [],
+      "sources": [
+        "GitHub Explore"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "颜色组合对比度测试器",
+      "intro_fallback": false
+    },
+    {
+      "repo": "medialize/ally.js",
+      "url": "https://github.com/medialize/ally.js",
+      "description_en": "JavaScript library to help modern web applications with accessibility concerns",
+      "stars": 1558,
+      "language": "JavaScript",
+      "topics": [
+        "a11y",
+        "accessibility",
+        "focus",
+        "javascript",
+        "keyboard",
+        "keyboard-navigation"
+      ],
+      "sources": [
+        "GitHub Explore"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "帮助现代Web应用解决无障碍问题的JavaScript库",
+      "intro_fallback": false
+    },
+    {
+      "repo": "matpow2/voxie",
+      "url": "https://github.com/matpow2/voxie",
+      "description_en": "Open-source voxel editor and toolchain",
+      "stars": 130,
+      "language": "C++",
+      "topics": [],
+      "sources": [
+        "GitHub Explore"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "开源体素编辑器和工具链",
+      "intro_fallback": false
+    },
+    {
+      "repo": "mrbid/Cubes2",
+      "url": "https://github.com/mrbid/Cubes2",
+      "description_en": "A simple 3D arcade shooter.",
+      "stars": 45,
+      "language": "C",
+      "topics": [
+        "3d-game",
+        "arcade-game",
+        "freegame",
+        "freegames",
+        "game",
+        "linux-game",
+        "linuxgames",
+        "shooter",
+        "shooter-game",
+        "shooter-mini-game",
+        "shootergame",
+        "shooting",
+        "shooting-game",
+        "web-game",
+        "web-games",
+        "webgame",
+        "webgames",
+        "windows-game"
+      ],
+      "sources": [
+        "GitHub Explore"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "一个简单的3D街机射击游戏。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "mrbid/AIGeneratedGame",
+      "url": "https://github.com/mrbid/AIGeneratedGame",
+      "description_en": "A game using assets generated by Meshy.ai",
+      "stars": 30,
+      "language": "C",
+      "topics": [
+        "3d-game",
+        "3d-games",
+        "3dgames",
+        "arcade-game",
+        "arcade-games",
+        "arcadegame",
+        "arcadegames",
+        "freegame",
+        "freegames",
+        "game",
+        "linux-game",
+        "linuxgame",
+        "linuxgames",
+        "linuxgaming",
+        "web-game",
+        "web-games",
+        "webgame",
+        "webgames",
+        "windows-game"
+      ],
+      "sources": [
+        "GitHub Explore"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "使用Meshy.ai生成的资产的游戏",
+      "intro_fallback": false
+    },
+    {
+      "repo": "mrbid/CoinPusher",
+      "url": "https://github.com/mrbid/CoinPusher",
+      "description_en": "A 3D coin pusher game.",
+      "stars": 28,
+      "language": "C",
+      "topics": [
+        "3d-game",
+        "3d-games",
+        "3dgames",
+        "arcade-game",
+        "arcade-games",
+        "arcadegame",
+        "arcadegames",
+        "coin",
+        "coinpusher",
+        "freegame",
+        "freegames",
+        "game",
+        "linux-game",
+        "linuxgame",
+        "linuxgames",
+        "linuxgaming",
+        "web-game",
+        "web-games",
+        "webgame",
+        "webgames"
+      ],
+      "sources": [
+        "GitHub Explore"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "一个3D硬币推币游戏。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "mrbid/Catrooms",
+      "url": "https://github.com/mrbid/Catrooms",
+      "description_en": "The Backrooms with Demonic Cats!",
+      "stars": 27,
+      "language": "C",
+      "topics": [],
+      "sources": [
+        "GitHub Explore"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "带有恶魔猫的后室！",
+      "intro_fallback": false
+    },
+    {
+      "repo": "honestabelink/stonevox3d",
+      "url": "https://github.com/honestabelink/stonevox3d",
+      "description_en": "3d voxel based modeling tool",
+      "stars": 23,
+      "language": "C#",
+      "topics": [],
+      "sources": [
+        "GitHub Explore"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "基于3D体素的建模工具",
+      "intro_fallback": false
+    },
+    {
+      "repo": "jval1972/DD_VOXEL",
+      "url": "https://github.com/jval1972/DD_VOXEL",
+      "description_en": "DelphiDoom Voxel Editor",
+      "stars": 12,
+      "language": "Pascal",
+      "topics": [
+        "delphidoom",
+        "vox",
+        "voxel",
+        "voxel-editors"
+      ],
+      "sources": [
+        "GitHub Explore"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "DelphiDoom 体素编辑器",
+      "intro_fallback": false
+    }
+  ],
+  "log": [
+    "source HelloGitHub: 247 candidate repos",
+    "source GitHub Explore: 103 candidate repos",
+    "source best-of-lists: 24 candidate repos",
+    "  bonfy: no file for 2026-12-24, using 2026-12-23",
+    "source bonfy/github-trending: 56 candidate repos",
+    "source chinese-independent-developer: 277 candidate repos",
+    "source pawelborkar/awesome-repos: 255 candidate repos",
+    "source taishi-i/awesome-ChatGPT-repositories: 2787 candidate repos",
+    "source GitHubTrendingRSS: 723 candidate repos",
+    "source vitalets/github-trending-repos: 2 candidate repos",
+    "source daily-stars-explorer: 1 candidate repos",
+    "total candidates after merge: 4400",
+    "after 30d dedupe: 4000",
+    "meta fail BlackINT3/OpenArk: HTTP Error 404: Not Found",
+    "meta fail DGP-Studio/Snap.Hutao: HTTP Error 404: Not Found",
+    "meta fail en/periodical: HTTP Error 404: Not Found",
+    "meta fail en/user: HTTP Error 404: Not Found",
+    "metadata checked: 38, picked: 20",
+    "translated chunk 1: 5 items",
+    "translated chunk 2: 5 items",
+    "translated chunk 3: 5 items",
+    "translated chunk 4: 5 items"
+  ]
+}
