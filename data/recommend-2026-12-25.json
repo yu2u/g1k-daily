@@ -1,0 +1,619 @@
+{
+  "date": "2026-12-25",
+  "count": 20,
+  "items": [
+    {
+      "repo": "trekhleb/javascript-algorithms",
+      "url": "https://github.com/trekhleb/javascript-algorithms",
+      "description_en": "📝 Algorithms and data structures implemented in JavaScript with explanations and links to further readings",
+      "stars": 196791,
+      "language": "JavaScript",
+      "topics": [
+        "algorithm",
+        "algorithms",
+        "computer-science",
+        "data-structures",
+        "interview",
+        "interview-preparation",
+        "javascript",
+        "javascript-algorithms"
+      ],
+      "sources": [
+        "bonfy/github-trending",
+        "pawelborkar/awesome-repos"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "📝 使用JavaScript实现的算法和数据结构，包含解释和进一步阅读的链接",
+      "intro_fallback": false
+    },
+    {
+      "repo": "airbnb/javascript",
+      "url": "https://github.com/airbnb/javascript",
+      "description_en": "JavaScript Style Guide",
+      "stars": 148025,
+      "language": "JavaScript",
+      "topics": [
+        "arrow-functions",
+        "es2015",
+        "es2016",
+        "es2017",
+        "es2018",
+        "es6",
+        "eslint",
+        "javascript",
+        "linting",
+        "naming-conventions",
+        "style-guide",
+        "style-linter",
+        "styleguide",
+        "tc39"
+      ],
+      "sources": [
+        "bonfy/github-trending",
+        "pawelborkar/awesome-repos"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "JavaScript 代码风格指南",
+      "intro_fallback": false
+    },
+    {
+      "repo": "coreyhaines31/marketingskills",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "description_en": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+      "stars": 68352,
+      "language": "JavaScript",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "ai-seo",
+        "claude",
+        "claude-code",
+        "claude-code-plugin",
+        "claude-skills",
+        "codex",
+        "content-marketing",
+        "conversion-rate-optimization",
+        "copywriting",
+        "cursor",
+        "email-marketing",
+        "generative-engine-optimization",
+        "growth-marketing",
+        "marketing",
+        "marketing-automation",
+        "saas-marketing",
+        "seo",
+        "skill-md"
+      ],
+      "sources": [
+        "bonfy/github-trending",
+        "GitHubTrendingRSS"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "Claude Code 和 AI 代理的营销技能。转化率优化，文案撰写，搜索引擎优化，分析和增长工程。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "spf13/cobra",
+      "url": "https://github.com/spf13/cobra",
+      "description_en": "A Commander for modern Go CLI interactions",
+      "stars": 45005,
+      "language": "Go",
+      "topics": [
+        "cli",
+        "cli-app",
+        "cobra",
+        "cobra-generator",
+        "cobra-library",
+        "command",
+        "command-cobra",
+        "command-line",
+        "commandline",
+        "go",
+        "golang",
+        "golang-application",
+        "golang-library",
+        "posix",
+        "posix-compliant-flags",
+        "subcommands"
+      ],
+      "sources": [
+        "bonfy/github-trending",
+        "pawelborkar/awesome-repos"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "现代Go CLI交互的命令器",
+      "intro_fallback": false
+    },
+    {
+      "repo": "pydantic/pydantic",
+      "url": "https://github.com/pydantic/pydantic",
+      "description_en": "Data validation using Python type hints",
+      "stars": 30437,
+      "language": "Python",
+      "topics": [
+        "hints",
+        "json-schema",
+        "parsing",
+        "pydantic",
+        "python",
+        "python310",
+        "python311",
+        "python312",
+        "python313",
+        "python314",
+        "validation"
+      ],
+      "sources": [
+        "bonfy/github-trending",
+        "pawelborkar/awesome-repos"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "使用Python类型提示进行数据验证",
+      "intro_fallback": false
+    },
+    {
+      "repo": "lukasmasuch/best-of-ml-python",
+      "url": "https://github.com/lukasmasuch/best-of-ml-python",
+      "description_en": "🏆 A ranked list of awesome machine learning Python libraries. Updated weekly.",
+      "stars": 23892,
+      "language": "",
+      "topics": [
+        "automl",
+        "chatgpt",
+        "data-analysis",
+        "data-science",
+        "data-visualization",
+        "data-visualizations",
+        "deep-learning",
+        "gpt",
+        "gpt-3",
+        "jax",
+        "keras",
+        "machine-learning",
+        "ml",
+        "nlp",
+        "python",
+        "pytorch",
+        "scikit-learn",
+        "tensorflow",
+        "transformer"
+      ],
+      "sources": [
+        "best-of-lists",
+        "taishi-i/awesome-ChatGPT-repositories"
+      ],
+      "source": "best-of-lists",
+      "intro_zh": "🏆 一个很棒的机器学习Python库排名列表，每周更新。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "description_en": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "stars": 328352,
+      "language": "JavaScript",
+      "topics": [
+        "ai-agents",
+        "anthropic",
+        "claude",
+        "claude-code",
+        "developer-tools",
+        "llm",
+        "mcp",
+        "productivity"
+      ],
+      "sources": [
+        "taishi-i/awesome-ChatGPT-repositories",
+        "GitHubTrendingRSS"
+      ],
+      "source": "taishi-i/awesome-ChatGPT-repositories",
+      "intro_zh": "代理性能优化系统，包括技能、直觉、记忆、安全和以研究为先的开发，适用于 Claude Code、Codex、Opencode、Cursor 等及其以外的产品。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "f/prompts.chat",
+      "url": "https://github.com/f/prompts.chat",
+      "description_en": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+      "stars": 181369,
+      "language": "MDX",
+      "topics": [
+        "ai",
+        "artificial-intelligence",
+        "awesome-list",
+        "chatgpt",
+        "chatgpt-prompts",
+        "claude",
+        "gemini",
+        "gpt",
+        "gpt-4",
+        "llm",
+        "machine-learning",
+        "nextjs",
+        "open-source",
+        "openai",
+        "prompt-engineering",
+        "prompts",
+        "prompts-chat",
+        "typescript"
+      ],
+      "sources": [
+        "taishi-i/awesome-ChatGPT-repositories",
+        "GitHubTrendingRSS"
+      ],
+      "source": "taishi-i/awesome-ChatGPT-repositories",
+      "intro_zh": "原名 Awesome ChatGPT Prompts ，分享、发现和收藏来自社区的提示。完全免费和开源 —— 为您的组织提供自托管服务，拥有完整的隐私保护。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "mrbid/TuxPusher",
+      "url": "https://github.com/mrbid/TuxPusher",
+      "description_en": "A Tux themed 3D coin pusher game.",
+      "stars": 42,
+      "language": "C",
+      "topics": [
+        "3d-game",
+        "arcade-game",
+        "coin",
+        "coinpusher",
+        "freegame",
+        "freegames",
+        "game",
+        "linux-game",
+        "linuxgames",
+        "tux",
+        "tux-games",
+        "tux-linux",
+        "web-game",
+        "web-games",
+        "webgame",
+        "webgames",
+        "windows-game"
+      ],
+      "sources": [
+        "GitHub Explore"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "一款以Tux为主题的3D硬币推币游戏。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "mrbid/TuxFishing",
+      "url": "https://github.com/mrbid/TuxFishing",
+      "description_en": "3D Fishing Game",
+      "stars": 41,
+      "language": "C",
+      "topics": [
+        "3dgame",
+        "3dgames",
+        "fishing",
+        "fishing-game",
+        "foss",
+        "foss-game",
+        "libregame",
+        "libregames",
+        "tux",
+        "tux-games",
+        "tux-linux"
+      ],
+      "sources": [
+        "GitHub Explore"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "3D钓鱼游戏",
+      "intro_fallback": false
+    },
+    {
+      "repo": "mrbid/Snowboarder",
+      "url": "https://github.com/mrbid/Snowboarder",
+      "description_en": "A simple 3D snowboarding game.",
+      "stars": 40,
+      "language": "C",
+      "topics": [
+        "3d-game",
+        "arcade-game",
+        "freegame",
+        "freegames",
+        "game",
+        "linux-game",
+        "linuxgames",
+        "snowboard",
+        "snowboarding",
+        "web-game",
+        "web-games",
+        "webgame",
+        "webgames"
+      ],
+      "sources": [
+        "GitHub Explore"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "一个简单的3D单板滑雪游戏。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "mrbid/SpaceMiner",
+      "url": "https://github.com/mrbid/SpaceMiner",
+      "description_en": "A 3D space mining game.",
+      "stars": 35,
+      "language": "C",
+      "topics": [
+        "3d-game",
+        "arcade-game",
+        "arcadegame",
+        "freegame",
+        "freegames",
+        "game",
+        "linux-game",
+        "linuxgames",
+        "spacegame",
+        "spacegames",
+        "web-game",
+        "web-games",
+        "webgame",
+        "webgames",
+        "windows-game"
+      ],
+      "sources": [
+        "GitHub Explore"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "一个3D太空矿业游戏",
+      "intro_fallback": false
+    },
+    {
+      "repo": "mrbid/FractalAttackOnlineLite",
+      "url": "https://github.com/mrbid/FractalAttackOnlineLite",
+      "description_en": "An online version of Fractal Attack using HTTP/TCP.",
+      "stars": 27,
+      "language": "C",
+      "topics": [
+        "3d-game",
+        "arcade-game",
+        "freegame",
+        "freegames",
+        "game",
+        "linux-game",
+        "linuxgames",
+        "multiplayer-game",
+        "multiplayergame",
+        "multiplayergames",
+        "networked-game",
+        "online-game",
+        "online-games",
+        "online-games-to-play",
+        "onlinegame",
+        "onlinegames",
+        "onlinegaming",
+        "spacegame",
+        "spacegames"
+      ],
+      "sources": [
+        "GitHub Explore"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "使用HTTP/TCP的Fractal Attack在线版本",
+      "intro_fallback": false
+    },
+    {
+      "repo": "mrbid/PoryDrive-2.0",
+      "url": "https://github.com/mrbid/PoryDrive-2.0",
+      "description_en": "Just a car game, with Porygon!",
+      "stars": 26,
+      "language": "C",
+      "topics": [
+        "3d-game",
+        "arcade-game",
+        "car-game",
+        "car-game-download-pc",
+        "car-game-with-c",
+        "car-game-with-c-language",
+        "car-games",
+        "car-games-online",
+        "car-games-to-play",
+        "cargame",
+        "freegames",
+        "game",
+        "linux-game",
+        "linuxgames",
+        "racing-game",
+        "racing-games",
+        "web-game",
+        "web-games",
+        "webgame",
+        "webgames"
+      ],
+      "sources": [
+        "GitHub Explore"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "只是一个包含宝可梦的赛车游戏",
+      "intro_fallback": false
+    },
+    {
+      "repo": "mrbid/Snowling",
+      "url": "https://github.com/mrbid/Snowling",
+      "description_en": "A simple bowling game with a festive twist.",
+      "stars": 24,
+      "language": "C",
+      "topics": [
+        "3d-game",
+        "3d-games",
+        "3dgames",
+        "arcade-game",
+        "arcade-games",
+        "arcadegame",
+        "arcadegames",
+        "bowling",
+        "bowling-game",
+        "freegame",
+        "freegames",
+        "game",
+        "linux-game",
+        "linuxgame",
+        "linuxgames",
+        "linuxgaming",
+        "web-game",
+        "web-games",
+        "webgame",
+        "webgames"
+      ],
+      "sources": [
+        "GitHub Explore"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "一个带有节日气息的简单保龄球游戏。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "mrbid/SNOWBALL2",
+      "url": "https://github.com/mrbid/SNOWBALL2",
+      "description_en": "A novel speed run game akin to a platform loop/buzz wire game.",
+      "stars": 23,
+      "language": "C",
+      "topics": [
+        "3d-game",
+        "3d-games",
+        "3dgames",
+        "arcade-game",
+        "arcade-games",
+        "arcadegame",
+        "arcadegames",
+        "freegame",
+        "freegames",
+        "game",
+        "linux-game",
+        "linuxgame",
+        "linuxgames",
+        "linuxgaming",
+        "snowball",
+        "web-game",
+        "web-games",
+        "webgame",
+        "webgames",
+        "windows-game"
+      ],
+      "sources": [
+        "GitHub Explore"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "一款类似平台循环/电线游戏的新型速度挑战游戏。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "mrbid/SeriousShooter",
+      "url": "https://github.com/mrbid/SeriousShooter",
+      "description_en": "Nothing to do with Serious Sam at all. Serious Tux?",
+      "stars": 21,
+      "language": "C",
+      "topics": [
+        "freegame",
+        "freegames",
+        "game",
+        "linux",
+        "linux-game",
+        "linuxgame",
+        "linuxgames",
+        "linuxgaming",
+        "opengl",
+        "opengl-es",
+        "opengles",
+        "shooter",
+        "shooter-game",
+        "shooter-mini-game",
+        "shootergame",
+        "shooting",
+        "shooting-game",
+        "web-game",
+        "webgame",
+        "windows-game"
+      ],
+      "sources": [
+        "GitHub Explore"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "与Serious Sam完全无关。严肃的Tux？",
+      "intro_fallback": false
+    },
+    {
+      "repo": "mrbid/TempleDriver",
+      "url": "https://github.com/mrbid/TempleDriver",
+      "description_en": "Terry's 1st Temple",
+      "stars": 21,
+      "language": "C",
+      "topics": [
+        "templeos",
+        "terry-davis",
+        "terrydavis"
+      ],
+      "sources": [
+        "GitHub Explore"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "特里的第一个寺庙",
+      "intro_fallback": false
+    },
+    {
+      "repo": "mrbid/PAC-GAL",
+      "url": "https://github.com/mrbid/PAC-GAL",
+      "description_en": "Feminized PAC-MAN remake.",
+      "stars": 19,
+      "language": "C",
+      "topics": [
+        "pac-man",
+        "pac-man-clone",
+        "pac-man-game",
+        "pacman",
+        "pacman-game"
+      ],
+      "sources": [
+        "GitHub Explore"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "女性化的吃豆人重制版",
+      "intro_fallback": false
+    },
+    {
+      "repo": "mrbid/TuxPusherAF",
+      "url": "https://github.com/mrbid/TuxPusherAF",
+      "description_en": "3D coin pusher game, featuring Tux & Friends!",
+      "stars": 11,
+      "language": "C",
+      "topics": [
+        "coin",
+        "coinpusher",
+        "tux-games",
+        "tux-linux"
+      ],
+      "sources": [
+        "GitHub Explore"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "3D硬币推币游戏，主角是Tux & Friends！",
+      "intro_fallback": false
+    }
+  ],
+  "log": [
+    "source HelloGitHub: 247 candidate repos",
+    "source GitHub Explore: 103 candidate repos",
+    "source best-of-lists: 24 candidate repos",
+    "  bonfy: no file for 2026-12-25, using 2026-12-24",
+    "source bonfy/github-trending: 78 candidate repos",
+    "source chinese-independent-developer: 274 candidate repos",
+    "source pawelborkar/awesome-repos: 255 candidate repos",
+    "source taishi-i/awesome-ChatGPT-repositories: 2787 candidate repos",
+    "source GitHubTrendingRSS: 723 candidate repos",
+    "source vitalets/github-trending-repos: 2 candidate repos",
+    "source daily-stars-explorer: 1 candidate repos",
+    "total candidates after merge: 4414",
+    "after 30d dedupe: 3995",
+    "meta fail BlackINT3/OpenArk: HTTP Error 404: Not Found",
+    "meta fail DGP-Studio/Snap.Hutao: HTTP Error 404: Not Found",
+    "meta fail en/periodical: HTTP Error 404: Not Found",
+    "meta fail en/user: HTTP Error 404: Not Found",
+    "metadata checked: 38, picked: 20",
+    "translated chunk 1: 5 items",
+    "translated chunk 2: 5 items",
+    "translated chunk 3: 5 items",
+    "translated chunk 4: 5 items"
+  ]
+}
