@@ -1,0 +1,503 @@
+{
+  "date": "2026-12-26",
+  "count": 20,
+  "items": [
+    {
+      "repo": "multica-ai/multica",
+      "url": "https://github.com/multica-ai/multica",
+      "description_en": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
+      "stars": 61825,
+      "language": "Go",
+      "topics": [],
+      "sources": [
+        "bonfy/github-trending",
+        "taishi-i/awesome-ChatGPT-repositories"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "编码代理的团队工作空间。连接Antigravity、Claude Code、Codex等到一个共享的板块，支持自托管。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "lukasmasuch/best-of-ml-python",
+      "url": "https://github.com/lukasmasuch/best-of-ml-python",
+      "description_en": "🏆 A ranked list of awesome machine learning Python libraries. Updated weekly.",
+      "stars": 23893,
+      "language": "",
+      "topics": [
+        "automl",
+        "chatgpt",
+        "data-analysis",
+        "data-science",
+        "data-visualization",
+        "data-visualizations",
+        "deep-learning",
+        "gpt",
+        "gpt-3",
+        "jax",
+        "keras",
+        "machine-learning",
+        "ml",
+        "nlp",
+        "python",
+        "pytorch",
+        "scikit-learn",
+        "tensorflow",
+        "transformer"
+      ],
+      "sources": [
+        "best-of-lists",
+        "taishi-i/awesome-ChatGPT-repositories"
+      ],
+      "source": "best-of-lists",
+      "intro_zh": "🏆 一个很棒的机器学习Python库排名列表，每周更新。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "confident-ai/deepeval",
+      "url": "https://github.com/confident-ai/deepeval",
+      "description_en": "The LLM Evaluation Framework",
+      "stars": 20491,
+      "language": "Python",
+      "topics": [
+        "evaluation-framework",
+        "evaluation-metrics",
+        "llm-evaluation",
+        "llm-evaluation-framework",
+        "llm-evaluation-metrics",
+        "python"
+      ],
+      "sources": [
+        "bonfy/github-trending",
+        "taishi-i/awesome-ChatGPT-repositories"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "LLM 评估框架",
+      "intro_fallback": false
+    },
+    {
+      "repo": "google-gemini/demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "description_en": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "stars": 10350,
+      "language": "JavaScript",
+      "topics": [],
+      "sources": [
+        "bonfy/github-trending",
+        "GitHubTrendingRSS"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "用于构建和复现Gemini模型演示的技能、提示和脚本",
+      "intro_fallback": false
+    },
+    {
+      "repo": "conorbronsdon/avoid-ai-writing",
+      "url": "https://github.com/conorbronsdon/avoid-ai-writing",
+      "description_en": "Skill that audits and rewrites content to remove AI writing patterns. Use it with your favorite agents including Claude Code, OpenClaw, Codex, and Hermes.",
+      "stars": 7061,
+      "language": "JavaScript",
+      "topics": [
+        "ai-writing",
+        "claude",
+        "claude-code",
+        "llm",
+        "prompt-engineering",
+        "skill",
+        "writing"
+      ],
+      "sources": [
+        "bonfy/github-trending",
+        "taishi-i/awesome-ChatGPT-repositories"
+      ],
+      "source": "bonfy/github-trending",
+      "intro_zh": "一项审计和重写内容以去除 AI 写作模式的技能。可与您喜欢的代理工具一起使用，包括 Claude Code、OpenClaw、Codex 和 Hermes。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "pingdotgg/t3code",
+      "url": "https://github.com/pingdotgg/t3code",
+      "description_en": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "stars": 112587,
+      "language": "TypeScript",
+      "topics": [
+        "agent-orchestration",
+        "agents",
+        "ai",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "code",
+        "vibe-coding"
+      ],
+      "sources": [
+        "taishi-i/awesome-ChatGPT-repositories",
+        "GitHubTrendingRSS"
+      ],
+      "source": "taishi-i/awesome-ChatGPT-repositories",
+      "intro_zh": "从任意电脑或手机控制Claude Code、Codex等的最佳方法",
+      "intro_fallback": false
+    },
+    {
+      "repo": "pydantic/pydantic-ai",
+      "url": "https://github.com/pydantic/pydantic-ai",
+      "description_en": "How Python does AI. Agents, realtime voice, image generation, embeddings. Every model, every interface, typed end to end.",
+      "stars": 21951,
+      "language": "Python",
+      "topics": [
+        "agent-framework",
+        "genai",
+        "harness",
+        "harness-engineering",
+        "llm",
+        "pydantic",
+        "python"
+      ],
+      "sources": [
+        "pawelborkar/awesome-repos",
+        "GitHubTrendingRSS"
+      ],
+      "source": "pawelborkar/awesome-repos",
+      "intro_zh": "Python 如何实现 AI：代理，实时语音，图像生成，嵌入。每个模型，每个接口，都是从头到尾的类型化的。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "obsproject/obs-studio",
+      "url": "https://github.com/obsproject/obs-studio",
+      "description_en": "OBS Studio - Free and open source software for live streaming and screen recording",
+      "stars": 81713,
+      "language": "C",
+      "topics": [
+        "c",
+        "c-plus-plus",
+        "directshow",
+        "facebook-live",
+        "ffmpeg",
+        "game-capture",
+        "live-streaming",
+        "screen-capture",
+        "twitch-tv",
+        "video-recording",
+        "youtube-live"
+      ],
+      "sources": [
+        "GitHub Explore"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "OBS Studio - 用于直播和屏幕录制的免费开源软件",
+      "intro_fallback": false
+    },
+    {
+      "repo": "scrapy/scrapy",
+      "url": "https://github.com/scrapy/scrapy",
+      "description_en": "Scrapy, a fast high-level web crawling & scraping framework for Python.",
+      "stars": 66029,
+      "language": "Python",
+      "topics": [
+        "crawler",
+        "crawling",
+        "framework",
+        "hacktoberfest",
+        "python",
+        "scraping",
+        "web-scraping",
+        "web-scraping-python"
+      ],
+      "sources": [
+        "GitHub Explore"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "Scrapy是一个快速的高级Python网页爬取和抓取框架。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "projectdiscovery/katana",
+      "url": "https://github.com/projectdiscovery/katana",
+      "description_en": "A next-generation crawling and spidering framework.",
+      "stars": 18046,
+      "language": "Go",
+      "topics": [
+        "cli",
+        "crawler",
+        "gocrawler",
+        "hacktoberfest",
+        "headless",
+        "spider-framework",
+        "web-spider"
+      ],
+      "sources": [
+        "GitHub Explore"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "下一代爬虫和蜘蛛框架",
+      "intro_fallback": false
+    },
+    {
+      "repo": "seleniumbase/SeleniumBase",
+      "url": "https://github.com/seleniumbase/SeleniumBase",
+      "description_en": "APIs for browser automation, E2E testing, and evading bot-detection. Includes CDP Mode: Stealthy config for chromium-based browsers that passes every bot-detection test.",
+      "stars": 13346,
+      "language": "Python",
+      "topics": [
+        "bot-detection",
+        "cdp",
+        "chrome-devtools-protocol",
+        "chromedriver",
+        "cloudflare-bypass",
+        "e2e-testing",
+        "end-to-end-testing",
+        "mcp",
+        "playwright",
+        "pytest",
+        "python",
+        "selenium-python",
+        "seleniumbase",
+        "test-automation",
+        "web-automation",
+        "web-scraping"
+      ],
+      "sources": [
+        "GitHub Explore"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "用于浏览器自动化、E2E 测试和避免 bot 检测的 API。包括 CDP 模式：基于 chromium 的浏览器的隐秘配置，可以通过每一个 bot 检测测试。",
+      "intro_fallback": false
+    },
+    {
+      "repo": "pa11y/pa11y",
+      "url": "https://github.com/pa11y/pa11y",
+      "description_en": "Pa11y is your automated accessibility testing pal",
+      "stars": 4619,
+      "language": "JavaScript",
+      "topics": [
+        "a11y",
+        "accessibility",
+        "accessibility-testing",
+        "automated-testing",
+        "axe",
+        "html-codesniffer",
+        "javascript",
+        "pa11y",
+        "testing"
+      ],
+      "sources": [
+        "GitHub Explore"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "Pa11y 是您的自动化无障碍测试伙伴",
+      "intro_fallback": false
+    },
+    {
+      "repo": "reactjs/react-a11y",
+      "url": "https://github.com/reactjs/react-a11y",
+      "description_en": "Identifies accessibility issues in your React.js elements",
+      "stars": 2359,
+      "language": "JavaScript",
+      "topics": [],
+      "sources": [
+        "GitHub Explore"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "识别您React.js元素中的无障碍问题",
+      "intro_fallback": false
+    },
+    {
+      "repo": "prettydiff/a11y-tools",
+      "url": "https://github.com/prettydiff/a11y-tools",
+      "description_en": "JS Accessibility Tool List",
+      "stars": 385,
+      "language": "",
+      "topics": [],
+      "sources": [
+        "GitHub Explore"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "JS 无障碍工具列表",
+      "intro_fallback": false
+    },
+    {
+      "repo": "simlu/voxelshop",
+      "url": "https://github.com/simlu/voxelshop",
+      "description_en": "This is the official repositiory for VoxelShop",
+      "stars": 365,
+      "language": "Java",
+      "topics": [],
+      "sources": [
+        "GitHub Explore"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "这是VoxelShop的官方仓库",
+      "intro_fallback": false
+    },
+    {
+      "repo": "mrbid/TuxVsDragon",
+      "url": "https://github.com/mrbid/TuxVsDragon",
+      "description_en": "Slay a Red Dragon as Tux!",
+      "stars": 23,
+      "language": "C",
+      "topics": [
+        "3d-game",
+        "arcade-game",
+        "dragon",
+        "dragon-game",
+        "dragons",
+        "freegames",
+        "game",
+        "linux-game",
+        "linuxgames",
+        "tux",
+        "tux-games",
+        "tux-linux",
+        "wales",
+        "web-game",
+        "web-games",
+        "webgame",
+        "webgames",
+        "welsh",
+        "windows-game"
+      ],
+      "sources": [
+        "GitHub Explore"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "用Tux击败红龙",
+      "intro_fallback": false
+    },
+    {
+      "repo": "mrbid/Tuxocide",
+      "url": "https://github.com/mrbid/Tuxocide",
+      "description_en": "a war rages on in antartica...",
+      "stars": 22,
+      "language": "C",
+      "topics": [
+        "3d-game",
+        "arcade-game",
+        "freegame",
+        "freegames",
+        "game",
+        "linux-game",
+        "linuxgames",
+        "shooter",
+        "shooter-game",
+        "shooter-mini-game",
+        "shootergame",
+        "shooting",
+        "shooting-game",
+        "tux",
+        "tux-games",
+        "tux-linux",
+        "web-game",
+        "web-games",
+        "webgame",
+        "webgames"
+      ],
+      "sources": [
+        "GitHub Explore"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "南极洲的一场战争正在继续...",
+      "intro_fallback": false
+    },
+    {
+      "repo": "mrbid/TuxScape",
+      "url": "https://github.com/mrbid/TuxScape",
+      "description_en": "It's the Linux version of your favourite game Run Escape, featuring Tux!",
+      "stars": 16,
+      "language": "C",
+      "topics": [
+        "3d-game",
+        "arcade-game",
+        "freegame",
+        "freegames",
+        "game",
+        "jagex",
+        "linux-game",
+        "linuxgames",
+        "rpg-game",
+        "runescape",
+        "runescape-classic",
+        "tux",
+        "tux-games",
+        "tux-linux",
+        "web-game",
+        "web-games",
+        "webgame",
+        "webgames",
+        "windows-game"
+      ],
+      "sources": [
+        "GitHub Explore"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "这是您最喜欢的游戏Run Escape的Linux版本，里面有Tux！",
+      "intro_fallback": false
+    },
+    {
+      "repo": "mrbid/TuxScape2",
+      "url": "https://github.com/mrbid/TuxScape2",
+      "description_en": "SpaceTux adventure",
+      "stars": 12,
+      "language": "C",
+      "topics": [
+        "foss",
+        "foss-game",
+        "libregame",
+        "libregames",
+        "linux-tux",
+        "tux",
+        "tux-games",
+        "tux-linux"
+      ],
+      "sources": [
+        "GitHub Explore"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "SpaceTux 冒险",
+      "intro_fallback": false
+    },
+    {
+      "repo": "nimadez/voxel-builder",
+      "url": "https://github.com/nimadez/voxel-builder",
+      "description_en": "Voxel-based 3D Modeling Application",
+      "stars": 2,
+      "language": "JavaScript",
+      "topics": [
+        "babylonjs",
+        "electron",
+        "threejs",
+        "vox",
+        "voxel-editor",
+        "voxelization",
+        "voxels"
+      ],
+      "sources": [
+        "GitHub Explore"
+      ],
+      "source": "GitHub Explore",
+      "intro_zh": "基于体素的三维建模应用程序",
+      "intro_fallback": false
+    }
+  ],
+  "log": [
+    "source HelloGitHub: 247 candidate repos",
+    "source GitHub Explore: 103 candidate repos",
+    "source best-of-lists: 24 candidate repos",
+    "  bonfy: no file for 2026-12-26, using 2026-12-25",
+    "source bonfy/github-trending: 60 candidate repos",
+    "source chinese-independent-developer: 281 candidate repos",
+    "source pawelborkar/awesome-repos: 255 candidate repos",
+    "source taishi-i/awesome-ChatGPT-repositories: 2787 candidate repos",
+    "source GitHubTrendingRSS: 45 candidate repos",
+    "source vitalets/github-trending-repos: 2 candidate repos",
+    "source daily-stars-explorer: 1 candidate repos",
+    "total candidates after merge: 3751",
+    "after 30d dedupe: 3329",
+    "meta fail BlackINT3/OpenArk: HTTP Error 404: Not Found",
+    "meta fail DGP-Studio/Snap.Hutao: HTTP Error 404: Not Found",
+    "meta fail en/periodical: HTTP Error 404: Not Found",
+    "meta fail en/user: HTTP Error 404: Not Found",
+    "metadata checked: 39, picked: 20",
+    "translated chunk 1: 5 items",
+    "translated chunk 2: 5 items",
+    "translated chunk 3: 5 items",
+    "translated chunk 4: 5 items"
+  ]
+}
